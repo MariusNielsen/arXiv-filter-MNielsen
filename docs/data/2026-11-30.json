@@ -1,6 +1,6 @@
 {
 "day": "2026-11-30",
-"updated": "2026-11-30T15:42:00+00:00",
+"updated": "2026-11-30T17:24:48+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -1535,6 +1535,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2611.01483",
+"title": "Algebraic natural bundles and the finite-jet question in Grothendieck's archive",
+"abstract": "Unsigned notes in the Grothendieck archive ask which natural constructions on smooth schemes arise from actions on truncated coordinate algebras. We answer a precise fixed-order version over an arbitrary base: equality of pointed jets, tested over every parameter scheme, characterizes the associated bundles for the augmented coordinate group. The same argument works in any fibred category with effective Zariski descent. For affine values of finite type, an additional extension to formal disks gives a finite order locally on the base, and one common order on a quasi-compact base. Explicit examples explain the roles of augmentation, effective descent, finite type and global boundedness. The classical smooth classification of Kolář, Michor and Slovák, the holomorphic classification of Navarro, Navarro and Tejero Prieto, and Frenkel's formal-coordinate construction are credited separately from this arbitrary-base formulation.",
+"authors": [
+"Floris Alderliefste"
+],
+"categories": [
+"math.AG",
+"math.DG"
+],
+"link": "https://hexagonmath.org/abs/2611.01483v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01483v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2611.35709",
 "title": "All-genus equivalence between $\\mathbb{P}^1$ and resolved conifold with diagonal and anti-diagonal actions via topological recursion",
 "abstract": "We study the Liu--Yang--Zhang--Zhou (LYZZ) conjectures relating the descendant Gromov--Witten partition functions of \\(\\mathbb P^1\\) and the equivariant resolved conifold with two torus actions through linear changes of dilaton-shifted coordinates on their big phase spaces. We prove the transformation for the anti-diagonal torus action and establish a Hodge-twisted version for the diagonal torus action via Eynard--Orantin topological recursion. In particular, we provide the spectral curve for the resolved conifold with the anti-diagonal torus action and the diagonal torus action with Hodge twists.",
@@ -1579,6 +1601,27 @@
 "announce": "replace",
 "date": "2026-11-30",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01493",
+"title": "An asymptotic formula and an explicit positivity bound for the theta arithmetic sum",
+"abstract": "For an odd prime $p$, let $S(p)$ be the sum of $(-1)^{j+1+\\lfloor hj/p\\rfloor}$ over $1\\le h,j<p$. Berndt, Bhat, Meyer, Xie and Zaharescu conjectured that $S(p)>0$ for every prime $p>5$ and proposed upper and lower bounds for its growth. We prove that $S(p)=\\tfrac12 p\\log p+O\\bigl(p(\\log p)^{3/4}(\\log\\log p)^2\\bigr)$ as $p$ tends to infinity through primes. This proves their growth conjecture. We also prove that $S(p)>\\tfrac25p\\log p$ for every prime with $\\log\\log p\\ge250$. Both proofs begin with a cotangent identity and a decomposition into digamma sums. For the explicit bound we select two prime factors from the denominator of a reciprocal exponential sum and transfer cancellation to the parity sign in the original sum. Both theorems are formalized in Lean 4. Positivity for every prime greater than five remains open.",
+"authors": [
+"Robert Renneson"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2611.01493v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01493v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1897,6 +1940,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2611.01489",
+"title": "Bresinsky's problem (1975) has an affirmative answer for three equal-step pairs",
+"abstract": "A numerical semigroup $H = \\langle g_0, \\dots, g_{e-1} \\rangle \\subseteq \\mathbb{N}$ of embedding dimension $e$ is symmetric if its Frobenius number $F = F(H)$ (the largest integer not in $H$) satisfies $z \\in H \\iff F - z \\notin H$ for every integer $z \\in \\mathbb{Z}$—equivalently, the monomial curve ring $\\Bbbk[H] = \\Bbbk[t^{g_0}, \\dots, t^{g_{e-1}}]$ is Gorenstein. Bresinsky (1975) proved that the minimal presentation cardinality $\\rho(H)$ (the fewest equations between sums of generators from which all other equations follow) is at most $5$ for all symmetric $4$-generated numerical semigroups and asked whether $S(e) := \\sup\\{\\rho(H) : H \\text{ symmetric},\\; \\operatorname{edim}(H) = e\\}$ is finite for every $e$. In companion papers, we showed that the answer is affirmative for $e = 5$ ($S(5) \\le 60$ proved without a computer; $S(5) \\le 41$ with a computer check) and negative for every $e \\ge 8$ ($S(e) = \\infty$), leaving only $e \\in \\{6, 7\\}$ open. The $e = 8$ family with unbounded $\\rho$ consists of four generator pairs sharing a common positive difference $\\delta$, raising the question of whether three equal-step pairs already produce unbounded presentations in embedding dimension $e = 6$. We prove by a self-contained, computer-free argument that they do not: every symmetric $6$-generated numerical semigroup whose minimal generators form three equal-step pairs $g_1 - g_0 = g_3 - g_2 = g_5 - g_4 = \\delta > 0$ satisfies $\\rho(H) \\le 249$ (the bound is probably far from sharp: the largest value we have found is $22$). A Betti element is an element $h \\in H$ at which a new relation is needed, meaning that the generators usable in factorizations of $h$ fall into disconnected groups. Using a three-dimensional box-partition duality between the submonoids generated by $g_1, g_3, g_5$ and by $g_0, g_2, g_4$, we establish two sharp structural bounds: at most $3$ Betti elements split into all three pairs, and every contiguous run $h, h + \\delta, h + 2\\delta, \\dots$ of Betti elements splitting into the same two pairs has length at most $3$. All other contributions to $\\rho(H)$ are bounded by a fixed constant plus a count in terms of these runs, yielding $\\rho(H) \\le 249$.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.AC",
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2611.01489v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01489v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2512.20742",
 "title": "Canonical differential calculi via functorial geometrization",
 "abstract": "Given a category $\\mathcal{E}$, we establish sufficient conditions on a faithful isofibration $\\mathcal{E}\\rightarrow\\operatorname{Mon}(\\mathcal{V})$ valued in the category of monoids internal to a monoidal additive category $\\mathcal{V}$ such that $\\mathcal{E}$ admits a canonical functor to the category of first order differential calculi in $\\mathcal{V}$. In particular, these conditions hold when $\\mathcal{E}$ and $\\mathcal{V}$ are locally presentable, the monoidal product is accessible and preserves finite colimits in each variable, and the faithful isofibration is accessible and continuous. Generalizing the procedure of extending a first order differential calculus to its maximal prolongation to this setting, we obtain a canonical functor from $\\mathcal{E}$ to the category of differential calculi in $\\mathcal{V}$. This yields a simultaneous generalization of the de Rham complex on $C^{\\infty}$-rings, the K\\\"{a}hler differentials on commutative algebras, and the universal differential calculus on associative algebras. As a consequence, such categories $\\mathcal{E}$ admit natural analogues of the notions of smooth map and diffeomorphism, as well as a functorial de Rham theory. Moreover, whenever two such faithful isofibrations to $\\operatorname{Mon}(\\mathcal{V})$ factor suitably, their corresponding de Rham functors are related via a comparison map. Developing this theory requires first extending the noncommutative geometry formalism of differential calculi from associative algebras to the setting of monoids internal to monoidal additive categories.",
@@ -2068,6 +2133,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2611.01406v1",
 "pdf": "https://hexagonmath.org/pdf/2611.01406v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01485",
+"title": "Cohen lifting for Noetherian adic algebras, after Grothendieck",
+"abstract": "Grothendieck's Montpellier draft asks whether a complete formally smooth Noetherian algebra can be lifted across a square-zero extension of its base. His published EGA theorem treats complete local rings. We prove the general Noetherian adic assertion, with no locality or finite-type assumption: a flat complete lift exists, its isomorphism class is unique, and its automorphisms are derivations into the infinitesimal kernel. Both topological formal projectivity and the stronger projective-quotient condition are preserved. The essential calculation places the cotangent complex in projective degree zero on every adic quotient; finite complete coefficient modules then have no positive obstruction groups. We also separate the two module conditions relevant to the draft, correct a source-target error in its comparison theorem, and identify its established local specializations.",
+"authors": [
+"Floris Alderliefste"
+],
+"categories": [
+"math.AC",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2611.01485v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01485v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-11-30",
@@ -2810,6 +2897,52 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2611.01491",
+"title": "Expanded Version of \"Lower Bounds for Algebraic, Space-Bounded, and Semidefinite Proof Systems\"",
+"abstract": "This longer edition reproduces verbatim the full proofs of all four core lower-bound theorems from the companion focused paper (Sections 2-5) and adds four further groups of results (Sections 6-9). Section 6 gives further degree lower bounds and exact degrees for polynomial and matrix positivity certificates, including a compact set on which some positive polynomials have no Putinar certificate. Section 7 proves memory and decision-diagram depth lower bounds when proof lines test properties of graphs. Section 8 proves size lower bounds in the Ideal Proof System, where a refutation is one algebraic expression (for most random instances in Sections 8.1-8.2, and an explicit instance in Section 8.3). Section 9 determines the classical and quantum maxima for three families of binary orthogonal polar graphs and identifies exactly when the quantum maximum exceeds the classical one. More specifically, Section 6 confirms a case of the Baldi-Kocvara $\\Omega(\\varepsilon^{-1/4})$ Archimedean LICQ Putinar lower-bound conjecture on curved non-polyhedral Euclidean lenses, records explicit degree separations on product powers of the classical Jacobi-Prestel compact non-Archimedean domain, proves exact weighted-variance simplex Polya and dual-polytope cross-polytope Krivine degree laws, and establishes linear-degree $m \\times m$ Matrix-Putinar and Full Matrix-Schmudgen lower bounds on $M$-fold products of Stein-Lyapunov, Quantum-Gaussian Heisenberg covariance, and Schur-Caratheodory-Fejer spectrahedra. Section 7 proves space-download and arbitrary-size DAG depth barriers across six classes of graph gates with any number of edges on a fixed number of vertices (over finite semirings and finite groups, with each edge switched by a function of boundedly many variables). Section 8 proves, for most random instances, $N^{\\Omega(\\log N)}$ unbounded-depth syntactic multilinear formula $\\mathrm{IPS}_{\\mathrm{LIN}}$ lower bounds over integers modulo an even number and, away from characteristic 2, exponential sum-of-$k$-pass $\\mathrm{oABP}$ $\\mathrm{IPS}_{\\mathrm{LIN}'}$ lower bounds for small $k$, together with linear and near-linear bounds on the family size parameter $d$ for seven combinatorial matrix and hypergraph families via an explicit matching axiom. Section 9 derives the exact independence numbers $\\alpha$ (by an $\\mathbb{F}_2$-Gram-rank and Arf-invariant argument) and Lovasz numbers $\\vartheta$ (from the graph spectra) of the families $VO^+(2m,2)$ and $NO^{\\pm}(2m,2)$, establishing an exact $m=4$ contextuality phase transition on $VO^+/NO^+$ versus strict separation on $NO^-$ for every $m \\ge 3$ (with $\\vartheta/\\alpha$ growing exponentially in $m$).",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"cs.CC",
+"math.LO",
+"math.OC"
+],
+"link": "https://hexagonmath.org/abs/2611.01491v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01491v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01480",
+"title": "Expanded Version of \"The Genin-Khesin-Tabachnikov (2007) conjecture is true\"",
+"abstract": "For a strictly convex closed planar curve $\\gamma \\subset \\mathbb{R}^2$ (an oval) and each direction $u \\in \\mathbb{RP}^1$, intersecting $\\gamma$ with lines parallel to $u$ defines an involution $f_u : \\gamma \\to \\gamma$, and every pair $(u,v)$ yields an orientation-preserving circle homeomorphism $F_{u,v} := f_u \\circ f_v$. In 2007, Genin, Khesin, and Tabachnikov conjectured that if $\\gamma$ is smooth and $F_{u,v}$ is conjugate to a circle rotation for every pair $(u,v)$, then $\\gamma$ is an ellipse. Our focused article proves this for $C^5$ ovals from commuting conjugate involutions ($F_{u,v_2(u)}^2 = \\mathrm{id}$, where $v_2(u)$ is the direction of the chord joining the two $u$-tangency points) alone by an elementary computer-free argument. Here we extend that rigidity theory in four directions. First, less smoothness is needed (still without assuming positive curvature): commuting conjugate involutions force an ellipse already for ovals of class $C^3 \\cap H^{7/2}$ ($H^s$: $s$ derivatives in the mean-square Sobolev sense), and the full Genin-Khesin-Tabachnikov hypothesis forces an ellipse a full derivative lower, at $C^2 \\cap H^{5/2}$. Second, stability: a smooth oval with positive curvature whose conjugate involutions nearly commute is close to an ellipse, with explicit bounds; for $C^\\infty$ ovals the exponent can be taken as near $1/4$ as wished ($1/2$ for the centrally symmetrized oval), and an explicit two-harmonic family shows that no larger exponent is possible. Third, rough ovals (without assuming smoothness or positive curvature): commuting conjugate involutions rule out corners ($C^0 \\Rightarrow C^1$), centrally symmetric $C^0$ ovals with that property are ellipses, any $C^0$ oval with one atomless full-support measure preserved by all $f_u$ is an ellipse, and under either condition above (commuting conjugate involutions, or the full Genin-Khesin-Tabachnikov hypothesis), the points where $\\gamma$ lacks the matching smoothness ($C^3 \\cap H^{7/2}$ or $C^2 \\cap H^{5/2}$, respectively) cannot form a non-empty nowhere-dense set. Fourth, in all dimensions $d \\ge 3$, the same hypotheses on $2$-plane sections through a single interior point force an ellipsoid.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.DG",
+"math.DS",
+"math.MG"
+],
+"link": "https://hexagonmath.org/abs/2611.01480v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01480v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2611.37923",
 "title": "Explicit bounds in elliptic Calabi-Yau threefolds: dialogues between physics and geometry",
 "abstract": "We review explicit bounds on the tensor and the abelian vector sectors of six-dimensional $\\mathcal N=(1,0)$ supergravity, with an emphasis on their geometric derivation in F-theory and their physical interpretation in the effective-theoretic setting. For the tensor count, a uniform log-canonical singularity condition on a naturally associated surface pair constrains the number of admissible blowups, yielding the upper bound of 567. For the abelian vector count, the nested structure of elliptic and K3 fibrations leads to the bound of 18 for rationally fibered bases, while a closely related surface-restriction argument reproduces the bound of 28 for the exceptional base $\\mathbb P^2$. On the physical side, we revisit the worldsheet unitarity argument for suitable BPS strings and explain how the bottom-up bound of $20$ applies also for $T\\geq9$, including abelian directions without charged matter, under the stated probe assumptions. We highlight the common role of rational fibrations and heterotic strings in making boundedness explicit.",
@@ -3021,6 +3154,50 @@
 "announce": "new",
 "date": "2026-11-30",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01478",
+"title": "Flatness and torsor descent in Grothendieck's quotient questions",
+"abstract": "The programme sheet among Grothendieck's Montpellier papers asks for quotients without flatness and for classifications of principal bundles, including bundles under finite groups. For a finitely presented closed subgroup of a general linear group, we show that its homogeneous fppf quotient is an algebraic space precisely when the subgroup is flat. A finite commutative subgroup over the dual numbers shows why flatness cannot be discarded. We also make the rigid-descent criterion precise, give the full Hopf-algebra description of finite locally free torsors, and describe every object and arrow of the affine alpha_p-torsor groupoid, where alpha_p is the kernel of Frobenius on the additive group in characteristic p. The representability inputs are the standard quotient theorems; the bundle-stack conclusions are applications of Hall-Rydh and of Behrend's theorem as stated by Heinloth-Schmitt. These results separate local classification from representability and finite group schemes from finite étale groups.",
+"authors": [
+"Floris Alderliefste"
+],
+"categories": [
+"math.AG",
+"math.AC"
+],
+"link": "https://hexagonmath.org/abs/2611.01478v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01478v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01484",
+"title": "Flatness of graded algebras and Deligne's formal-projectivity criterion",
+"abstract": "Unsigned graded-algebra notes in the Grothendieck archive and Deligne's letter of 17 October 1966 ask how a module decomposition or a continuous lifting property can detect flatness. We answer the three graded flatness questions in the notes and identify the hypotheses needed for their section and Hilbert-series assertions. A split graded quotient in the proposed decomposition is flat over the middle algebra only in the degenerate case where the first algebra has no positive degrees. We also write out Deligne's equivalence between flatness and formal projectivity for a finite module over a Noetherian local target, with the target's maximal-ideal topology. A constructive refinement gives strict formal projectivity through cofinal free quotients over Artinian base quotients. The proofs use elementary graded decomposition, the local criterion for flatness and Artin-Rees.",
+"authors": [
+"Floris Alderliefste"
+],
+"categories": [
+"math.AC",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2611.01484v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01484v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3269,6 +3446,28 @@
 "announce": "new",
 "date": "2026-11-30",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01495",
+"title": "Graph Puzzles II.2-preview: $S^2$-flows on bridgeless graphs",
+"abstract": "We prove that every finite bridgeless graph admits an $S^2$-flow, settling Kamal Jain's first unit-vector-flow conjecture. We realize $S^2$-flows as intersection points of two compact monotone Lagrangian submanifolds in a product of two-spheres. After lots of symplectic machinery we get the required intersection.",
+"authors": [
+"Nikolay Ulyanov"
+],
+"categories": [
+"math.CO",
+"math.SG"
+],
+"link": "https://hexagonmath.org/abs/2611.01495v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01495v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3558,6 +3757,29 @@
 "announce": "cross",
 "date": "2026-11-30",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01492",
+"title": "Lower Bounds for Algebraic, Space-Bounded, and Semidefinite Proof Systems",
+"abstract": "We prove four lower-bound theorems on the limits of algebraic, space-bounded, and semidefinite proof systems. A proof system is a fixed set of rules for proving that equations have no solution or that an inequality holds; a lower bound shows that, under those rules, some proofs must use many terms, large working memory, or high polynomial degree. First, for all integers $k \\ge 2$ and $n \\ge 1$ and every nonzero associative ring with $1$, a system of $n + 2$ equations in non-commuting variables has a step-by-step refutation (dynamic left polynomial calculus) of degree $2$ with $O(k^2 n)$ monomials, while every one-shot refutation (static two-sided Nullstellensatz) needs at least $k^n$ written-out monomials; over every field we also compare these systems with their commutative and one-sided versions. Second, we study semantic proofs whose lines combine group-product gates (testing whether a product of group elements read from the input lands in a small accepted set, with a fixed number of factors, over finite groups of bounded irreducible representation dimension or groups with a normal abelian subgroup of bounded index), or real halfspaces and modular congruences. On lifted formulas (each variable replaced by a block of new variables), we prove trade-offs between proof memory and the number of times input clauses are loaded; in the group cases, decision diagrams (querying one gate per node) of any size need depth proportional to the block length. Third, on the standard $n$-simplex $\\Delta_n$ ($n \\ge 2$), a short elementary proof shows that certifying $x_1 x_2 + \\varepsilon$ positive needs Putinar degree above $\\frac{1}{8}\\varepsilon^{-1/4}$ for $0 < \\varepsilon \\le 1$ (no certificate exists at $\\varepsilon = 0$), although Schmudgen, Krivine, and Stengle certificates have degree $2$; moreover, on a product of $M$ copies of any compact spectrahedron with at least two points, we construct matrix inequalities whose Putinar and Schmudgen certificates need degree linear in $M$. Fourth, for two infinite families of XOR Bell inequalities we determine, for every proposed upper bound $\\gamma$ on the two-party game score, whether a commutative (classical) and a non-commutative (quantum) sum-of-squares certificate exist, and their exact smallest degrees.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"cs.CC",
+"math.LO",
+"math.OC"
+],
+"link": "https://hexagonmath.org/abs/2611.01492v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01492v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3938,6 +4160,27 @@
 "announce": "new",
 "date": "2026-11-30",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01487",
+"title": "Nonexpansiveness of the Quadratic Wasserstein Projection onto Densities Bounded by One",
+"abstract": "The quadratic Wasserstein projection onto probability densities bounded by one is nonexpansive in every Euclidean dimension \\(d\\ge2\\). The result holds for all probability measures of finite second moment, including singular measures. We prove nonexpansiveness by showing that penalized minimization on flat tori does not increase the speed of a smooth input curve in the Wasserstein metric. One is the best constant that holds uniformly over the expanding-torus approximations used to recover the hard density constraint.",
+"authors": [
+"Weiming Zhang"
+],
+"categories": [
+"math.OC"
+],
+"link": "https://hexagonmath.org/abs/2611.01487v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01487v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -4713,6 +4956,50 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2611.01482",
+"title": "Regular immersions and filtered regularity, after Grothendieck and Berthelot",
+"abstract": "Grothendieck's EGA and Berthelot's treatment in SGA 6 distinguish ordinary regular sequences from the Koszul condition needed for regular immersions over non-Noetherian bases. An undated postscript in Grothendieck's archive anticipates this change and proposes a broader replacement in filtered arguments. We identify the established positive results precisely, including Quillen's conormal-Tor criterion and the arbitrary-module Ext criterion obtained from known grade comparison. We give a local counterexample to reverse transitivity despite a split conormal sequence, and a finite-module counterexample to the proposed filtered replacement. Completeness of the filtered module restores the latter implication by classical complete convergence; separatedness alone does not. We prove the counterexamples and give the precise applications of the known positive criteria.",
+"authors": [
+"Floris Alderliefste"
+],
+"categories": [
+"math.AC",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2611.01482v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01482v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01486",
+"title": "Regular sequences and meromorphic functions in EGA, after Deligne, Lê Dũng Tráng and Kleiman",
+"abstract": "Deligne's and Lê Dũng Tráng's letters to Grothendieck identify corrections to the regular-sequence, differential and meromorphic-function constructions of EGA; Kleiman later published the decisive meromorphic counterexamples. The Stacks Project gives the polynomial regular-sequence example used here. We distinguish the corrections already made in EGA from assertions that require additional hypotheses. In particular, a sequence in a polynomial ring can have no constant components and be both Koszul-regular and quasi-regular without being regular. Homogeneous positive-degree elements on a bounded-below graded module satisfy the corrected implication. We explain the locally regular denominator condition, its failure to recover every regular germ, the coefficient of a canonical Cartier section, and the strict inclusion behind the completion correction in EGA III. Known theorems and Kleiman's examples are credited at their published locations.",
+"authors": [
+"Floris Alderliefste"
+],
+"categories": [
+"math.AG",
+"math.AC"
+],
+"link": "https://hexagonmath.org/abs/2611.01486v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01486v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2307.12279",
 "title": "Relative cluster categories and Higgs categories with infinite-dimensional morphism spaces",
 "abstract": "Cluster algebras *with coefficients* are important since they appear in nature as coordinate algebras of varieties like Grassmannians, double Bruhat cells, unipotent cells, ... . The approach of Geiss-Leclerc-Schr\\\"oer often yields Frobenius exact categories which allow to categorify such cluster algebras. In previous work, the third-named author has constructed Higgs categories and relative cluster categories in the relative Jacobi-finite setting (arXiv:2109.03707). Higgs categories generalize the Frobenius categories used by Geiss-Leclerc-Schr\\\"oer.\n  In this article, we construct the Higgs category and the relative cluster category in the relative Jacobi-infinite setting under suitable hypotheses. These cover for example the case of Jensen-King-Su's Grassmannian cluster category. As in the relative Jacobi-finite case, the Higgs category is no longer exact but still extriangulated in the sense of Nakaoka-Palu. We also construct a cluster character refining Plamondon's.\n  In the appendix, Chris Fraser and the second-named author categorify quasi-cluster morphisms using Frobenius categories. A recent application of this result is due to Matthew Pressland, who uses it to prove a conjecture by Muller-Speyer.",
@@ -4840,6 +5127,28 @@
 "announce": "new",
 "date": "2026-11-30",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01488",
+"title": "Signed coarea bounds for Gromov’s filling area conjecture",
+"abstract": "Every compact Riemannian surface that isometrically fills the circle of length 2π has area at least $(2395288871/3855931392)π^2 ≈ 6.130958$. We give two finite certificates. A compact table on $24$ antipodal pairs gives $6.066030$ to six decimal places, and a construction on $96$ pairs gives the stronger bound. Both apply to orientable and nonorientable fillings. Our reflection argument converts Tang's norm estimate into a bound on the sum of absolute Jacobians. Coarea and winding number modulo two then give the area inequality.",
+"authors": [
+"Robin Elliott"
+],
+"categories": [
+"math.MG",
+"math.DG"
+],
+"link": "https://hexagonmath.org/abs/2611.01488v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01488v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -5325,6 +5634,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2611.01481",
+"title": "The Genin-Khesin-Tabachnikov (2007) conjecture is true",
+"abstract": "For a strictly convex closed curve $\\gamma \\subset \\mathbb{R}^2$ (an oval) and a direction $u \\in \\mathbb{RP}^1$, let $f_u : \\gamma \\to \\gamma$ swap the endpoints of each chord parallel to $u$. For any pair $(u,v)$, $F_{u,v} := f_u \\circ f_v$ is an orientation-preserving circle homeomorphism. On an ellipse, every $F_{u,v}$ is smoothly (and hence topologically) conjugate to a circle rotation. In 2007, Genin, Khesin, and Tabachnikov conjectured the converse for smooth ovals: if every $F_{u,v}$ is conjugate to a rotation, then $\\gamma$ is an ellipse. Earlier partial results required a single common conjugating coordinate for all pairs $(u,v)$, or a centrally symmetric oval, or the same property for a larger family of maps in which chords through a point outside $\\gamma$ replace parallel chords, for every pair of outside points whose joining line misses $\\gamma$; general smooth ovals stayed open, even real-analytic ones. For each $u$, two points of $\\gamma$ have tangents parallel to $u$; let the conjugate direction $v(u)$ be the direction of the chord joining them. Because $F_{u,v(u)}$ swaps those two points in a $2$-cycle, rotation conjugacy forces $F_{u,v(u)}^2 = \\mathrm{id}$ ($f_u$ and $f_{v(u)}$ commute). We prove that every strictly convex oval with five continuous derivatives ($C^5$, with no a priori positive-curvature assumption) for which $f_u$ and $f_{v(u)}$ commute for all $u$ is an ellipse. This resolves the Genin-Khesin-Tabachnikov (2007) conjecture completely by a short, self-contained proof.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.DG",
+"math.DS",
+"math.MG"
+],
+"link": "https://hexagonmath.org/abs/2611.01481v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01481v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2611.01376",
 "title": "The Lih–Wang inequality in order five",
 "abstract": "We prove the Lih–Wang inequality for doubly stochastic matrices of order five. An exact rational certificate establishes the midpoint inequality. Two coefficient bounds then extend the result to the full parameter interval through the Bernstein representation of a cubic polynomial.",
@@ -5428,6 +5760,27 @@
 ],
 "link": "https://hexagonmath.org/abs/2611.01465v1",
 "pdf": "https://hexagonmath.org/pdf/2611.01465v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01496",
+"title": "The planar Laughlin gap and soft plasma correlations",
+"abstract": "We investigate the planar Laughlin plasma at inverse temperature six. For each fixed orbital depth, a homogeneous parent-Hamiltonian gap and the macroscopic boundary fluctuation theorem give an $O(1/n)$ error for the predicted binomial edge-occupation ratio and for fixed polynomial edge-state inner products. We also derive a finite-particle quadrupole identity and local centre-of-mass bounds. A direct Gaussian disk-to-exterior covariance bound holds uniformly in particle number when the midpoint of the separating annulus reaches the droplet edge. For a separating annulus wholly in the bulk, the proposed exponential bound remains under verification.",
+"authors": [
+"Mingon Kim"
+],
+"categories": [
+"math.MP"
+],
+"link": "https://hexagonmath.org/abs/2611.01496v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01496v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-11-30",
