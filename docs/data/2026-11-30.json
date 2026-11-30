@@ -1,6 +1,6 @@
 {
 "day": "2026-11-30",
-"updated": "2026-11-30T05:07:15+00:00",
+"updated": "2026-11-30T06:06:19+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -34,6 +34,30 @@
 "abstract: infinity-categor",
 "abstract: motivic homotopy"
 ],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01430",
+"title": "Exact colimits for ordered binary vector spaces, after Isbell and Mitchell: the dyadic coefficient criterion and the total-category question",
+"abstract": "Isbell and Mitchell characterized exact colimits by finite affine equalization, and the recent paper Exactness of colimits and amenability are independent for categories of finite substructures applied this criterion to ordered binary vector spaces. We settle its coefficient question: the category of nonzero finite-dimensional binary vector spaces with an arbitrary linear order on their nonzero vectors is exact over a commutative ring precisely when two is invertible. The positive proof constructs compatible polynomials in free noncommuting functional variables. A binary Fourier change of generators turns restrictions into coordinate deletions; a finite product of kernel elements then restores complete functional support. Exact auxiliary colimits turn the resulting dyadic word measures into actual embedding equalizers. We also determine, with exact certificates, the smallest mass of every natural-order marginal system on the thirty ordered Fano planes: it is one in eight cases and two in twenty-two cases. Thus this entire dimension-three obstruction method detects only the prime two. A separate four-point argument shows that a normalized average using the fixed full-dual evaluation code necessarily inverts three. Allowing repeated coordinates overcomes this obstruction in every target of dimension at most three: exact integer certificates give mass 16, and exact auxiliary colimits lift them to actual embedding equalizers. For the natural target order, masses 12 and 784 already combine to mass 4. We also prove that every countable subcategory of a total small category lies in a countable total subcategory preserving any countable list of exact and nonexact coefficient rings. Thus a counterexample to the all-prime implication for total categories, if one exists, has countably many morphisms. We strengthen this reduction to a category with a strict natural-number degree and finite incoming slices, preserving its entire profile of exact coefficient rings. The construction gives a faithful functor and an exact left Kan extension for a countable category. We give complete proofs of the relation-image and saturation criteria that isolate two further questions. The general amenability implication under the strong amalgamation hypotheses and the all-prime implication under total asphericity remain undecided.",
+"authors": [
+"Floris Alderliefste"
+],
+"categories": [
+"math.CT",
+"math.CO",
+"math.AT",
+"math.LO"
+],
+"link": "https://hexagonmath.org/abs/2611.01430v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01430v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 4,
+"reasons": [],
 "watched_authors": []
 },
 {
@@ -499,6 +523,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2611.01428",
+"title": "Counterexamples to Erdős Problem 1075",
+"abstract": "Erdős conjectured that, for every fixed \\(r\\ge3\\), there is a constant \\(c_r>r^{-r}\\) such that, for every \\(\\varepsilon>0\\), every sufficiently large \\(r\\)-uniform hypergraph on \\(N\\) vertices with at least \\((1+\\varepsilon)(N/r)^r\\) edges contains a subgraph on \\(m\\to\\infty\\) vertices with at least \\(c_rm^r\\) edges. We give counterexamples for every \\(r\\ge5\\). Consequently \\(r!/r^r\\) is the smallest non-jump for \\(r\\)-uniform hypergraphs for every \\(r\\ge5\\). The counterexamples come from explicit \\(5\\)-uniform hypergraphs \\(G_n\\) whose Lagrangians satisfy \\[5^{-5}\\left(1+\\frac1{4(3n)^{3}}\\right)\\le\\lambda(G_n)\\le5^{-5}+\\frac1{4!n}.\\] Blow-ups of \\(G_n\\) give the counterexamples for \\(r=5\\), and adjoining \\(r-5\\) new vertices to every edge gives them for every \\(r\\ge6\\). The proof is formalized in Lean 4.",
+"authors": [
+"Qiyuan Gu"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2611.01428v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01428v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2611.01368",
 "title": "Counterexamples to negative correlation in the random-cluster model for $0\\le q < 1$",
 "abstract": "We construct finite simple graphs in which two edges are positively correlated in the homogeneous random-cluster model for sufficiently small $q > 0$, as well as under the uniform measure on connected spanning subgraphs. This refutes the random-cluster negative-correlation conjecture in the regime $0 \\le q < 1$, including conjectures of Grimmett and Winkler (2004) and Semple and Welsh (2008). By matroid duality, we also obtain regular basis-Rayleigh matroids whose uniform measures on independent sets violate negative correlation, refuting a conjecture of Wagner (2008). The corresponding negative-correlation conjecture for spanning forests of graphs remains open.",
@@ -646,6 +691,29 @@
 "source": "hexagon",
 "announce": "new",
 "date": "2026-11-29",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01427",
+"title": "Factoring every integer $N\\ge2$ in expected randomized bit time $L_N[1/3, 1.9431417]$ assuming RH, GRH for Dirichlet $L$-functions and the corrected KeyBreak estimates",
+"abstract": "We give a randomized algorithm that outputs the complete prime factorization of every integer $N\\ge2$ and, for each fixed $N$, runs in expected bit time $L_N[1/3, 1.9431417+o(1)].$ The bound assumes the Riemann hypothesis, GRH for Dirichlet $L$-functions and the analytic estimates of the KeyBreak manuscript with published errata; it also uses the zero-free strip $\\mathrm{Re}(s)>31/32$ for Dedekind zeta functions claimed unconditionally by Cureton and Thorner (unrefereed preprint). Appendix B proves that the algorithm runs on a multitape Turing machine within these costs. KeyBreak's analysis of a similar descent gives $2.97$; the heuristic constant of the number field sieve is $(64/9)^{1/3}\\approx1.923$. We close most of that gap with three main ideas: a descent cutoff that shrinks the excess above the factor base; elliptic-curve screening of private primes, made rigorous by a new estimate for smooth group orders in short intervals; and timed recursive calls on the residual coordinates. We also show where this design stops. Certifying a nontrivial split costs a private screen on every row; in the certified private-row model this keeps the constant above $1.923$, and whether that model covers rounds r41–r44 is unchecked. A proposed route below $1.923$ fails because its rank hypothesis is false on balanced semiprimes. The result is asymptotic and is not a cryptographic break. Every coefficient comes with exact-arithmetic ledgers and independent AI audits.",
+"authors": [
+"Diana Sulmone"
+],
+"categories": [
+"math.NT",
+"cs.CC",
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2611.01427v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01427v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
 "ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
@@ -1388,6 +1456,27 @@
 "announce": "new",
 "date": "2026-11-29",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01429",
+"title": "Tokushige's Problem 12 at k = 6: an exact computational proof",
+"abstract": "We establish the case $k = 6$ ($n = 19$) of Tokushige’s Problem 12. For every ordered list of nineteen centres, at least 9 355 341 words satisfy all the simultaneous distance inequalities. The proof combines an exact optimization of the first three constraints with individual bounds for the remaining active constraints. A nine-type profile representation and a group action reduce the joint optimization to 123 695 orbits. Two exact algorithms give identical counts on every orbit, with minimum 34 587 000; a related implementation over 246 675 translation representatives agrees. An additional row-decomposition algorithm evaluates all 2 220 075 raw profiles, with the three first-layer targets counted separately, and agrees throughout. Complete source code and result tables accompany the note; verification of their coefficients requires recomputation. The result concerns the strengthened property, not the already reported burning number of the ternary Hamming graph. The global lower bound is not asserted to be optimal.",
+"authors": [
+"Angelo Mellino"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2611.01429v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01429v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
