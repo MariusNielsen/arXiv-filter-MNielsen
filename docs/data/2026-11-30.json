@@ -1,6 +1,6 @@
 {
 "day": "2026-11-30",
-"updated": "2026-11-30T20:11:33+00:00",
+"updated": "2026-11-30T22:51:57+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -1243,6 +1243,30 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2611.01508",
+"title": "A Negative Answer to Perry's Multiplane Gravitational Lensing Product Question: Explicit Counterexamples and Formal Proof in Lean 4",
+"abstract": "For a single-plane point-mass gravitational lens with $g \\ge 2$ positive point masses at distinct positions, the sharp maximum number of images is $5g - 5$ (Rhie 2003; Khavinson--Neumann 2006). For a $K$-plane point-mass lens with $(g_1, \\dots, g_K)$ positive masses across $K$ ordered cosmological planes, Perry (Anal. Math. Phys. 2021) asked whether the product bound $N \\le \\prod_{i=1}^K 5(g_i - 1)$ holds, and Keeton, Lundberg, and Perry (J. Math. Phys. 64, 032502, 2023) established the constructive lower bound $N_{\\max}(g_1, \\dots, g_K) \\ge \\prod_{i=1}^K (5g_i - 5)$ for all $g_i \\ge 2$, reiterating that sharpness remained open. We answer Perry's question in the negative for every $K \\ge 2$ with an exponential margin. First, we construct an explicit two-plane $(2,2)$ lens with pure-integer flat-space cosmological distances $D = (1, 13, 625)$ ($\\beta_{01} = 625/676$) producing $29 > 25$ pairwise distinct, pole-avoiding, nondegenerate physical images on $\\|w\\|_\\infty \\le 10^{-8}$; an exact $D_2$-reduced homotopy-free algebraic certification via pandsysroots 0.34.0 and pandroots 0.31.0 accounts for all $33 = 1 + 8 + 8 + 16$ complex non-pole solutions of this lens ($29$ real physical images plus $4$ non-real). Second, we construct an explicit three-plane $(2,2,2)$ lens at $D = (1, 13, 550, 625)$ (a $12\\%$ observer-source gap) producing $145 > 125$ nondegenerate physical images on $\\|w\\|_\\infty \\le 10^{-12}$. Third, we prove a universal cosmological block-composition theorem establishing that for every $K \\ge 2$, there exists a physical $K$-plane lens with $g_i = 2$ strictly positive point masses at pairwise distinct positions in every plane satisfying $N_{\\max}(2,\\dots,2) \\ge 29^{\\lfloor K/2 \\rfloor} 5^{K \\bmod 2} > 5^K$, exceeding the product bound by the exponential factor $(29/25)^{\\lfloor K/2 \\rfloor} = (1.16)^{\\lfloor K/2 \\rfloor}$ and raising the lower growth rate to at least $\\sqrt{29}^K \\approx (5.3852)^K$. Seven supporting records are also certified (254 total kernel-verified images across 9 lenses). All 11 top-level theorems are formally verified in Lean 4.36.0 / Mathlib4 with zero sorry, zero native_decide, and strictly standard axioms [propext, Classical.choice, Quot.sound].",
+"authors": [
+"Ivan BESEVIC"
+],
+"categories": [
+"math.MP",
+"math.CV",
+"math.LO",
+"math.NA"
+],
+"link": "https://hexagonmath.org/abs/2611.01508v2",
+"pdf": "https://hexagonmath.org/pdf/2611.01508v2",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2404.01132",
 "title": "A new approach to flatness in the category of quasi-coherent sheaves",
 "abstract": "Recently, many authors have studied certain properties of modules such as projectivity, injectivity and flatness from an alternative point of view. This way, Durgun has introduced absolutely pure domains of modules as a mean to gauge the extent of the flatness of any given module (so not just to determine whether or not the module is flat). In this paper, we develop a new treatment of the goemetric flatness in the category of quasicoherent sheaves which shed more light on some of its various important aspects. Namely, in terms of this new approach, some classical schemes are characterized, some new results are established and also known ones are generalized.",
@@ -1986,6 +2010,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2611.01510",
+"title": "Branching random walks on hyperbolic groups: limit measure and speed spectrum",
+"abstract": "Consider a supercritical branching random walk on a non-elementary hyperbolic group, with mean offspring number $\\lambda>1$ and a finitely supported step law of drift $\\ell$ and entropy $h$. The normalised empirical measures are known to converge to a random measure $\\mu_\\infty$ on the Gromov boundary. We prove that $\\mu_\\infty$ is exact dimensional, of dimension $\\min(\\log\\lambda,h)/(\\ell\\log a)$ in a visual metric of parameter $a$, and that it is singular with respect to harmonic measure when $\\lambda\\le e^h$ and absolutely continuous when $\\lambda>e^h$. For symmetric walks, the dimension of $\\mu_\\infty$ is strictly smaller than the dimension of the limit set when $\\lambda<e^h$, and on groups that are not virtually free for every $\\lambda$. Both dimensions are governed by one function of the speed of the rays of the genealogical tree, which bounds the dimension of the set of boundary points reached at each speed, with equality for symmetric walks in the transient regime. Together with an occupation estimate for the Green function at the spectral radius, this gives a new proof, without Ancona inequalities, of the formula of Sidoravicius–Wang–Xiang and Dussaule–Wang–Yang for the dimension of the limit set.",
+"authors": [
+"David Geldbach"
+],
+"categories": [
+"math.PR",
+"math.GR"
+],
+"link": "https://hexagonmath.org/abs/2611.01510v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01510v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2611.01354",
 "title": "Bresinsky's problem (1975) has a negative answer",
 "abstract": "Fix $e \\ge 2$ positive integers $n_1 < \\dots < n_e$ with $\\gcd(n_1, \\dots, n_e) = 1$, none a nonnegative integer sum of the others; the additive monoid $S = \\langle n_1, \\dots, n_e \\rangle \\subseteq \\mathbb{N}$ of all nonnegative integer combinations is a numerical semigroup of embedding dimension $\\operatorname{edim}(S) = e$. Its minimal presentation size $\\rho(S)$ is the minimum number of basic sum-relations from which all others follow—equivalently, the minimum number of binomial generators of the defining toric ideal of the monomial curve ring $\\Bbbk[S] = \\Bbbk[t^{n_1}, \\dots, t^{n_e}]$. The semigroup $S$ is symmetric if every integer $z \\in \\mathbb{Z}$ satisfies $z \\in S \\iff F(S) - z \\notin S$, where $F(S) = \\max(\\mathbb{Z} \\setminus S)$ is its largest gap (equivalently, $\\Bbbk[S]$ is Gorenstein). Setting $S(e) := \\sup\\{\\rho(H) : H \\text{ symmetric},\\; \\operatorname{edim}(H) = e\\}$, Bresinsky proved in 1975 that $S(4) = 5$ even though $\\rho$ is unbounded for general $4$-generated numerical semigroups, and asked whether $S(e) < \\infty$ for every $e$. Every case $e \\ge 5$ has remained open for fifty-one years. We settle Bresinsky's problem in opposite directions across embedding dimensions by self-contained, computer-free proofs. For $e = 8$, we construct an explicit family of symmetric semigroups $H_8(m)$ ($m \\ge 2$), with generators forming an affine image of the Boolean cube $\\{0, 1\\}^3$, satisfying $\\rho(H_8(m)) \\ge m - 1$; inductive gluing yields symmetric $e$-generated semigroups $H_e(m)$ with $\\rho(H_e(m)) \\ge m + e - 9 \\to \\infty$, proving $S(e) = \\infty$ for all $e \\ge 8$. Along $H_e(m)$, all interior graded Betti numbers $b_i(\\Bbbk[H_e(m)])$ ($1 \\le i \\le e - 2$, the interior syzygy ranks) diverge together over every field $\\Bbbk$ while the Cohen-Macaulay type $b_{e-1}$ stays $1$, refuting both Stamate's (2018) problem and the Moscariello-Sammartano uniform boundedness problem in every interior homological degree for all $e \\ge 8$. In contrast, for $e = 5$ an order-theoretic method on minimal relations grouped by generator support yields the quadratic bound $\\rho(S) \\le 5 + 75\\,t(S)^2$ in terms of Cohen-Macaulay type $t(S) \\ge 1$. Combined with published type bounds of Moscariello ($t(S) \\le 473$ for almost-symmetric semigroups) and Moscariello-Strazzanti ($t(S) \\le 40$ for non-almost-symmetric nearly Gorenstein semigroups), this gives $\\rho(S) \\le 16{,}779{,}680$ across both classes ($\\le 120{,}005$ in the latter). Refining the same method in the symmetric case ($t(S) = 1$, where $\\rho \\le 80$ already follows) gives $S(5) \\le 60$ unconditionally, removing Bresinsky's 1979 four-sum hypothesis $n_i + n_j = n_h + n_k$ for four distinct indices and leaving only the dimensions $e \\in \\{6, 7\\}$ open. These results are verified in Lean.",
@@ -2293,6 +2339,28 @@
 "source": "hexagon",
 "announce": "new",
 "date": "2026-11-29",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01516",
+"title": "Computability of the measure of hyperbolic parameters in the logistic family",
+"abstract": "We show that the Lebesgue measure of the set of parameters for which the logistic map has an attracting periodic orbit is a computable real.",
+"authors": [
+"Michael Yampolsky"
+],
+"categories": [
+"math.DS",
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2611.01516v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01516v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
 "ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
@@ -3361,6 +3429,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2611.01509",
+"title": "Frequencies of digit blocks in sparse Lambert sums",
+"abstract": "We give the limiting frequency of every finite block in the base-$b$ digits of $\\sum_{d\\in D}(b^d-1)^{-1}$ for any integer $b\\ge2$ and any infinite set $D$ of pairwise coprime exponents $d\\ge2$ with summable reciprocals. Every block has positive frequency, although the expansion is nonnormal. In base two, taking the prime squares as exponents gives a limiting proportion of ones between $0.383422$ and $0.385089$. For signed integer weights $a_d$ with $\\sum_d |a_d|/d<\\infty$, we also determine the singular limiting distribution of the shifted fractional parts, allowing arbitrary common factors among the exponents. In each irrational sum, every block that occurs has positive limiting frequency.",
+"authors": [
+"twinheterodox"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2611.01509v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01509v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2611.01461",
 "title": "Full Frobenius monodromy of theta curves, after Grothendieck and Mumford",
 "abstract": "Grothendieck's hypersurface programme studies relative Frobenius local systems, and Mumford's theta groups describe the sections of polarized abelian varieties. On every ordinary principally polarized abelian surface in characteristic two, we determine the relative mod-two monodromy in every complete system |3d Theta|. For odd d its geometric image is GL_(9d^2-1)(F_2); for even d it is the full pointwise stabilizer of three invariant covectors. The arithmetic image is the entire inverse image of the actual Galois permutation action on the nonzero points of the dual Verschiebung kernel. The proof begins with Oda's simplicity theorem and an exact theta-coordinate calculation in degree one. Nodal unions then give a natural GL_8(F_2) subgroup in every degree. We prove that the full coherent Hasse divisor, including singular members, is geometrically integral of degree 9d^2: a cubic slice exhausts its possible components, and regrouping algebraically twisted cubic divisors joins them. Its single inertia class makes the varying part absolutely irreducible; a full-stabilizer criterion determines the group.",
@@ -3468,6 +3557,28 @@
 "announce": "new",
 "date": "2026-11-30",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01515",
+"title": "Generation and indexing near functional digraphs",
+"abstract": "We examine generation and direct indexing of unlabelled graphs close to partial functions, in response to research directions of Defrain, Porreca and Timofeeva. Earlier iterator and string algorithms answer part of the functional-digraph programme. For exact directed branching excess $k$, we give a deterministic generator with full delay $O_k(n\\log^3(n+2))$ and $O_k(n\\log^2(n+2))$ working words, allowing both input degree caps and optional loop exclusion, for the possibly disconnected class. A quadratic-delay, linear-space construction also permits connectedness. Finite kernel actions and implicit weighted alphabets give counting, ranking and unranking with polynomial degrees independent of $k$. The undirected extension permits arbitrary tree and unicyclic components under the sum of positive component excesses; a weighted bracelet oracle handles reflection symmetries without enumerating its alphabet. We derive same-class baselines from earlier generation and indexing methods, including quadratic-delay generation with linear space for the possibly disconnected class, and identify the additional arguments needed for the sharper bounds. Two established deterministic string data structures support the same generation bound. A reorganized evaluation of an older bracelet recurrence also matches the sparse oracle's numerical budget, conditionally on a correct counting interpretation of its states. The limitations identified for that recurrence's stated interface do not exclude other polynomial counting adaptations. We give explicit bit costs, distinguish classical ingredients from the quantitative compositions established here, and state the remaining representation and algorithmic boundaries. Historical priority of the combined results is not asserted. Complete proofs and detailed source comparisons are provided in a separate technical companion. The main paper also states linear-bit functional generation, constant-amortized maintenance of outgoing-target arrays, and the equality class of the stated $4k$ reduction bound. An expanded literature review explains which original questions are already answered by earlier work, which answers require a further deduction, and what remains to be established.",
+"authors": [
+"Nuutti Kuosa"
+],
+"categories": [
+"math.CO",
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2611.01515v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01515v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3611,6 +3722,28 @@
 "announce": "replace-cross",
 "date": "2026-11-30",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01505",
+"title": "Hecke generation and specialization for affine spherical homogeneous spaces",
+"abstract": "Let \\(X=H\\backslash G\\) be a smooth affine spherical homogeneous space of connected reductive groups, with connected stabilizer in the open Borel orbit. Over the complex numbers every orbit intersection complex on the loop space occurs, up to shift, as a summand of a single Hecke translate of the basic arc. The translates generate the bounded-support equivariant category. For a split arithmetic model, one finite exceptional set suffices to compare every graded orbit multiplicity with its Betti value, for all geometric finite fibers and all invertible coefficient primes. Under split rational Cartan data we also determine Frobenius on the multiplicity spaces. The splitting comes from the partial trace of a projector whose rank can be computed before generation is known. The main result of this paper was obtained using the Pharos system.",
+"authors": [
+"Haoshuo Fu"
+],
+"categories": [
+"math.AG",
+"math.RT"
+],
+"link": "https://hexagonmath.org/abs/2611.01505v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01505v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -4802,6 +4935,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2611.01507",
+"title": "Pittel's second-moment conjecture for nearly balanced stable matching markets is false, and with one extra worker the true order is $(\\log n)^2$",
+"abstract": "Consider a two-sided matching market with $n$ firms and $n+1$ workers whose preference lists are independent and uniformly random, and let $S_n$ be the number of stable matchings. Pittel (arXiv:1701.08900) proved $\\mathbb{E}[S_n]\\sim n/(e\\log n)$ and conjectured that $\\mathbb{E}[S^2]=O(\\mathbb{E}[S]^2)$ whenever the two sides have asymptotically equal sizes, as in the balanced case treated by Lennon and Pittel. We prove that with one extra worker the second moment is of order $n^2$: there is an absolute constant $C$ with $n^2/C\\le\\mathbb{E}[S_n^2]\\le Cn^2$ for all $n$. Hence $\\mathbb{E}[S_n^2]/\\mathbb{E}[S_n]^2$ is of exact order $(\\log n)^2$, and the conjecture fails at this precise rate. We also show $\\liminf\\mathbb{E}[S_n^2]/n^2\\ge1/(2e^3)$ and conjecture that this is the limit. For $d\\ge1$ extra workers with $d/n\\to0$ we prove that the ratio is unbounded, so the conjecture fails for every sequence to which it applies. The proofs rest on an exact integral formula for the probability that two given matchings are both stable, and on one feature of it: firms that change partner in the same direction reinforce one another. As a result, in the market conditioned on a given matching being stable, the expected number of other stable matchings that differ from it on many more than $\\sqrt n$ firms, up to about $n/\\log n$, is not small, provided almost all of these firms prefer the same one of the two. A heuristic computation suggests that the same mechanism accounts for the term $\\frac12e^{-3}(n\\log n)^2$ in the theorem of Lennon and Pittel. A large second moment does not by itself say that a typical market has many stable matchings; that question is left open. Status: the bare refutation for one extra worker is machine-checked in Lean 4 and merged in a public repository; the two-sided bound for one extra worker and the refutation for general $d$ are paper proofs, checked step by step by independent AI-assisted readings, and the exact formula on which they rest is confirmed by exact computation for $n=2$ to $5$; these results have not yet been peer reviewed.",
+"authors": [
+"Tohid Atashbar"
+],
+"categories": [
+"math.PR",
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2611.01507v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01507v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2611.37416",
 "title": "Polynomial solutions of the Monge-Amp\\`ere equation in four variables: affine directions and the Legendre transform",
 "abstract": "Let $\\phi$ be a polynomial in four variables over an algebraically closed field of characteristic zero whose Hessian determinant is a nonzero constant, that is, a polynomial solution of the Monge-Amp\\`ere equation. Recently Q. Tang stated in a Hexagon preprint that the gradient of $\\phi$ is a polynomial automorphism unless $\\phi$ is, in suitable linear coordinates, the doubling $x_3C(x_1,x_2)+x_4A(x_1,x_2)+E(x_1,x_2)$ of a non-injective Keller map $(C,A)$ of the plane, and proposed a strategy of proof. Following this strategy, we give a complete proof of the stronger statement that $\\phi$ has an affine direction, a vector $v\\neq0$ with $D_v^2\\phi=0$, so that a single vector is isotropic for all the quadratic forms $\\operatorname{Hess}\\phi(x)$. A partial Legendre transform then gives the dichotomy. If the gradient of $\\phi$ is a polynomial automorphism, the Legendre transform of $\\phi$ is again a polynomial. The dichotomy shows that the Hessian conjecture in four variables is equivalent to the planar Jacobian conjecture. Every real solution with negative Hessian determinant has a polynomial Legendre transform. For solutions with a direction of degree at most two, in particular in degree at most six, we give a second proof by homogeneous layers. We also show that a polynomial in three variables with vanishing bordered Hessian depends on two linear forms, and that the five-variable potentials of Meng and Yang have neither an affine direction nor a constant pivot.",
@@ -5007,6 +5162,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2611.01506",
+"title": "Questions on finite quantum permutations",
+"abstract": "We study faithful actions of finite quantum groups on finite sets. For the bicrossed product $E_n$ coming from the factorization of $S_n$ into a cycle and a point stabilizer, with $n\\geq4$, such an action exists exactly when $n$ has at least 2 distinct prime factors, and in the first case, $n=6$, the least number of points is 7. For a transitive action on $N\\geq2$ points, the Haar mass of the derangements is at least $(N-1)/|G|$. At orbit index 5 we determine the possible block sizes of $C(G)$, and at indices 5 and 6 we determine the possible diagonal ranks and the orders of the quantum stabilizers. For the finite Weyl twists we characterize classicality and compute the law of the main character. On 4 points we find the flat covers of all finite transitive actions, prove stationarity at height one, and describe the higher orbitals of the dihedral and dicyclic families by 3 possible steps on the square. On 6 points the least heights for inner faithfulness and stationarity can differ, and both are unbounded.",
+"authors": [
+"Teo Banica"
+],
+"categories": [
+"math.QA",
+"math.RA"
+],
+"link": "https://hexagonmath.org/abs/2611.01506v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01506v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2611.37454",
 "title": "Rational cohomology of the space of equations of GIT-stable plane quartic curves",
 "abstract": "We study the space of equations of GIT-stable quartic curves in the complex projective plane, that is, of plane quartics with neither a triple point nor a tacnode. We compute the rational cohomology of this space as a graded vector space, together with its mixed Hodge structure. The computation uses the Gorinov--Vassiliev method of conical resolutions: we construct a conical resolution of the discriminant and determine the resulting spectral sequence, including all of its differentials, from which the result follows. This result is the basis of two follow-up papers, which determine the cohomology rings of this space, of the space of GIT-stable quartic curves and of their moduli space.",
@@ -5064,6 +5241,27 @@
 "announce": "new",
 "date": "2026-11-30",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01512",
+"title": "Regular clusters and the Černý bound: a proof by returns, free slots and adjugates",
+"abstract": "A synchronizing automaton has a word that sends every state to one state. The Černý conjecture asks whether every synchronizing automaton with n states has such a word of length at most (n−1)². Let a synchronizing automaton have n states and a subset C of size m. Suppose some letters act on C as generators of a regular permutation group, and every word of length s over those letters sends all states into C. We prove the relative extension theorem and the reset bound (m−1)(n−1)+ms, which implies the Černý bound for this class. The case C = Q, where C is the whole state set, shows that every finite group is a Černý group. The proof is formalized in Lean 4 with Mathlib.",
+"authors": [
+"John Thompson"
+],
+"categories": [
+"cs.FL"
+],
+"link": "https://hexagonmath.org/abs/2611.01512v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01512v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -5511,6 +5709,50 @@
 "announce": "new",
 "date": "2026-11-30",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01511",
+"title": "The Alon–Tarsi constants of orders 11 to 16",
+"abstract": "The Alon–Tarsi constant $\\mathrm{AT}(n)$ is the difference between the numbers of even and odd Latin squares of order $n$ whose diagonal entries all equal a prescribed symbol, divided by $(n-1)!$. I compute $\\mathrm{AT}(n)$ for $11 \\le n \\le 16$, extending the previously known range $n \\le 10$; $\\mathrm{AT}(16)$ has 77 decimal digits. For $n = 12, 14, 16$ the values give the difference between the numbers of even and odd Latin squares of order $n$, the quantity in the Alon–Tarsi conjecture, and, through a theorem of Aharoni and Loebl, the same difference for reduced Latin squares of orders 13, 15 and 17. A Schur complement and the dual Cauchy identity express $\\mathrm{AT}(n)$ as a weighted sum, over partitions, of traces of compositions of four linear maps between permutation-fixed subspaces of Schur modules. For even $n$, a second formula in the same traces restricts the sum to partitions with at most $n-1$ columns, making the computation of $\\mathrm{AT}(16)$ feasible. The traces are computed modulo primes, and the values are reconstructed uniquely by the Chinese remainder theorem, using a $p$-adic divisibility theorem and explicit a priori bounds proved in the paper. For $n = 15$ the reconstruction also uses a congruence of Berndsen.",
+"authors": [
+"Nils Juenemann"
+],
+"categories": [
+"math.CO",
+"math.RT"
+],
+"link": "https://hexagonmath.org/abs/2611.01511v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01511v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2611.01514",
+"title": "The amplituhedron is a ball",
+"abstract": "We show that the tree amplituhedron for the physical case $m= 4$ is closed ball.",
+"authors": [
+"Thomas Lam"
+],
+"categories": [
+"math.CO",
+"math.GT"
+],
+"link": "https://hexagonmath.org/abs/2611.01514v1",
+"pdf": "https://hexagonmath.org/pdf/2611.01514v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-11-30",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
