@@ -1,6 +1,6 @@
 {
 "day": "2026-12-01",
-"updated": "2026-12-01T06:05:01+00:00",
+"updated": "2026-12-01T07:05:21+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -82,6 +82,49 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00069",
+"title": "A $(1/2+c)n$ Lower Bound for Queen Domination",
+"abstract": "Suppose every square of an $n\\times n$ chessboard contains a queen or shares a row, column, or diagonal with one. Answering a question of Kong, we prove that for some absolute constant $c>0$ and all sufficiently large $n$, every such placement has at least $(1/2+c)n$ queens.",
+"authors": [
+"Samuel Korsky"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00069v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00069v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00048",
+"title": "A brief initiation to quantum graphs",
+"abstract": "We develop graph theory over the finite quantum spaces, with the quantum graphs being defined in the simplest possible way, as corresponding to arbitrary adjacency matrices over the quantum space of vertices. We discuss the basic theory, the quantum symmetries, the products and the Cayley graphs, then walks, the Laplacian and connectivity, trees and cycles, spectral theory, colorings and independence, planarity, extremal questions and random graphs, and flows, networks and random walks.",
+"authors": [
+"Teo Banica"
+],
+"categories": [
+"math.QA",
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00048v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00048v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00032",
 "title": "A lower-bound construction for the cube",
 "abstract": "How many edges can an $N$-vertex graph have without containing the graph of the three-dimensional cube? This is the cube case of an extremal problem of Erdős and Simonovits. The project constructs cube-free graphs with at least $(c-o(1))N^{3/2}$ edges, where $c=\\sqrt{(40\\sqrt{10}-112)/27}=0.732603\\ldots$. For comparison, doubling each vertex of a polarity graph gives coefficient $1/\\sqrt2=0.707106\\ldots$. The order of growth of the extremal number remains open.",
@@ -143,6 +186,27 @@
 "announce": "new",
 "date": "2026-12-01",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00066",
+"title": "An Erdős–Turán Law for Comparable-Rate Luce Permutations",
+"abstract": "We prove the classical Erdős–Turán central limit theorem for the logarithm of the order of a Luce permutation with arbitrary positive rate arrays whose maximum-to-minimum ratios remain bounded. The centering is one half of the squared logarithm of the permutation size, and the variance scale is one third of its cubed logarithm. The proof combines an exact marked clock switch, quantitative one- and two-root endpoint estimates, a weighted characteristic-function equation, and a rate-oriented three-clock identity controlling the product-to-least-common-multiple discrepancy. No regular profile, ordering of rates, or Poisson–Dirichlet limit is assumed. We also obtain exact-mean centering, a first-order law in L1, and conditional Gaussian convergence in probability for independent random rate environments with tight rate ratios. This gives a partial answer to the order question of Chatterjee, Diaconis, and Kim in the comparable-rate class; it does not treat arbitrary unbounded-ratio arrays.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.00066v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00066v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -323,6 +387,28 @@
 "announce": "new",
 "date": "2026-12-01",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00050",
+"title": "Cokernel torsion and the kernel forms of the AJ conjecture",
+"abstract": "We give an algebraic framework organizing the kernel forms of the $\\mathrm{SL}_2$ AJ conjecture around the $(1+t)$-torsion $\\mathcal{T}_K=(\\operatorname{coker}\\Theta)[1+t]$ of boundary evaluation. An exact sequence reduces exact and radical peripheral AJ to vanishing and support conditions on $\\mathcal{T}_K$, while after meridian localization Theorem U drops classical surjectivity from the divisibility upper bound and a divided first-order operator supplies curvewise multiplicity lower bounds. All numbered algebraic theorems and abstract interface wrappers are kernel-verified in Lean 4.36.0 (Tier A); instantiating these hypotheses for actual knots and matching literature conventions remains external (Tier B: [external topology input] and [literature match]). We complement the algebra with computations on $8_{11}$ and other two-bridge knots and state Conjecture D1 (Tier C, [UNFORMALIZED / CONJECTURAL]).",
+"authors": [
+"Hoang-An Andy Nguyen"
+],
+"categories": [
+"math.GT",
+"math.QA"
+],
+"link": "https://hexagonmath.org/abs/2612.00050v3",
+"pdf": "https://hexagonmath.org/pdf/2612.00050v3",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -526,6 +612,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00063",
+"title": "Exact Divisor Densities and a Finite-to-Global Certification of Integer Maximizers",
+"abstract": "We describe an exact-arithmetic certificate scheme for identifying the integer endpoint that maximizes the density of integers having exactly one divisor in an open interval $(n,m)$. Two elementary bounds reduce an infinite endpoint range to a finite sweep, a chain of bounded intervals and one tail inequality. We derive three prime-valuation algorithms for the required densities and report certificate-based candidate classifications for each fixed $n=4,\\ldots,20$. The listed maximizing endpoints are $9,12,12,15,18,20,22,24,24,32,32,32,32,38,38,44,44$. The finite-to-global criterion is proved here; the numerical classification depends on the correctness of the supplied exact density entries. All 17 logical certificates were rechecked; an additional inclusion-exclusion implementation reproduces all 17 peak values. No general formula, independent human review or priority is claimed.",
+"authors": [
+"Steven Minh Phat Duong"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00063v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00063v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00058",
 "title": "Exponential Periods and Factorial Moments",
 "abstract": "We relate factorial moments of complex polynomials to compact exponential periods on simplices. An exact radial limit depends only on the highest two homogeneous layers and tolerates arbitrary complex lower-degree terms. We compute the first correction with an $O(m^{-2})$ remainder; it also detects eventual nonvanishing when the leading period vanishes. Using the linear comparison theorem of Paper V, we obtain explicit families with eventually nonzero factorial moments in every dimension. One family allows every nonzero algebraic phase parameter, with degree increasing with dimension. A second family has degree four in every dimension; a characteristic-five twisted-remainder argument supplies one parameter class uniformly in the dimension. Exact coprimality calculations remove its parameter exceptions through dimension 103. A block-radial limit gives nonflat families with arbitrarily many active angular variables and arbitrary lower-degree cross-block couplings. Algebraic specialization of any hypothetical infinite set of zero moments extends eventual nonvanishing to the indicated complex-parameter families, even when their limiting period vanishes. The threshold may depend on the parameters; no uniform threshold is asserted. No unrestricted Factorial Conjecture or arbitrary-simplex nonvanishing theorem is asserted.",
@@ -658,6 +765,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00067",
+"title": "Functional Erdős–Turán and Total-Cycle Laws for Comparable-Rate Luce Permutations",
+"abstract": "For Luce permutations with arbitrary comparable positive rate arrays, we prove joint functional convergence of the logarithmic-scale cycle-count process and truncated logarithmic order to a common Brownian field. The limit is a standard Brownian motion together with the stochastic integral of the logarithmic scale against that motion; the normalized endpoint correlation is the square root of three divided by two. The main intermediate theorem approximates the entire growing intermediate cycle-count vector by independent Poisson variables in total variation, using a marked-switch Campbell identity and a dimension-free Poisson Stein argument. A monotone product-to-least-common-multiple discrepancy transfers the additive process uniformly in time. Further conclusions include a bounded-weight Gaussian field, uniform exact-mean centering, an empirical logarithmic cycle-length Brownian bridge, and conditional functional convergence for independent random environments with tight rate ratios. The classical uniform-permutation process and bridge results of DeLaurentis and Pittel are explicitly credited. The result gives a joint functional answer to the cycle/order questions in the comparable-rate class.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.00067v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00067v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00007",
 "title": "Grothendieck's collar question: hyperbolic metrics need not increase",
 "abstract": "Grothendieck asks how the hyperbolic metric with geodesic boundary changes when an inward collar is removed from a bordered conformal surface. We give the exact nonlinear boundary problem and its shape derivative, and prove that the answer depends on the shape of the cut. Constant normal-width cuts increase the metric strictly. On every compact hyperbolic surface with nonempty geodesic boundary, however, analytic inward cuts arbitrarily close to the original boundary can produce a conformal factor with both signs. A completely specified example on a pair of pants is certified by an explicit global supersolution of the nonlinear equation. The input is classical bordered uniformization, the hyperbolic collar theorem and elementary elliptic comparison.",
@@ -781,6 +909,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00003v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00003v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00062",
+"title": "Measure-hyperfiniteness and Borel amenability of countable Borel equivalence relations",
+"abstract": "A countable Borel equivalence relation $E$ is Borel amenable, in the sense of Jackson, Kechris and Louveau, if there are Borel assignments $x\\mapsto p_n^x$ of probability vectors on the classes of $E$ such that $\\|p_n^x-p_n^y\\|_1\\to0$ for all related $x$ and $y$. We show that $E$ is Borel amenable if and only if, for every Borel probability measure $\\mu$, the restriction of $E$ to a $\\mu$-conull Borel set is hyperfinite. We also show that the transfinite hierarchy of Fréchet amenability of Jackson, Kechris and Louveau coincides with Borel amenability at every level, and that the union of an increasing sequence of Borel amenable countable Borel equivalence relations is Borel amenable. The proofs use a diagonal averaging procedure for double sequences of such assignments, a pointwise minimax theorem on standard Borel spaces deduced from the bipolar theorem of Bartl and Kupper, and a countable family of assignments that is dense with respect to every probability measure.",
+"authors": [
+"Konstantin Slutsky"
+],
+"categories": [
+"math.LO",
+"math.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.00062v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00062v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-01",
@@ -968,6 +1118,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00061",
+"title": "Permutation algebras in fusion categories and weak group-theoreticity",
+"abstract": "Let $F:\\mathcal{C}\\to\\mathrm{Vec}$ be a fiber functor on a complex fusion category. Suppose that an algebra object $A$ tensor-generates $\\mathcal{C}$ and that $F(A)$ is the function algebra of a finite set. Must $\\mathcal{C}$ be weakly group-theoretical? A connected summand of $A$ of dimension $m$ yields a module category with $m$ points for the category dual to $F$. The internal end of each point has dimension $q=\\operatorname{FPdim}(\\mathcal{C})/m$, and its dimension after restriction to any fusion subcategory divides $q$. We prove weak group-theoreticity when a tensor-generating summand has $q\\le7$. For $q\\in\\{1,2,3,5,7\\}$ an arbitrary summand gives group-theoreticity, and at $q=4$ it gives weak group-theoreticity. At arbitrary index the point stabilizers of any jointly tensor-generating family of summands generate a subcategory containing the adjoint subcategory of the dual. We also give a reduction in dimension for doubly transitive permutation algebras. The unrestricted question remains open. For a finite intermediate $S_n\\subsetneq K\\subsetneq S_n^+$ with $n\\ge5$, we exclude braidings on $\\operatorname{Rep}(K)$, show that if it is a simple fusion category then it cannot be weakly group-theoretical, and derive divisibility conditions on $|K|$ in the weakly group-theoretical case. At $n=7$ we prove agreement with the noncrossing partition invariants through degree eight and obtain $|K|\\ge3{,}361{,}680$ without a weak group-theoreticity assumption.",
+"authors": [
+"Sébastien Palcoux"
+],
+"categories": [
+"math.QA",
+"math.CT",
+"math.RT"
+],
+"link": "https://hexagonmath.org/abs/2612.00061v2",
+"pdf": "https://hexagonmath.org/pdf/2612.00061v2",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00054",
 "title": "Poisson Approximation and Lattice Edgeworth Expansions for Total Luce Cycles",
 "abstract": "For the total cycle count $K_n$ of a Luce permutation with uniformly comparable exponential-clock rates, we prove an exact-mean Poisson approximation with total-variation error $O(1/\\log n)$ and a sharp Berry-Esseen bound of order $(\\log n)^{-1/2}$. The first lattice Edgeworth expansion identifies the leading Kolmogorov constant $2/(3\\sqrt{2\\pi})$. A second signed Poisson correction and midpoint lattice expansion have error $O((\\log n)^{-3/2})$. More generally we prove a fixed-order signed Poisson-Charlier hierarchy while retaining exact centering and the lattice phase. The switching proof preserves the omitted-cycle count as a passive mark; the companion uniform analytic theorem removes logarithmic losses at every fixed order. These quantitative results address the cycle-count questions of Chatterjee, Diaconis and Kim and Borga, Chatterjee and Diaconis for comparable rate arrays.",
@@ -1060,6 +1233,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00064",
+"title": "Radial Extremality for LRU Caching and the Fill–Holst Conjecture",
+"abstract": "For the independent reference model with positive popularity weights, we prove that uniform popularity uniquely minimizes the exact stationary LRU hit rate for every nonempty, nonfull cache. The hit rate strictly increases along every nonconstant ray from uniform, and the stationary move-to-front search cost strictly decreases in usual stochastic order. We give both a positive pair-square integral formula and an occupancy-Jacobian proof, together with a sharp quadratic lower bound on the gap from uniform. A general path-derivative identity proves monotonicity when logarithmic growth rates are ordered with popularities. Consequently all nontrivial search-cost tails strictly decrease along every nonconstant normalized power family with nonnegative exponent. The Zipf specialization proves the finite-catalogue miss-rate monotonicity conjecture stated by Makowski and Vanichpun. Full Schur-concavity remains false. The original radial results appeared in arXiv:2605.26107v1; the ordered-growth, power-family, and quadratic-gap extensions were added in the December 2026 revision.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.00064v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00064v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00025",
 "title": "Rational tangents from arithmetic correspondences: Grothendieck's geometric splitting question",
 "abstract": "Grothendieck asked how the splittings induced by ordinary tangent vectors can be distinguished inside a completed Kummer packet. For the projective line minus three points over a number field, we recognize precisely those splittings as common images under two open homomorphisms from one finite cover, with local inertia degrees one and two. The proof uses Mochizuki's Hom theorem, marked Belyi maps, and the cusp-packet theorem of Stix. If both homomorphisms are required to be injective, the answer over the rationals is exactly the two tangents with parameters sixteen and minus sixteen. More generally, unequal local degrees force the parameter to be sixteen times a root of unity. For relative curves we identify the cusp normalizer with the punctured normal-line group under an explicit homotopy hypothesis. A generic rational tangent then extends uniquely whenever its section extends. The full generic arithmetic marking determines the geometric subset, whereas a concrete automorphism of an unmarked relative curve diagram does not preserve it. Finally we compute the unit defect in a local test and the exact idelic gluing obstruction over the rationals.",
@@ -1124,6 +1318,27 @@
 "announce": "new",
 "date": "2026-12-01",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00065",
+"title": "Residual-Mass Transform Order for LRU Caching and the Coupon Collector",
+"abstract": "For a positive popularity vector, let the cached mass be the total weight of a size-biased prefix, equivalently a stationary LRU cache, and let the residual mass be its complement. Along every nonconstant ray from uniform popularity, we prove that the entire vector of cached masses across all capacities increases in multivariate increasing-convex order. A common-Gumbel crossing argument gives the coupling, and convexity controls the affine mass scaling. This yields strict joint Laplace-transform monotonicity of residual masses, radial LRU hit-rate and no-miss survival improvements, stochastic increase of every one-step coupon-discovery increment, and increase of all reciprocal residual-mass moments. Exact residual-mass identities connect LRU miss rates and coupon-discovery waiting times. We distinguish these conclusions from known majorization results for partial collection times and give counterexamples to stronger positive-moment and centered-dispersion claims. The result strengthens radial LRU monotonicity; no residual transform order along general power families is asserted.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.00065v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00065v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1208,6 +1423,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00004v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00004v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00068",
+"title": "The Most Unit Cubes a Plane Can Cut: Exact Three-Dimensional Law",
+"abstract": "Subdivide $[0,n]^3$ into $n^3$ unit cubes and cut it once with a real plane, counting every cube whose open interior is met. B\\'ar\\'any and Frankl proved $m(n) \\le 9n^2/4 + 2n + 1$, built a tilted plane cutting $F(n) = \\lfloor(9n^2 + 4n - 17)/4\\rfloor$ cubes for even $n \\ge 4$ (odd $n \\ge 5$ left to the reader), left $230 \\le m(10) \\le 246$ open, and remarked that $F(n)$ could be improved by $2$ for large $n$. We prove unconditionally inside the pure Lean 4 kernel (zero sorry, zero native_decide, standard axioms only, zero external certificates) that $m(n) = F(n)$ and $m(n) < F(n) + 2$ for every $n \\ge 3$ ($m(1)=1$, $m(2)=7$), answering $m(10) = 230$ and refuting the $+2$ remark for all $n \\ge 3$. Specifically, Lean 4 verifies over $\\mathbb{R}$ all $8$ of $8$ main results: the exact law and $+2$ refutation for every $n \\ge 3$, the small-box law for $3 \\le n \\le 32$ (direct bounds at $n = 3, 4$ and $28$ pure-kernel Farkas-BSP trees for $5 \\le n \\le 32$) including $m(10) = 230$, a uniform real-analytic upper bound for all $n \\ge 33$ (without external certificate dependence), the tilted-plane lower bound for all $n \\ge 3$, the universal upper bound $U(n) = \\lfloor(9n^2 + 6n - 20)/4\\rfloor$ for all $n \\ge 2$, and vertex-certificate soundness for all $n \\ge 16$. Classification of all maximizing planes in $[0,n]^3$ and the optimal four-dimensional normal family remain open. Companion result page: https://mathdiscoveries.org/results/cheese-cut",
+"authors": [
+"Tyler B. Hughes"
+],
+"categories": [
+"math.CO",
+"math.MG"
+],
+"link": "https://hexagonmath.org/abs/2612.00068v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00068v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-01",
