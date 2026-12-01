@@ -1,6 +1,6 @@
 {
 "day": "2026-12-01",
-"updated": "2026-12-01T07:05:21+00:00",
+"updated": "2026-12-01T08:05:55+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -163,6 +163,28 @@
 "announce": "new",
 "date": "2026-12-01",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00073",
+"title": "A proof of the one-parameter Böttcher--Wenzel conjecture for \\(q\\ge-1\\) and for structured matrices when \\(q<-1\\)",
+"abstract": "Chruściński, Kimura, Ohno and Singal conjectured a sharp upper bound for the real part of the Hilbert--Schmidt inner product of \\(BA-AB\\) and \\(BA-qAB\\). We prove their conjecture for every real \\(q\\ge-1\\) and all complex \\(n\\times n\\) matrices \\(A,B\\), in every dimension \\(n\\ge2\\). Either squared Frobenius norm in the bound can be replaced by the sum of the squares of the two largest singular values, the squared Ky Fan \\((2),2\\) norm. A projection onto a plane containing a pair of corresponding left and right singular vectors for the largest singular value gives the proof and recovers Audenaert's commutator bound at \\(q=1\\). For \\(q>-1\\), if \\(A\\ne0\\) and \\(B\\ne0\\) attain the original Frobenius bound, both are supported on a common plane. We classify these pairs explicitly at \\(q=0\\). For \\(q<-1\\), the bound holds when either argument has commuting Gram matrices, satisfies a quadratic polynomial identity, or is nilpotent of rank at most two. The proof for nilpotent matrices of rank two in arbitrary dimension includes an exact integer-arithmetic certificate. For an arbitrary first argument we give a necessary and sufficient criterion using a test matrix. At rank two the conjecture is equivalent to nonnegativity of an explicit \\(4\\times4\\) determinant on its entire parameter domain. For fixed \\(q<-1\\) and \\(n\\ge2\\), the Ky Fan bound on the first argument holds throughout a neighbourhood of every \\(A_0\\in M_n(\\mathbb C)\\) with \\(A_0^2\\ne0\\) that is unitarily similar to a \\(2\\times2\\) block extended by zeros. We also identify the lower bound at \\(q=0\\) implied by the conjecture as \\(q\\to-\\infty\\).",
+"authors": [
+"Jérôme Nicolas"
+],
+"categories": [
+"math.FA",
+"math-ph"
+],
+"link": "https://hexagonmath.org/abs/2612.00073v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00073v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -459,6 +481,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00074",
+"title": "Counterexamples to two further conjectures of Kac",
+"abstract": "We give counterexamples to generalized Kac--Weisfeiler divisibility in every positive characteristic and disprove the geometric-quotient form of Kac's affine-cell conjecture (1983). The quiver arguments also yield counterexamples to the cellular tree normal form conjecture of Kinser and Weist (2019) for every nonprimitive Schur root.",
+"authors": [
+"Qiyue Tang"
+],
+"categories": [
+"math.RT",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.00074v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00074v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00029",
 "title": "CUE derivative laws after Killip and Nenciu, with a correction to an unequal-moment determinant",
 "abstract": "Killip and Nenciu represented Haar unitary characteristic polynomials by independent Verblunsky coefficients. We use that representation to give an exact state recursion for the squared derivative at a fixed point of the unit circle, together with a probability kernel whose terminal law is an arcsine measure. In rank three this yields an explicit compactly supported measure, an exact quotient by complex conjugation, and an all-order polynomial descent of its conditional integer moments. The descent has a positive Hermitian-square formula on the physical domain, although its second polynomial is not a global sum of real polynomial squares. An auxiliary cubic has splitting group S_3. We also correct the column-order sign in the unequal-length determinant of Grover, Mezzadri and Simm, including its confluent microscopic limit. The known rank-two hypergeometric formula and general finite-rank integer-moment formulas are credited explicitly. All assertions concern the circular unitary ensemble (CUE) and are unconditional; no law for individual Riemann zeros is inferred.",
@@ -700,6 +744,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00070",
+"title": "Finite-Dimensional Counterexamples to FDR Control of the Benjamini-Hochberg Procedure under Two-Sided Gaussian Dependence",
+"abstract": "The Benjamini-Hochberg (BH) procedure does not universally control the false discovery rate (FDR) for correlated two-sided Gaussian tests. Recent disproofs rely on asymptotic arguments as the number of hypotheses $K \\to \\infty$, establishing existence of finite-dimensional counterexamples without specifying how small $K$ can be, an open question highlighted by Dobriban (2026). We construct explicit, moderate-dimensional counterexamples within a one-factor Gaussian model with strictly positive pairwise correlations and certify each by a deterministic computer-assisted proof combining Arb interval arithmetic with an explicit IEEE 754 rounding-error bound. With a single non-null hypothesis, BH fails at $K = 237$ for $q = 0.05$, $K = 124$ for $q = 0.01$ (two orders of magnitude smaller than the $K = 20000$ simulation benchmark of Dobriban), and $K = 86$ for $q = 0.001$; with two non-nulls, $K = 220$ suffices at $q = 0.05$ (and remains valid under positive-definite perturbations). When $q$ is unconstrained, $K = 44$ suffices ($q \\approx 1.51 \\times 10^{-133}$). In the opposite direction, extending the combinatorial reduction of Lyu and Wang (2026) via the $\\mathrm{TP}_2$ property of bivariate normal magnitudes, we prove that BH controls the FDR under arbitrary Gaussian covariance and arbitrary alternatives whenever exactly two hypotheses are true nulls. Combined with Zhang (2026), the minimal failure dimension under general Gaussian dependence satisfies $4 \\le K^*(0.05) \\le 220$. Finally, we derive two analytical FDR upper bounds in exchangeable one-factor models whose numerical thresholds match our certified single-alternative constructions to the exact integer at $q = 0.001$ ($K = 86$) and $q = 0.01$ ($K = 124$), and within one hypothesis at $q = 0.05$.",
+"authors": [
+"Wentao Meng"
+],
+"categories": [
+"math.ST",
+"math.PR",
+"stat.TH"
+],
+"link": "https://hexagonmath.org/abs/2612.00070v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00070v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00041",
 "title": "Floor paths, miss bounds, and finite-support certificates for CLIMB caches",
 "abstract": "For weighted injective cache placements with arbitrary positive real row exponents and request exponent, raising a common lower floor decreases the hit probability. The decrease is strict off the uniform vector for a nonempty, nonfull cache. For standard CLIMB, an extension of Coester's word injection to repeated zero lengths gives the sharp factor-two comparison with the optimal static cache, and a bound $1+1/\\beta$ when the cache law is tempered by $\\beta\\ge1$ while request weights remain fixed. We express every CLIMB log-gap derivative as a sum of primitive kernels on $C+1$ through $2C+1$ labels. Exact integer certificates for 60 kernels prove strict log-gap, radial and log-radial monotonicity at capacities $C\\le4$ for every catalogue size. An explicit decomposition proves maximal-support positivity at every capacity; the first two gap-degree layers are also positive for every support. For arbitrary positive real row and request exponents, strict log-gap monotonicity holds near uniformity at every capacity, in a neighborhood independent of catalogue size; every fixed nonuniform log-radial path is also eventually strictly increasing. The global all-capacity log-gap, radial, and log-radial questions remain open.",
@@ -780,6 +847,29 @@
 "announce": "new",
 "date": "2026-12-01",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00075",
+"title": "Graph identification from first- and second-order response in single-port reaction–diffusion systems",
+"abstract": "Can the first nonlinear correction identify a diffusion graph that linear response does not distinguish? We study connected, symmetric, nonnegative-weight graphs with known positive uniform decay and coordinatewise quadratic reaction. One unknown normalized real profile provides both actuation and observation. Exact first and mixed-second terminal-response derivatives, in all temporal input directions on any one positive horizon, identify the graph and signed profile in explicit sufficient regimes. Competitors may have initially unknown size and topology; both models are cyclic. For arbitrary finite size, spectral-band and vertex-separation conditions force identification up to one simultaneous vertex permutation. Joint signatures extend this criterion to some repeated-valued profiles. Independently of these conditions, every source with at most five vertices is identified; a rooted extension reaches six vertices. The proof characterizes the symmetric-tensor response nullspace and shows that it cannot contain a nonzero difference of physical multiplication tensors in the stated regimes. Exact examples exhibit both linear-response ambiguity and identification despite a large tensor nullspace. A finite positive grid also gives a global tensor-error estimate under exact spectral and signed-unit calibration. The results concern uniqueness and conditional stability; recovery from noisy, finitely sampled temporal data remains a separate problem.",
+"authors": [
+"Mark Gladden"
+],
+"categories": [
+"math.OC",
+"math.DS",
+"math.SP"
+],
+"link": "https://hexagonmath.org/abs/2612.00075v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00075v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1001,6 +1091,28 @@
 "announce": "new",
 "date": "2026-12-01",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00072",
+"title": "Mutually Orthogonal Latin Squares Under GRH",
+"abstract": "Let $N(n)$ be the maximum number of mutually orthogonal Latin squares of order $n$. Assuming the generalized Riemann hypothesis for Dirichlet $L$-functions, we prove $N(n)\\gg n^{1/5}/(\\log n)^4$ for every sufficiently large $n$.",
+"authors": [
+"Samuel Korsky"
+],
+"categories": [
+"math.CO",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00072v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00072v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1473,6 +1585,28 @@
 "announce": "new",
 "date": "2026-12-01",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00071",
+"title": "The Riemann Hypothesis for Dirichlet L-functions: a self-contained reconstruction",
+"abstract": "We give a complete proof of the Riemann Hypothesis for the Riemann zeta function and the Generalized Riemann Hypothesis for primitive Dirichlet L-functions. The proof is organized around five pieces: a classical analytic reduction (Lemma 3.9); a window prime theorem (Theorem 4.2) deduced from the classical relative-error prime number theorem in arithmetic progressions; an elementary parameter assembly (Lemma 5.1); a one-shot price bound with constant 6/5 (Lemma 6.9), including a self-contained proof of the arithmetic volume estimate (Theorem 6.4) on which it rests; and an automorphic-to-Galois construction (Lemma 9.2) whose six layers are stated as precise interface theorems and whose deep layers are reduced to published theorems of the classical literature, stated precisely in Appendix A. Everything elementary is derived here from scratch. The classical deep inputs (the Siegel-Weil formula, the Rallis inner product formula and the doubling method, the local Langlands correspondence for GL(n), the main theorem of complex multiplication, class field theory, p-adic Hodge theory, the holomorphic Lefschetz fixed point formula, and the relative-error prime number theorem in arithmetic progressions) are used only as cited theorems. The final step is a growth criterion for an explicit real combination of weighted prime sums, from which the nonvanishing of zeta and of all member L-functions in the relevant half-plane follows by a residue count in a single Mellin transform. The manuscript is a preprint and has not been peer reviewed.",
+"authors": [
+"Zeng Chunping"
+],
+"categories": [
+"math.NT",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.00071v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00071v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
