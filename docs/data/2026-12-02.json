@@ -1,0 +1,165 @@
+{
+"day": "2026-12-02",
+"updated": "2026-12-02T00:17:59+00:00",
+"categories": [
+"math.AT",
+"math.AG",
+"math.CT",
+"math.KT",
+"math.RT"
+],
+"papers": [
+{
+"pid": "hexagon:2612.00143",
+"title": "A lower bound for the diagonal online Ramsey number of paths",
+"abstract": "We prove that the diagonal online Ramsey number of the path on $n$ vertices satisfies $\\tilde r(P_n)\\ge~\\frac52n-o(n)$. This improves the previously known asymptotic lower bound $2n-O(1)$ and matches the leading term in the prediction of Cyman, Dzido, Lapinskas, and Lo.",
+"authors": [
+"Arsenii Sagdeev"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00143v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00143v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00146",
+"title": "Certified queen domination numbers up to $n=74$",
+"abstract": "We determine the domination number of the queen's graph $Q_n$ for five previously open boards, $\\gamma(Q_{51})=i(Q_{51})=27$, $\\gamma(Q_{59})=i(Q_{59})=31$, $\\gamma(Q_{63})=i(Q_{63})=33$, $\\gamma(Q_{67})=i(Q_{67})=35$, and $\\gamma(Q_{74})=i(Q_{74})=38$, and give independent proofs of $\\gamma(Q_{66})=34$, $\\gamma(Q_{68})=35$, $\\gamma(Q_{70})=36$ and $\\gamma(Q_{72})=37$, first established by Dubiel, together with $i(Q_{66})=34$, $i(Q_{70})=36$ and $i(Q_{72})=37$. Combined with previously established values, this completes the determination of $\\gamma(Q_n)$ for every $n\\le 74$, leaving $Q_{75}$ as the smallest open board. Each lower bound is certified by an exhaustive frame reduction combining four ingredients, every pre-SAT mathematical pruning layer of which is formally verified in pure Lean 4 core (16 modules, no Mathlib, zero sorry, zero native_decide): (i) a corner-capacity refinement of the exterior-queen bound using distinct missing diagonals; (ii) complete kernel-verified global arithmetic exclusion of orthodox covers across all six profiles on $Q_{47},Q_{51},Q_{59},Q_{63},Q_{67}$ (backed by two independent Python diagonal-moment enumerators and, at $Q_{67}$, both a Lean 4-formalised sum-of-maxima contradiction $576<578$ and an independent DRAT-verified 28-queen SAT certificate), together with an analogous kernel-verified odd-line monochromatic moment exclusion for $Q_{66},Q_{68},Q_{70},Q_{72},Q_{74}$; (iii) arithmetic colour-perimeter elimination, forced corner-waste bounds, colour-split square profiles, box-diagonal splitting, and diagonal-repeat cardinality bounds; and (iv) DRAT-verified SAT refutations totalling 1,022,813 leaves across 953.44 selected CPU-hours (2.53 TB of proofs checked and discarded), packaged as 74.43 MB of portable, independently replayable proof indices.",
+"authors": [
+"Jason Davies"
+],
+"categories": [
+"math.CO",
+"cs.DM",
+"cs.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.00146v2",
+"pdf": "https://hexagonmath.org/pdf/2612.00146v2",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00144",
+"title": "Exact Lasserre Barriers and Seven-Hierarchy Separations for Binary Polytopes",
+"abstract": "Relaxation hierarchies tighten a linear relaxation of a 0–1 integer problem level by level; the rank of a polytope is the number of levels needed to reach the convex hull of its integer points. We study seven classical hierarchies—Chvátal–Gomory ($\\mathrm{CG}$), split cuts ($\\mathrm{SC}$), Balas–Ceria–Cornuéjols ($\\mathrm{BCC}$), Lovász–Schrijver ($\\mathrm{LS}$ and $\\mathrm{LS}_+$), Sherali–Adams ($\\mathrm{SA}$), and Lasserre's sum-of-squares hierarchy ($\\mathrm{Las}$). First, consider polytopes in $[0, 1]^n$ that contain every point with at most $c$ coordinates equal to $0$ or $1$ and all remaining coordinates equal to $\\tfrac{1}{2}$ (the layer $W_0(c)$). We determine the largest integer $c^*(n, r)$ at which level $r$ of Lasserre's hierarchy can still prove that such a polytope has no integer point. This exact integer ceiling is governed by the smallest root of the binary Krawtchouk polynomial $K_{r+1}^{(n)}$—the same criterion that Cornuéjols, Patil, and Wei proved for the symmetric cropped hypercube; we show that it bounds every polytope containing $W_0(c)$ across all integers $c$. We attain it with explicit polytopes with few facets: at level $r = 1$ in every dimension $n \\ge 2$ (Sylvester–Hadamard polytopes, fewer than $4n$ non-box facets, giving Lasserre rank $1$ versus Lovász–Schrijver $\\mathrm{LS}_+$ rank at least $\\lceil\\sqrt{n}\\rceil$), and at levels $1 \\le r \\le (n - 1)/2$ in dimensions $n = 2^m - 1$ (dual-BCH polytopes, at most $2(n + 1)^r$ non-box facets). Second, we build a unified combinatorial atlas across the seven hierarchies: two classical combinatorial relaxations—two-way bisubmodular intersection and linear matroid parity—require a linear number of levels in all seven hierarchies simultaneously, while three further explicit families separate five distinct rank tiers among the seven hierarchies across constant, logarithmic, sublinear polynomial, and linear regimes.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.OC",
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00144v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00144v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00145",
+"title": "Expanded Version of \"Exact Lasserre Barriers and Seven-Hierarchy Separations for Binary Polytopes\"",
+"abstract": "Relaxation hierarchies tighten a continuous relaxation of an optimization problem level by level; for a 0–1 polytope, the rank is the number of levels needed to reach the convex hull of its integer points. This expanded edition contains in full the core binary-polytope results and proofs of the companion focused article (Sections 2 and 3) and develops three further self-contained technical sections: asymmetric biased-layer barriers, multi-split cuts ($\\mathrm{Cross}_d$), and convex-cover / Stabbing Planes bounds (Section 4); noncommutative quantum optimization thresholds ($\\mathrm{NPA}_r$; Section 5); and compact homogeneous-manifold Sum-of-Squares ($\\mathrm{SoS}$) rates and linear-degree lower bounds (Section 6). Sections 2 and 3 determine the exact universal integer ceiling $c^*(n, r) = \\lceil n - 2 w_{\\min}(K_{r+1}^{(n)})\\rceil - 1$ for level-$r$ Lasserre refutability across every $W_0(c)$-protected 0–1 polytope (extending Cornuéjols, Patil, and Wei's cropped-hypercube criterion), attain it with explicit polytopes with few facets (Sylvester–Hadamard with $< 4n$ facets for every $n \\ge 2$ at $r = 1$, giving $\\operatorname{Las-rank} = 1$ vs. $\\operatorname{LS_+-rank} \\ge \\lceil\\sqrt{n}\\rceil$; dual-BCH with $\\le 2(n + 1)^r$ facets for $n = 2^m - 1$ and $1 \\le r \\le (n - 1)/2$), and construct a combinatorial atlas exhibiting simultaneous linear rank across all seven hierarchies on bisubmodular intersection and linear matroid parity alongside families separating five groups among the seven hierarchies. Section 4 proves universal biased $W_p(c)$ Lasserre barriers and strictly asymmetric separations ($\\mathbf{1/2} \\notin P_{\\mathrm{bias}}$), extends Dash and Dubey's $\\mathrm{Cross}_d$ parity argument to every $W_0(c)$-protected polytope, and establishes a universal biased exponential lower bound for convex-cover (hence Stabbing Planes) refutations—complementing bounds of Dadush and Tiwari and of Dey, Dubey, and Molinaro—with, for $p = \\tfrac{1}{2}$, $c = o(n)$, and $c^2 / (n \\log n) \\to \\infty$, an upper bound with the same leading constant for convex covers of $\\operatorname{conv}(W_0(c))$. Sections 5 and 6, unified via a self-contained Boolean expander Tseitin $\\mathrm{SoS}$ barrier, establish two-sided $\\Theta(\\sqrt{m})$ $\\mathrm{NPA}_r$ thresholds on frustrated $d$-level toric codes and non-tracial planar-grid linear constraint system (LCS) games, two-sided $\\Theta(M)$ thresholds on $2$-local-edge Heisenberg hyperbooks, and explicit non-asymptotic $\\mathrm{SoS}$ convergence rates (from Plücker–Berezin, circular-Jacobi, and Perelomov–Weyl smoothing kernels) on complex Grassmannians $\\mathrm{Gr}_{\\mathbb{C}}(k, d)^m$, unitary groups $\\mathrm{U}(d)^m$, and multi-step exceptional flag manifolds $F_4/P_{2, 3, 4}$, $E_6/P_{1, 2, 6}$, and $E_7/P_{2, 6}$, alongside linear-degree $\\Omega(\\eta m)$ lower-hierarchy $\\mathrm{SoS}$ barriers on all of these and on complex Stiefel manifolds $V_k(\\mathbb{C}^d)^m$.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.OC",
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00145v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00145v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00147",
+"title": "Factorial divisor sums in residue classes",
+"abstract": "Let $E$ and $O$ be the even and odd parts of $\\sum_{n\\ge1}\\sigma_5(n)/n!$, where $\\sigma_k(n)=\\sum_{d\\mid n}d^k$. Yu proved that $E$ and $O$ are each irrational [8, Corollary 2]. Tokengrinder's theorem gives the same conclusion for $E+O$ and $E-O$ [7]. We prove that $E-rO$ is irrational for every rational $r$. More generally, for every fixed integer $k\\ge0$ and modulus $m\\ge1$, the $m$ sums of $\\sigma_k(n)/n!$ over the residue classes, together with $1$, are linearly independent over $\\mathbb{Q}$.",
+"authors": [
+"twinheterodox"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00147v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00147v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00148",
+"title": "Mingxuan Wu's Double-Offset Critical Reversal Conjecture",
+"abstract": "We state a conjecture on the relative success of two rules for predicting the next prime. The conjecture puts the asymptotic crossover at $\\log X=2q^2$, where $q$ is the least prime not used in the sieve.",
+"authors": [
+"Mingxuan Wu"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00148v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00148v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00142",
+"title": "On the Number of Points Contained in Maximum-Density Euclidean Balls: Sharp Bounds in Every Dimension",
+"abstract": "Given a finite point set in Euclidean space, consider the closed balls containing at least two of its points. How many points can a ball of maximum count per unit volume contain? In three dimensions every such ball contains at most six points, and every maximizing ball for the vertices of a regular octahedron contains all six. In four dimensions a closest pair always gives an optimal ball. The only other possibility is a tie with eight points forming a regular cross polytope. In every dimension at least five, the optimal balls are exactly those having a closest pair as a diameter. The proof bounds the number of points in an outer shell by comparing their directions with a spherical code. The argument is analytic in dimension three and in dimensions at least twelve. For dimensions four through eleven we give a finite certificate using exact rational arithmetic.",
+"authors": [
+"Zihan Liu"
+],
+"categories": [
+"math.MG",
+"cs.CG"
+],
+"link": "https://hexagonmath.org/abs/2612.00142v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00142v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-01",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+}
+]
+}
