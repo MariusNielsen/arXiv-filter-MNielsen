@@ -1,6 +1,6 @@
 {
 "day": "2026-12-03",
-"updated": "2026-12-03T07:04:55+00:00",
+"updated": "2026-12-03T08:58:38+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -474,6 +474,28 @@
 "announce": "replace",
 "date": "2026-12-03",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00292",
+"title": "A counterexample to the Erd\\H{o}s--Simonovits conjecture on short odd cycles",
+"abstract": "Erd\\H{o}s and Simonovits conjectured in 1982 that, for graphs avoiding a fixed finite family, forbidding all odd cycles up to some fixed length gives asymptotically the same maximum number of edges as requiring the graph to be bipartite. We disprove this conjecture with a family \\(\\F\\) of four bipartite graphs. The maximum number of edges in an \\(n\\)-vertex bipartite graph avoiding \\(\\F\\) is \\(2n+O(1)\\). For each fixed odd \\(g\\ge3\\), we construct \\(n\\)-vertex graphs avoiding \\(\\F\\) and all odd cycles of length at most \\(g\\) with at least \\((2+c_g)n\\) edges for all sufficiently large \\(n\\), where \\(c_g>0\\) depends only on \\(g\\). We also prove that the conjecture holds when every forbidden graph is connected and the bipartite extremal number grows linearly.",
+"authors": [
+"王 元培",
+"Xiamiao Zhao"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00292v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00292v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-03",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1950,6 +1972,28 @@
 "announce": "new",
 "date": "2026-12-03",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00293",
+"title": "Foulkes' conjecture at the quadratic boundary and for the seventh, eighth and ninth symmetric powers",
+"abstract": "We prove that canonical Foulkes–Howe multiplication is surjective over $\\mathbb C$ in every finite dimension when $1\\le a\\le b$ and $b\\ge(a-1)^2-3$. The proof identifies the shapes left by polarization at the boundary and constructs preimages for them using rectangular invariants. This uniform theorem is also formalized in Lean 4. We prove Foulkes' conjecture for the seventh, eighth and ninth symmetric powers in every inner degree $b\\ge a$, and for the tenth in degrees $10\\le b\\le14$ and $b\\ge50$. Low-degree seeds give canonical surjectivity from $23,31,40,50$ in orders seven through ten, respectively.",
+"authors": [
+"Xuyang Peng"
+],
+"categories": [
+"math.RT",
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00293v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00293v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-03",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3669,6 +3713,29 @@
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-02",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00294",
+"title": "The Exact Maximum Number of Regular Nash Equilibria in 2x2x3 Games is 17",
+"abstract": "Let $\\mu(d_1, \\dots, d_m)$ denote the maximal number of isolated regular mixed-strategy Nash equilibria in a generic $m$-player normal-form game where player $p$ has $d_p$ pure strategies. While the binary-action cases $\\mu(2,2) = 3$ and $\\mu(2,2,2) = 9$ are classical (and $\\mu(2,2,2,2) = 45$ is established in our companion preprint hexagon:2612.00188 / doi:10.5281/zenodo.24729824), to our knowledge no exact maximum was previously known for any non-binary multi-player game ($m \\ge 3$ with some $d_p \\ge 3$). We settle the $2 \\times 2 \\times 3$ case completely, proving $\\mu(2,2,3) = 17$, more than halving Vidunas's standing combinatorial upper bound $V(2,2,3) = 35$. For the lower bound, we exhibit an explicit integer game $G_{17}$ with payoff entries in $[-17, 8]$ admitting $17$ pairwise distinct, strictly regular Nash equilibria (exact Shapley index sum $+1$), all given in closed form in $\\mathbb{Q}(\\sqrt{2}, \\sqrt{3}, \\sqrt{105}, \\sqrt{265})$. Strikingly, both totally mixed $(2,2,3)$ equilibria of $G_{17}$ carry Shapley index $+1$, proving that the opposite-index obstruction for $2 \\times 2 \\times 2$ games does not extend to $(2,2,3)$ supports. For the upper bound, we combine an elementary one-dimensional upper-envelope obstruction on the four boundary edges of $[0,1]^2$, exact $2 \\times 2 \\times 2$ subgame non-pure caps via the opposite-index lemma, $S_3 \\times D_4$ orbit reduction to $46$ canonical preference classes, and Wilson's odd parity. By elementary double counting, $\\mu(2,2,3) = 17$ immediately yields improved universal upper bounds across non-binary three-player games, including $\\mu(2,2,4) \\le 35$ (vs. $64$), $\\mu(2,2,5) \\le 63$ (vs. $105$), $\\mu(2,2,n) \\le \\lfloor (n^3 + 14n)/3 \\rfloor$ for all $n \\ge 3$ (saving at least $2n(n-1)$ over Vidunas's bound), $\\mu(2,3,3) \\le 57$ (vs. $90$), and $\\mu(3,3,3) \\le 211$ (vs. $271$). The explicit $17$-equilibrium lower bound, all analytical lemmas, the $46$-orbit sign-pattern certificate, and all double-counting corollaries are formally verified in Lean 4.36.0 with zero sorry and zero native_decide (standard axioms only).",
+"authors": [
+"Ivan Besevic"
+],
+"categories": [
+"math.CO",
+"math.AG",
+"math.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.00294v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00294v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-03",
 "ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
