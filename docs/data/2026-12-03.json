@@ -1,6 +1,6 @@
 {
 "day": "2026-12-03",
-"updated": "2026-12-03T08:58:38+00:00",
+"updated": "2026-12-03T11:57:34+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -633,6 +633,70 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00297",
+"title": "A list of Gelfand symmetric pairs",
+"abstract": "Let $k$ be a $p$-adic field. We consider the split symmetric pairs $(G,H)$ of the form $(\\mathrm{GL}_{a+b},\\mathrm{GL}_a\\times\\mathrm{GL}_b)$, $(\\mathrm{GL}_{2n},\\mathrm{Sp}_{2n})$, $(\\mathrm{Sp}_{2a+2b},\\mathrm{Sp}_{2a}\\times\\mathrm{Sp}_{2b})$ and $(\\mathrm{SO}_{2n},\\mathrm{GL}_n)$; they contain the symmetric pairs in rows $1$--$4$, $8$ and $9$ in Table~1 of Chen Wan's paper \\emph{A relative trace formula identity for non-tempered spherical varieties} (arXiv:2512.03320). We show that $T^{*}(H\\backslash G)$ is a hyperspherical variety and that these pairs are Gelfand pairs.",
+"authors": [
+"Rui Chen"
+],
+"categories": [
+"math.RT"
+],
+"link": "https://hexagonmath.org/abs/2612.00297v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00297v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-03",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00301",
+"title": "A lower bound R(6,6;4) >= 633 from a PGL(2,631)-invariant colouring",
+"abstract": "We exhibit an explicit $\\mathrm{PGL}(2,631)$-invariant $2$-colouring of the $4$-element subsets of the projective line $\\mathbb{P}^1(\\mathbb{F}_{631})$ ($632$ points) with no monochromatic $6$-element subset, establishing $R(6,6;4) \\ge 633$. This improves the previous lower bound $R(6,6;4) \\ge 601$ of Lysenstøen (arXiv:2611.25143) and, via Theorem A of Lysenstøen (arXiv:2612.00040), yields the immediate $5$-uniform corollary $R(8,8;5) > 2^{632}$. The theorem $R(6,6;4) \\ge 633$ is formally proved in Lean 4 with Mathlib (standard axioms only, zero sorry, zero native_decide) and independently verified by leanprover/comparator, leanchecker, nanoda_bin, a standalone Python checker, and Lysenstøen's C++ verifier verify_projective.cpp.",
+"authors": [
+"Whetstone Math"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00301v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00301v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-03",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00298",
+"title": "A nilpotent group of class two that is the multiplicative group of a left brace but not the adjoint group of a radical ring",
+"abstract": "We construct torsion-free nilpotent groups of class two and Hirsch length three which are multiplicative groups of left braces, but are not isomorphic to the adjoint group of any radical ring, that is, are not multiplicative groups of two-sided braces. This answers in the negative the question whether every nilpotent group of class two is the adjoint group of a radical ring, recorded as open by Ced\\'o, Jespers and Okni\\'nski, and Problem~33 in Vendramin's list of problems on skew braces. The left braces are $\\lambda$-homomorphic in the sense of Bardakov, Neshchadim and Yadav. The obstruction to a ring structure is $2$-adic, as in the counterexample of Hales and Passi to a conjecture of Ault and Watters; a result of Amberg and Dickenschied reduces the case of an arbitrary radical ring to that of a ring $R$ with $R^3=0$. The same reduction shows that the group of Hales and Passi is not the adjoint group of any radical ring, which answers a question they asked.",
+"authors": [
+"Andrea Caranti"
+],
+"categories": [
+"math.RA",
+"math.GR"
+],
+"link": "https://hexagonmath.org/abs/2612.00298v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00298v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-03",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00239",
 "title": "A note on Proposition 6.2 of \"Hausdorff dimension of thin higher-dimensional solenoidal attractors\"",
 "abstract": "We show that Proposition 6.2 of R.Bortolotti and E.F.da Silva, \"Hausdorff dimension of thin higher-dimensional solenoidal attractors\", Nonlinearity 35 (2022), 3261-3282, is false as stated. The proposition asserts that the product of two intrinsically transversal solenoidal attractors is intrinsically transversal. The proof controls only one of the two blocks in a block-diagonal smallest-singular-value estimate; the second block may vanish. We give a counterexample built from the standard Smale-Williams solenoid and prove the correct statement: when the fibers are non-trivial, the product is intrinsically transversal precisely when the transversality condition is vacuous for both factors, i.e. when distinct components have disjoint $\\rho$-projections.",
@@ -695,6 +759,27 @@
 "announce": "replace-cross",
 "date": "2026-12-03",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00295",
+"title": "A proof of Fink's conjecture on recursive divisors",
+"abstract": "We prove Fink's Conjecture 1 on recursive divisors. A generating-function identity counts ordered factorizations by length and gives the conjectured binomial sum. The manuscript also gives a direct counting argument. Lean 4 checks the power-series proof and the printed conjecture, and the companion code verifies the finite coefficient checks described in the manuscript.",
+"authors": [
+"Aafi Khan Malek"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00295v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00295v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-03",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1258,6 +1343,52 @@
 "announce": "replace-cross",
 "date": "2026-12-03",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00299",
+"title": "Cohomological consistency on cosets of arbitrary finite groups",
+"abstract": "For every bound $n$ on the orders of the variable groups and every fixed relation arity $r\\ge 1$, there exists a width $k(n,r)$ at which Ó Conghaile's cohomological consistency algorithm decides all finite-group coset constraint satisfaction instances with these bounds. The width is independent of the number of variables and constraints. Building on Goel's lifting theorems, we handle a noncentral elementary abelian minimal normal subgroup. The coordinate action kernels of the quotient solution group have equal index. On each simple quotient of the obstruction module, intersecting these kernels preserves the image of the relevant crossed homomorphism. Thus one pinned coordinate suffices for the lift. The proof applies to all finite groups and uses no classification of finite simple groups. We also show that a width uniform over all primitive arities exists only for the trivial group. The fixed-arity decision theorem is formalized in Lean 4.",
+"authors": [
+"Peiwei Wu",
+"Qian Peng"
+],
+"categories": [
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.00299v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00299v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-03",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00300",
+"title": "Cohomological consistency via absorption and rectangularity",
+"abstract": "We prove that bounded cohomological consistency decides every finite template with a conservative weak near-unanimity polymorphism. The variables may have arbitrary lists. In Barto's reduction, we solve a smaller problem on a component of variable domains and use its solution to replace values throughout that component. Rectangularity makes the replacement a coordinate map on surviving local assignments, so it transports every pinned integer witness at the original width. In the terminal case those same witnesses distinguish choices in the trees of Bodirsky and Moorhead and yield a satisfying assignment. We also prove a criterion for general Taylor algebras. It suffices that each absorption-free subalgebra embed subdirectly into its abelian and simple nonabelian quotients. Integer averages select the abelian coordinates and pinned witnesses select consistent values on the remaining isomorphism graphs. A separate lifting argument treats prime-field vector-space extensions of the cyclic three-colour tournament in which the vector operation is addition with a colour-dependent translation satisfying the weak near-unanimity identities.",
+"authors": [
+"Peiwei Wu",
+"Qian Peng"
+],
+"categories": [
+"cs.CC",
+"math.RA",
+"cs.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.00300v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00300v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-03",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3210,6 +3341,27 @@
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-02",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00302",
+"title": "Queen domination on the even boards of orders 66 through 82",
+"abstract": "For each even integer n from 66 through 82, the minimum number of queens that dominate an n by n chessboard is n/2 + 1. We bring together nine published computations, give explicit optimal placements, and describe how to reproduce their lower bounds. The case generators use the frame of outermost empty rows and columns. Geometric reductions leave 586,279 Boolean satisfiability instances across the nine boards. Every retained instance has a checker-accepted refutation. We distinguish the original checks from subsequent replays and identify the evidence for each board. A recent classification by Davies gives the same nine values by a separate argument.",
+"authors": [
+"Sławomir Dubiel"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00302v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00302v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-03",
 "ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
