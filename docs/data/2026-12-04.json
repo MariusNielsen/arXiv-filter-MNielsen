@@ -1,6 +1,6 @@
 {
 "day": "2026-12-04",
-"updated": "2026-12-04T06:04:34+00:00",
+"updated": "2026-12-04T06:20:05+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -1940,6 +1940,30 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00400",
+"title": "Formally verified bounds $0.56275 \\le p_c \\le 0.6275$ for site percolation on the square lattice",
+"abstract": "For independent nearest-neighbor site percolation on the infinite square lattice $S = (\\mathbb{Z}^2, E_4)$, we prove $0.56275 \\le p_c(S) \\le 0.6275$ (exact fractions $2251/4000 \\le p_c(S) \\le 251/400$). This improves both endpoints of $[0.55855, 0.63345]$ from Xu (2026), narrowing the certified interval width to $0.06475$ (a $13.55\\%$ reduction, and $27.56\\%$ relative to Niedbala Giraudin, 2026).For the lower bound, we introduce a three-type $(F, L, P)$ retained-mark breadth-first queue exploration on a two-layer spanning subgraph of the matching lattice $S^*$, tracking correlated sibling pairs to exploit shared-parent reachability and FIFO slot reductions via exact rational monotone kernels. For the upper bound, we construct a six-step uniformly shifted substitution chain on $4 \\times 4$ tiles through five transpose-invariant correlated intermediate fields, certified by exact orbit-level integer transports. Both proofs are self-contained and formally verified end-to-end in Lean 4 against Mathlib using only standard axioms (https://github.com/dsnsgithub/percolation-lean).",
+"authors": [
+"Dominic Seung"
+],
+"categories": [
+"math.PR",
+"math.CO",
+"math.MP",
+"cs.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.00400v2",
+"pdf": "https://hexagonmath.org/pdf/2612.00400v2",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00310",
 "title": "Four Iterated Logarithms for Undirected Shortest Paths",
 "abstract": "We give a deterministic algorithm for exact single-source shortest paths in undirected multigraphs with nonnegative real edge lengths. It runs in \\(O(m+n\\log^{(4)}n)\\) worst-case time in the comparison--addition model and returns all source distances and a shortest-path tree. Here \\(\\log^{(4)}\\) denotes four iterations of the logarithm. A vertex partition limits the number of distance scales that require separate initialization. A potential bounds the lengths of the walks used to propagate distances. An ordered schedule processes edge updates in constant amortized time per update. The bound is independent of the spread of the edge lengths.",
@@ -2136,6 +2160,27 @@
 "announce": "replace",
 "date": "2026-12-04",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00402",
+"title": "How large a diagram does an unknotting witness need?",
+"abstract": "Let $d_r(K)$ be the fewest crossings in a diagram of $K$ on which at most $r$ marked switches produce the unknot. We compute $d_2(13n_{1587})=d_2(13n_{3370})=15$. Starting from the catalogue diagram of $13n_{3370}$, we reach the marked diagram and then a circle without exceeding fifteen crossings anywhere. This peak is optimal. For eleven further prime knots, every diagram through fifteen crossings requires more than two switches. For the Brittenham–Hermiller sum $C=T(2,7)\\mathbin{\\#}\\overline{T(2,7)}$, a prime-shadow exclusion, a $42$-crossing grid witness and a companion $38$-crossing construction give $16\\leq d_5(C)\\leq38$. Two implementations of the Jones polynomial screen reproduce the exclusions. The supplement provides the move sequences and the enumeration records.",
+"authors": [
+"Yao Liu"
+],
+"categories": [
+"math.GT"
+],
+"link": "https://hexagonmath.org/abs/2612.00402v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00402v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3030,6 +3075,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00401",
+"title": "Residual Resolvability and Fractional Class Covers in Steiner Triple Systems of Order 27",
+"abstract": "Tomar conjectured that the affine space AG(3,3) is the only Steiner triple system of order 27 in which the blocks disjoint from each block admit a resolution. We construct a nonaffine counterexample and give a residual resolution at each of its 117 blocks. A class cover is a family of parallel classes covering every pair of disjoint blocks exactly once. A counting argument rules out even a nonnegative fractional class cover in our example, whereas the affine system admits one. The obstruction in the example uses only constraints incident with two blocks. A reproducible sample gives 29 further pairwise nonisomorphic counterexamples. In 26 of them, every pair of disjoint blocks admits residual resolutions that agree on a parallel class through that pair, yet no global class cover exists.",
+"authors": [
+"Xidan Song"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00401v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00401v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00332",
 "title": "Riemann hypothesis in tensor categories: A fixed-field Robin bound for fusion categories",
 "abstract": "We study an analogue of Robin's criterion for the Riemann hypothesis in complex fusion categories. For a connected separable Frobenius algebra $X$, write $|X|=\\operatorname{FPdim}(X)$, and let $\\sigma(X)$ be the sum of the distinct dimensions of its Frobenius subalgebras. Among algebras of integer dimension $n$, the maximum of $\\sigma(X)$ is exactly the classical divisor sum $\\sigma(n)$. At every fixed depth $r\\geq 3$, however, the ratio $\\sigma(X)/(|X|\\log\\log |X|)$ is unbounded, even for algebras arising from irreducible subfactors. We therefore consider algebras whose dimension lies in a fixed number field $K$. For this family, we show that the sharp asymptotic coefficient in Robin's inequality is $e^{\\gamma_K}=e^\\gamma\\sup_X H(X)$, where $H(X)$ counts, per unit length, the distinct positive integer multiples of the coindices $|X|/|Y|$ of Frobenius subalgebras $Y\\subseteq X$. Using Robin's inequality for the ordinary sum of divisors, we show that whenever $\\gamma_K$ is finite, $\\sigma(X)<e^{\\gamma_K}|X|\\log\\log |X|$ for all sufficiently large $|X|$. We prove finiteness for connected étale algebras in braided fusion categories. For the full class, finiteness remains open even over $K=\\mathbb{Q}(\\sqrt{5})$, where examples from Haagerup–Izumi categories already force $\\gamma_K$ to exceed the Euler–Kronecker constant of $K$.",
@@ -3142,6 +3208,27 @@
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-03",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00403",
+"title": "Sharp stability for the Zhang projection and mixed-volume Bézout inequalities",
+"abstract": "We prove stability with optimal exponent $1/(n-1)$ in Banach–Mazur distance for Zhang's projection inequality and its higher-order versions. The proof controls the surface area measure away from the facet normals of a minimum-volume enclosing simplex by integrating covariogram deficits near its edge directions. A boundary graph estimate recovers the distances from the vertices of the simplex to the body. The classical projection deficit is bounded in terms of the mixed-volume Bézout constant, even when the test pairs consist only of a segment and the corresponding translate intersection. This gives the same sharp stability exponent for the Bézout inequalities. We compute all the Bézout constants of a simplex with one vertex truncated.",
+"authors": [
+"zhenghuimin"
+],
+"categories": [
+"math.MG"
+],
+"link": "https://hexagonmath.org/abs/2612.00403v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00403v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-04",
 "ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
@@ -3598,6 +3685,28 @@
 "announce": "replace",
 "date": "2026-12-04",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00399",
+"title": "The inductive Alperin–McKay condition for finite groups of Lie type at odd nondefining primes",
+"abstract": "We study how to choose one local subgroup for all blocks with a given defect group in the inductive Alperin–McKay condition. We give the fixed-defect constructions for linear, unitary, symplectic and odd orthogonal groups at the nondefining prime three, and for ordinary and triality groups of type D at odd nondefining primes. In ordinary type D the local subgroup is the normalizer of a characteristic abelian subgroup of the defect group; it need not be the defect normalizer. For the exceptional E-series we give a conditional reduction to character-stabilizer and toral block comparisons in specified rational groups. Equal diagonal orbit lengths do not suffice for that reduction; we give a counterexample and a test for the missing equivariance. For the opposite-sign principal three-block of type E6 a direct torus calculation gives the correspondence without those hypotheses.",
+"authors": [
+"S."
+],
+"categories": [
+"math.GR",
+"math.RT"
+],
+"link": "https://hexagonmath.org/abs/2612.00399v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00399v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
