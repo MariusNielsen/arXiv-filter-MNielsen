@@ -1,6 +1,6 @@
 {
 "day": "2026-12-04",
-"updated": "2026-12-04T05:20:17+00:00",
+"updated": "2026-12-04T06:04:34+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -100,6 +100,29 @@
 ]
 },
 {
+"pid": "2612.05708",
+"title": "Characterisation of Equivariant Poincar\\'e Duality Spaces",
+"abstract": "We give a characterisation of $G$-equivariant Poincar\\'e spaces, where $G$ is a finite group. To demonstrate its applicability, we use it to show that for a certain class of $G$-spaces - compact Borel spaces with aspherical underlying space - being $G$-Poincar\\'e is equivalent to various fixed point spaces being nonequivariant Poincar\\'e duality spaces in Wall's original sense.",
+"authors": [
+"Christian Kremer"
+],
+"categories": [
+"math.AT"
+],
+"link": "https://arxiv.org/abs/2612.05708",
+"pdf": "https://arxiv.org/pdf/2612.05708",
+"source": "arxiv",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 2,
+"reasons": [
+"title: equivariant"
+],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00370",
 "title": "Functorial Type Theory: the endash Proof Assistant for ω-Categories with a Certified Computer Algebra System",
 "abstract": "Dependent type theory makes variable substitution computational; category theory makes covariance, contravariance, naturality, and transport along non-invertible arrows explicit. \\textbf{Functorial Type Theory}~\\cite{endash-monographs2026} unifies both disciplines inside a single foundational language in which variables range over objects and morphisms of categories, dependent families carry functorial transport, and naturality is an internal operation that computes by cut elimination~\\cite{dosen1999} rather than an external proof obligation. Earlier logical-framework realizations (\\code{emdash} v3.2 in Lambdapi) demonstrated that synthetic arrow induction, directed higher inductive types, and sieve-based geometry compute effectively, but paid two structural costs: reliance on an external logical-framework rewrite engine (\\code{1,156} rewrite rules and \\code{210} unification hints) and a ${\\sim}3{,}000$-line profunctor/\\code{Q}-valued identity ladder mediating dependent hom-categories and iterated dualities. We introduce \\textbf{\\code{endash}}, a standalone direct proof-assistant kernel, Lean-compatible \\code{.en} surface elaborator, and LCF-certified computer-algebra platform that eliminates both the external logical-framework detour and the \\code{Q}-valued profunctor ladder. Its \\code{17,430}-line TypeScript Trusted Computing Base implements a bidirectional \\textbf{Normalization-by-Evaluation (NbE)} checker governed by six structural invariants: (1)~stratification between strict $\\omega$-categories $\\StrictCat(u)$ and Gray meta-categories $\\GrayCat(u)$, preventing Godement interchange collapse on lax transformations; (2)~canonical eventually-constant bitstream dualities $\\DGrp \\cong \\mathbb{Z}_2^\\omega$ represented without normalization passes as \\code{\\{ diff: bigint, tail: boolean \\}} and closed in $O(1)$ bitwise operations under hom-shifting and dependent-family base shifting; (3)~bunched modal contexts separating Cartesian product bunches (\\code{,}) from ordered Gray telescopes (\\code{;}); (4)~generic functorial neutral variables $\\mathbf{x} :^f A$ deciding $\\omega$-functor conversion in $O(1)$ steps without collapsing terminal-object categories; (5)~substitution-stable Kosta Do\\v{s}en morphism spines paired with \\code{Q}-free coinductive transformations $\\Transf^\\pm$ and 2-periodic polarized Grothendieck constructions $\\Sigma^\\pm(K, E)$ in which open-family associativity and directed Yoneda $\\beta$-laws hold judgmentally by \\code{refl}; and (6)~topological-height \\textbf{Glued NbE} (\\code{v-glued})~\\cite{coquand-kovacs2019} with speculative $O(1)$ same-head congruence, height-ordered fallback forcing, lazy memoized $\\Sigma$-neutrals, and native \\code{BigInt} numerals. Outside this small kernel, an untrusted \\code{.en} elaborator and \\code{18} exact \\code{BigInt} computer-algebra engines synthesize unimodular Smith Normal Form~\\cite{smith1861}, Gr\\\"{o}bner, projective-resolution, Schreier--Sims, Todd--Coxeter, Frobenius-trace, and finite Fourier--Gauss witnesses, reifying every certificate into explicit Core proof terms checked with zero axioms. Together, these components verify \\textbf{\\code{7,721} axiom-free declarations} across \\code{80} modules and \\code{10} showcases, supporting a three-volume machine-checked monograph series spanning univalent foundations~\\cite{hott2013}, Grothendieck sheafification~\\cite{ega-sga}, Lurie-style synthetic \\emph{Higher Algebra}~\\cite{lurie-ha} (including the Abelian Heart Theorem~\\cite{bbd1982}), constructive scheme theory ($\\Pic(\\mathbb{P}^1_R) \\cong \\mathbb{Z}$, Grothendieck--Riemann--Roch), the sharp genus-1 Hasse curve bound ($t^2 \\le 4q$), the short sign-only Deligne Frobenius Weil bound~\\cite{deligne1974} (\\code{arXiv:2611.00789v1}) modulo isolated pre-1993 \\'{e}tale/Weak-Lefschetz hypotheses, choice-free spherical Behrend sets~\\cite{behrend1946}, and a four-status epistemic audit of the constructive Dirichlet GRH spine~\\cite{alpoge2026,sernau2026}.",
@@ -152,6 +175,28 @@
 "watched_authors": []
 },
 {
+"pid": "2612.06125",
+"title": "$KO$-theory of associated partial flag bundles",
+"abstract": "We study the $KO$-groups of complex and quaternionic partial flag bundles associated to vector bundles. For $\\boldsymbol{\\nu}=(n_1, \\ldots, n_\\ell),$ let $\\mathbb CG(\\boldsymbol{\\nu})$ denote the complex partial flag manifold parametrizing orthogonal decompositions of $\\mathbb C^n, n=n_1+\\cdots+n_\\ell,$ into subspaces of dimensions $n_1, \\ldots, n_\\ell$. Let $\\alpha$ be the number of odd entries in $\\boldsymbol{\\nu}$ and $B$ be a finite CW complex with only even dimensional cells, whose $\\mathrm{Sq}^2$-cohomology concentrated in degrees multiples of $4$. We determine the $KO$-groups of the partial flag bundle $\\mathbb{C}G(\\boldsymbol{\\nu})(\\omega)$ associated to a complex vector bundle $\\omega$ over $B$. In the assumptions, we require $\\omega$ to admit a trivial summand of rank $\\alpha-1$, and the first Chern class $c_1(\\omega)=0$ when $\\alpha>1$ and $n$ is even. We compute the $KO$-groups of a large class of towers of such bundles. This class contains several families of complex partial flag manifolds, generalized Bott towers, and generalized Milnor manifolds. Further, we determine the $KO$-groups of quaternionic partial flag bundles $\\mathbb HG(\\boldsymbol{\\nu})(\\eta)$ associated to vector bundle $\\eta$ of rank $n$ over $B.$",
+"authors": [
+"Manas Mandal",
+"Ajay Singh Thakur"
+],
+"categories": [
+"math.AT"
+],
+"link": "https://arxiv.org/abs/2612.06125",
+"pdf": "https://arxiv.org/pdf/2612.06125",
+"source": "arxiv",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 4,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.04404",
 "title": "A homological algebra approach to some functional equations",
 "abstract": "We give a common setting to study, using homological algebra, the Cauchy, Sincov, d'Alembert and Jordan-von Neumann functional equations. Associative operators acting on functions of one variable define cochain complexes when their lifts satisfy the exchange law. We prove a finite evaluation criterion for contractibility and give the contracting homotopy explicitly, for the cochain complexes that we introduce. For the Cauchy and Jordan-von Neumann operators, translation-invariant means give contracting homotopy on all functions over suitable torsion groups and on bounded scalar functions over every abelian group. The latter contracting homotopy yield Ulam stability in every degree, with constants 1 and 1/2, respectively.",
@@ -193,6 +238,56 @@
 "announce": "new",
 "date": "2026-12-03",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 4,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.05934",
+"title": "An Optimal Algorithm for Computing Minimal Homology Presentation and Resolution in $2$-parameter",
+"abstract": "Algorithms for computing minimal homology presentations from input chain complexes in $2$-parameter are known to run in cubic time $O(n^3)$, where $n$ is the largest rank of the input free chain modules in three consecutive degrees defining the homology. We show that these presentations and their extension to resolutions can be computed in time $\\Theta(n^\\omega)$, assuming multiplication of two $n\\times n$ matrices over a field $\\field$ has optimal time complexity $\\Theta(n^\\omega)$ for $2 < \\omega < 2.373$. For this we present an $O(n^\\omega)$ algorithm for computing a minimal presentation (and resolution). Then, we establish that matrix multiplication can be done in the time needed to compute a minimal presentation for a free chain complex whose modules have rank at most $2n+1$, plus $O(n^2)$. Our algorithm builds on two recent algorithms, one for the two-order matrix reduction using both lexicographic and colexicographic sorting of its columns by Bauer, Lenzen, and Lesnick, and the other for computing a kernel basis in $1$-parameter in matrix multiplication time by Morozov and Skraba. Our implementation uses sparse left-to-right column reductions over $\\mathbb{F}_2$. It generally outperforms a state-of-the-art software package \\textsc{mpfree} for both presentations and resolutions in homology degrees $2$ and $3$, runs slower than \\textsc{mpfree} in degree $1$, and outperforms another software package \\textsc{2pac} on most of the reported resolution benchmarks.",
+"authors": [
+"Tamal K. Dey",
+"Maksim Lavrenko",
+"Saayan Mukherjee"
+],
+"categories": [
+"math.AT",
+"cs.CG",
+"cs.DS",
+"math.RT"
+],
+"link": "https://arxiv.org/abs/2612.05934",
+"pdf": "https://arxiv.org/pdf/2612.05934",
+"source": "arxiv",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 4,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.05618",
+"title": "Boundary versus Coboundary Reduction: Geometry and Complexity",
+"abstract": "Coboundary reduction with clearing and apparent pairs often outperforms standard boundary reduction in practice, although both compute the same persistence barcode. We investigate how geometry constrains reduction cost for degree-one persistence of dense Vietoris--Rips and \\v{C}ech filtrations on $m$ points in Euclidean space with distinct pairwise distances. For Rips filtrations, the edges in the relative neighborhood graph but not in the minimum spanning tree are precisely those carrying modified boundary pivots and indexing surviving coboundary columns. The sparsity of this graph yields reduction cost bounds of $O_d(m^6)$ for boundary reduction and $O_d(m^5)$ for coboundary reduction in fixed dimension $d$, ruling out the $\\Theta(m^7)$ boundary worst case of arbitrary clique filtrations. The Gabriel graph gives the same bounds for planar \\v{C}ech filtrations. We complement these upper bounds with tight bounds for two simple point configurations. On a line, every boundary pivot remains unmodified and no degree-one interval has positive length. Nevertheless, boundary reduction can require $\\Theta(m^4)$ additions, while coboundary reduction requires none. On perturbed regular polygons, reducing the only surviving coboundary column requires $\\Theta(m^2)$ additions independently of simplex-wise refinement. Under suitable ordering conventions, both constructions yield reduction costs of $\\Theta(m^4)$ for boundary reduction and $\\Theta(m^3)$ for coboundary reduction.",
+"authors": [
+"Nello Blaser",
+"Thobias Kvalvik H{\\o}ivik",
+"Erlend Raa V{\\aa}gset"
+],
+"categories": [
+"cs.CG",
+"math.AT"
+],
+"link": "https://arxiv.org/abs/2612.05618",
+"pdf": "https://arxiv.org/pdf/2612.05618",
+"source": "arxiv",
+"announce": "cross",
+"date": "2026-12-04",
+"ai_mode": "",
 "other_links": {},
 "tier": 4,
 "reasons": [],
@@ -249,6 +344,30 @@
 "watched_authors": []
 },
 {
+"pid": "2612.05697",
+"title": "Maxwell-Cremona Liftings with Bending Moments via Homological Methods",
+"abstract": "We extend the Maxwell-Cremona correspondence from bar-joint frameworks to frames, in which the beams are rigidly connected at the joints and carry bending moments and transverse forces in addition to axial forces. Using cellular cosheaves, we encode the equilibrium conditions of a frame in a moment cosheaf and show that its self-stresses correspond to polyhedral liftings, in which adjacent faces need not meet continuously. The vertical gap between adjacent lifted faces along an edge is precisely the bending moment along that edge. In the special case where these differences vanish, our correspondence reduces to the classical Maxwell-Cremona correspondence. Our homological approach applies to any $2$-dimensional cell complex extending the frame. For the loop complex, obtained by attaching a $2$-cell to each fundamental cycle of a spanning tree, it yields a bijection between self-stresses and polyhedral liftings for arbitrary frames. For cell complexes with the topology of a closed orientable surface of genus $g$, the self-stresses admitting a polyhedral lifting form a subspace of codimension $6g$, and the obstruction to liftability is measured by the first homology of the moment cosheaf.",
+"authors": [
+"Zoe Cooperband",
+"Bernd Schulze",
+"Ben Smith"
+],
+"categories": [
+"math.AT",
+"math.MG"
+],
+"link": "https://arxiv.org/abs/2612.05697",
+"pdf": "https://arxiv.org/pdf/2612.05697",
+"source": "arxiv",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 4,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.05455",
 "title": "Persistent Homology of Full Flood Complexes",
 "abstract": "The Flood complex was introduced to approximate the persistent homology of large point clouds in low ambient dimension. We study full Flood, where every point is also a landmark, for finite point clouds $X\\subset\\mathbb{R}^d$ in general position, with $d\\ge2$. We give a four-point configuration in $\\mathbb{R}^3$ showing that the planar homotopy equivalence between full Flood and Alpha does not extend to higher dimensions. Nevertheless, we prove that full Flood persistence splits naturally as the direct sum of Alpha persistence and the relative persistence of the pair, accounting for the additional intervals. Using the geometry of Delaunay fibers and discrete Morse theory, we prove that these additional intervals can occur only in degrees $1,\\ldots,d-2$. We also derive a bottleneck bound from the filtration values on Delaunay fibers, together with a geometric upper bound. We use this bound to generalize the planar approximation guarantee for landmark Flood to point clouds of arbitrary dimension.",
@@ -262,6 +381,108 @@
 ],
 "link": "https://arxiv.org/abs/2612.05455",
 "pdf": "https://arxiv.org/pdf/2612.05455",
+"source": "arxiv",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 4,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.06099",
+"title": "Remaking left-to-right barcode reductions",
+"abstract": "Given a (co)boundary matrix, there are common reduction procedures that produce the barcode of its underlying filtration via matrix reduction. These procedures are each well-suited for different contexts, but the resulting reduction may need to be updated when different needs arise, such as recovering representative cycles or updating the underlying filtration. In this paper, we provide two algorithms to tackle these issues. The first, \\cosirup, is the cohomological version of \\sirup, and given a coboundary matrix that was reduced using left-to-right additions and a set of simplices removed from the filtration, it efficiently updates the reduced matrix accordingly. The second algorithm restores the representative (co)cycles of a left-to-right reduced (co)boundary matrix to be the ones that would be obtained using the standard barcode reduction. A necessary condition for both algorithms is that only left-to-right column operations have been performed during reduction. We also test the efficiency of these algorithms with a series of experiments comparing them to existing methods and recomputation from scratch, demonstrating better results in standard settings.",
+"authors": [
+"Jake Cordes",
+"Barbara Giunti",
+"J\\=anis Lazovskis",
+"Arnur Nigmetov",
+"Gregory Roek"
+],
+"categories": [
+"math.AT",
+"cs.CG"
+],
+"link": "https://arxiv.org/abs/2612.06099",
+"pdf": "https://arxiv.org/pdf/2612.06099",
+"source": "arxiv",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 4,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.05838",
+"title": "Sharp Leaf Bounds and Intrinsic Distances for Merge Trees",
+"abstract": "The interleaving distance $d_I$ on merge trees is intrinsic, but the paths that realize it may pass through trees with many more leaves than their endpoints. For finite merge trees $T,S$ and an integer $k$ at least the number of leaves of either endpoint, let $d_k(T,S)$ be the infimum of the $d_I$-lengths of paths from $T$ to $S$ through trees with at most $k$ leaves. Every rectifiable path through trees with at most $k$ leaves can be replaced, without increasing its length or exceeding that capacity, by an explicit path with piecewise affine matrix entries determined by where an interleaving sends the leaves; consequently $d_k$ is an attained minimum of finitely many explicit thresholds, and a half-integer when all leaf and branching heights are integers. If $T$ and $S$ have $n$ and $m$ leaves, they are joined by a $d_I$-geodesic through trees with at most $n+m-1$ leaves, and $n+m-1$ cannot be lowered for any $n,m$; below this capacity $d_I\\le d_k\\le2d_I$, and the factor two is attained at every $k\\ge2$. These results settle Conjectures 24 and 25 of Beers and Grindstaff, for the interleaving and for the bottleneck length. For canonical combs the whole capacity profile has a closed formula in terms of partial matchings of bars, which bounds $d_k$ from below for all trees with these barcodes; for strictly nested barcodes with distinct births and at least two finite bars, the closest-pair separation of the set of trees with that barcode is determined at every admissible capacity.",
+"authors": [
+"Santiago Pineda Montoya",
+"Edisson Gallego Gonz\\'alez",
+"Jaiberth Porras Barrera",
+"Johan Heriberto R\\'ua Mu\\~noz"
+],
+"categories": [
+"math.CO",
+"math.AT",
+"math.MG"
+],
+"link": "https://arxiv.org/abs/2612.05838",
+"pdf": "https://arxiv.org/pdf/2612.05838",
+"source": "arxiv",
+"announce": "cross",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 4,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.06154",
+"title": "TEMPLE: Coarse and Uniform Local Linear Embeddings of Persistence Measures, and Which Windows Detect a Difference",
+"abstract": "When two populations of persistence diagrams differ, where do they differ? In cosmological halo catalogs much of the difference lies in the collective behavior of thousands of short-lived features. Populations are compared through their mean measures, so we want coordinates that are linear, hence commute with averaging, and local: each reads a bounded window of the birth-death plane. We study linear embeddings of persistence measures that read the plane through windows; their upper gauge is the Lipschitz constant on point masses and their lower gauge the cost of synthesizing optimal transport potentials from windows near the scale of the difference. Global half-planes give the sliced Wasserstein distance, for which we add the sharp upper constant $4\\sqrt2/\\pi$. Local capped hats of every dyadic radius on a Whitney-type cover give TEMPLE, a coarse and uniform embedding for every $p$-Wasserstein distance: on diagrams with at most $n$ points its lower gauge is $t/\\mathrm{polylog}(t,n)$ and its upper gauge of order $n^{1-1/p}$, forced for additive maps, and it has a lower gauge on mean measures; the key is an amplitude lemma bounding optimal potentials by the distance. Disks of Whitney size remove the logarithm on diagrams but admit no near-linear gauge on mean measures. We give the local power of permutation tests built on these embeddings, in which the coherence of a difference inside a window decides between local and global windows, closed-form rules that choose the windows from pilot data, and placement algorithms for finite truncations (a linear-time constant-factor approximation and a PTAS). On halo catalogs and on orbits of a dynamical system the tests behave as the theory predicts; for detection alone, histograms of births and deaths often do as well, while the windows also locate the differences in the plane.",
+"authors": [
+"Pramita Bagchi",
+"Sushovan Majhi",
+"Atish Mitra",
+"Gary Shiu",
+"\\v{Z}iga Virk"
+],
+"categories": [
+"math.MG",
+"cs.CG",
+"math.AT",
+"stat.ML"
+],
+"link": "https://arxiv.org/abs/2612.06154",
+"pdf": "https://arxiv.org/pdf/2612.06154",
+"source": "arxiv",
+"announce": "cross",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 4,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.05892",
+"title": "The Complexity of Computing Homology and Homotopy Groups of Finite Topological Spaces",
+"abstract": "We study the complexity of computing the homology and homotopy groups of finite topological spaces, which are equivalent to preorders or, in the $T_0$ case, to posets. Given the Hasse diagram of a poset $P$ and a degree $\\ell\\geq 2$, we show that for both $H_\\ell(P)$ and $\\pi_\\ell(P)$, deciding nonvanishing is NP-hard and computing the rank is #P-hard, even when $P$ is $(\\ell-1)$-connected. These hardness results extend to finite spaces given by a basis of the topology or a preorder digraph and to clique complexes of comparability graphs. Our proof provides a polynomial-time construction of a poset whose weak homotopy type encodes the satisfying assignments of a given CNF formula. For a formula $\\varphi$ on $n\\geq 3$ variables, the poset $P_\\varphi$ is weakly equivalent to a bouquet of spheres in dimensions $n-1$ and $n$, with exactly one $(n-1)$-sphere for each satisfying assignment. Thus SAT reduces to computing $H_{n-1}(P_\\varphi)$ or $\\pi_{n-1}(P_\\varphi)$. We also prove that computing homological dimension and connectivity is NP-hard and testing whether reduced homology vanishes throughout a prescribed range ($i\\leq\\ell$ or $i\\geq\\ell$) is coNP-hard when a simplicial complex is given by its facets or as the clique complex of a graph. This resolves open questions of Adamaszek and Stacho. Moreover, we derive hardness results for path and directed flag homology, Ext and Tor over posets, sheaf cohomology, cosheaf and M\\\"obius homology, Betti tables, and Hochschild cohomology of incidence algebras.",
+"authors": [
+"Florian Russold"
+],
+"categories": [
+"math.AT",
+"cs.CC"
+],
+"link": "https://arxiv.org/abs/2612.05892",
+"pdf": "https://arxiv.org/pdf/2612.05892",
 "source": "arxiv",
 "announce": "new",
 "date": "2026-12-04",
@@ -403,6 +624,28 @@
 ],
 "link": "https://arxiv.org/abs/2612.05564",
 "pdf": "https://arxiv.org/pdf/2612.05564",
+"source": "arxiv",
+"announce": "cross",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 5,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.06070",
+"title": "Special values of zeta functions, higher Fitting ideals and the Birch--Tate formula for tori",
+"abstract": "We deduce the Birch--Tate conjecture and the rank-zero Lichtenbaum formulas for totally real number fields from Kurihara's equivariant Iwasawa main theorem and the calculations of Kolster and Rognes--Weibel. For abelian extensions of totally real fields we prove a Coates--Sinnott equality of zeroth Fitting ideals, with a factor at $2$ determined by the real places, which implies Coates--Sinnott conjecture. At odd primes, restriction to residue fields proves Yin's higher Fitting ideal equalities. An analogue for the Selmer modules of Gambheera--Popescu is proved. Finally, we prove Yamazaki's generalized Birch--Tate conjecture for tori split by totally real fields.",
+"authors": [
+"Xuyang Chen"
+],
+"categories": [
+"math.NT",
+"math.KT"
+],
+"link": "https://arxiv.org/abs/2612.06070",
+"pdf": "https://arxiv.org/pdf/2612.06070",
 "source": "arxiv",
 "announce": "cross",
 "date": "2026-12-04",
@@ -1105,6 +1348,34 @@
 "watched_authors": []
 },
 {
+"pid": "2612.06146",
+"title": "Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D",
+"abstract": "We study the recovery of a two-dimensional stiffness tensor from its slowness surface. A cubic polynomial characterizes tensors admitting two perpendicular reflection symmetries, known as orthotropic tensors. For positive-definite tensors, slowness polynomials are squarefree, and reducibility can occur only on the orthotropic locus. On the space of all real stiffness tensors, nonuniqueness is confined to that locus, and the Euclidean closure of the nonunique locus is exactly the orthotropic locus. We also characterize the rank-deficiency locus of the coefficient map and hence the failure of local Lipschitz stability. Consequently, every oblique (non-orthotropic) positive-definite tensor has an irreducible slowness polynomial and is uniquely and locally stably determined by its slowness surface, with stability measured in a polynomial coefficient space.",
+"authors": [
+"Antonio Cocan",
+"Maarten V. de Hoop",
+"Joonas Ilmavirta",
+"Matti Lassas",
+"Anthony V\\'arilly-Alvarado"
+],
+"categories": [
+"math.AG",
+"math-ph",
+"math.AP",
+"math.MP"
+],
+"link": "https://arxiv.org/abs/2612.06146",
+"pdf": "https://arxiv.org/pdf/2612.06146",
+"source": "arxiv",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00345",
 "title": "Classical capacity of quantum channels is extensively superadditive",
 "abstract": "We give a probabilistic construction of two finite-dimensional quantum channels whose joint classical capacity exceeds the sum of their individual capacities. Both channels apply random shifts and phase changes labeled by a noise vector. Along the constructed family of channels, the capacity gap grows linearly with both the input and the output qubit counts.",
@@ -1214,6 +1485,29 @@
 "pdf": "https://arxiv.org/pdf/2603.25003",
 "source": "arxiv",
 "announce": "replace",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.06103",
+"title": "Commuting Skew Products and Twisted Rational Maps",
+"abstract": "We classify pairs of commuting dominant rational skew products on $\\mathbb C^2$. We prove that, up to suitable iterates and simultaneous fiberwise change of coordinates, every such pair belongs to one of four classes: monomial, Dickson-Tchebyshev, isotrivial Latt\\`es, or non-isotrivial Latt\\`es. Both our result and our method are reminiscent of Ritt's classical work. Our proof proceeds by treating skew products in the formalism of twisted rational maps, which are compositions of rational functions with Galois actions. We first classify commuting twisted rational maps by studying maps between orbifolds, and then carry out a descent analysis over the function field of the base.",
+"authors": [
+"Hongming Nie",
+"Shengyuan Zhao"
+],
+"categories": [
+"math.DS",
+"math.AG"
+],
+"link": "https://arxiv.org/abs/2612.06103",
+"pdf": "https://arxiv.org/pdf/2612.06103",
+"source": "arxiv",
+"announce": "cross",
 "date": "2026-12-04",
 "ai_mode": "",
 "other_links": {},
@@ -1445,6 +1739,31 @@
 "watched_authors": []
 },
 {
+"pid": "2612.06174",
+"title": "Exact Realization and Fiber Geometry of Polynomial Neural Networks for $A_n$ and $D_n$ Singularities",
+"abstract": "We study $A_n$ and $D_n$ singularities through polynomial neural networks with monomial activations. We introduce {\\it Separated Polynomial Neural Networks} (sPNNs for short) whose independent branches realize the homogeneous components of a polynomial, yielding explicit representations of ADE singularities. For shallow homogeneous networks, we analyze realization fibers under the Waring map. For the homogenized $A_n$-singularity $f_n=z^{n+1}-s^{n-1}xy$, we compute the differential along a distinguished block-structured stratum at minimal width $2n+1$ and establish, modulo neuron-rescaling symmetries, the excess-dimension formula $\\delta_W(A_n)=2\\mu(A_n)-2$ where $\\mu $ denotes the Milnor number. For the homogenized $D_n$-singularities, we similarly obtain $\\delta_W(D_n)=4\\mu(D_n)-18$ on a nonempty Zariski-open subset of an explicit four-block stratum of width $4n-12$ for $n\\geq 8$. These formulas connect the geometry of realization fibers with classical singularity invariants and the structure of zero-loss sets in neural network optimization.",
+"authors": [
+"O. R. Akkol",
+"A. B. Softa",
+"N. E. Sengezer",
+"M. Tosun"
+],
+"categories": [
+"math.AG",
+"math.AC"
+],
+"link": "https://arxiv.org/abs/2612.06174",
+"pdf": "https://arxiv.org/pdf/2612.06174",
+"source": "arxiv",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00351",
 "title": "Expanded Version of \"Bermond's (1978) Conjecture on Cartesian Products Holds at Large Rank\"",
 "abstract": "In 1978, Bermond conjectured that the Cartesian product of any two graphs whose edges partition into Hamilton cycles again admits such a partition. If two finite simple graphs decompose into $r$ and $s$ edge-disjoint Hamilton cycles, call $r$ and $s$ their ranks; order the factors so that $1 \\le r \\le s$, and let $n$ be the number of vertices in the rank-$s$ factor. We prove Bermond's conjecture uniformly at large rank: there exists an absolute constant $s_0$ such that whenever $s \\ge s_0$, the Cartesian product decomposes into $r + s$ edge-disjoint Hamilton cycles for every admissible vertex count $n \\ge 2s + 1$ (with no slack beyond simplicity), independently of the rank $r$ and order of the other factor, leaving only a finite range of the larger rank $s$ where open cases can still occur. Stong's (1991) theorem left a general gap in which the smaller-rank factor has odd order and rank $1$ or $2$, and the larger-rank factor has order below his linear bound in the rank ratio; our uniform theorem closes every large-rank case at or above $s_0$. We also prove two standalone theorems that build the product cycles directly from the given factor cycles. First, for every fixed $\\eta > 0$, Bermond's conjecture holds uniformly whenever $s \\ge s_1(\\eta)$ and the rank-$s$ factor has order $n \\ge (2 + \\eta)s$, immediately covering every product with a large-rank bipartite Hamilton-decomposable factor. Second, for each fixed odd cycle $C_m$, the conjecture holds across all admissible orders $n \\ge 2s + 1$ once $s$ is sufficiently large relative to $m$. In addition, for every sufficiently large almost-complete $2s$-regular graph $H$ on $n$ vertices and every $s$-edge subgraph $X$ of maximum degree at most $2$ (allowing cycles), we construct a Hamilton decomposition placing one edge of $X$ in each cycle. Finally, in the near-complete regime ($n = 2s + d$ with small $d/n$), we give an alternative five-layer decomposition of $C_m \\square H$ (odd $m \\ge 5$) whose auxiliary $2s$-regular layer host $H'$ differs from $H$ in symmetric difference at most $4$ (exchanging at most two edges for two non-edges) regardless of $d$, together with non-bipartite twin-clique hosts at the bipartite threshold $n = 4s$ and worked small-order examples of the base wiring and return permutations.",
@@ -1643,6 +1962,30 @@
 "watched_authors": []
 },
 {
+"pid": "2612.06085",
+"title": "From 5d Coulomb branch to isolated singularities: rank two and three SCFTs",
+"abstract": "In this paper, we present an algorithm that derives, case by case, the equations of the isolated canonical threefold singularity of a 5d $\\mathcal{N}=1$ superconformal field theory (SCFT) in M-theory from its Coulomb branch data, i.e. the triple intersection numbers and the topology of the compact divisors and their gluing curves of a crepant resolution. After flopping to a phase at zero mass, we choose a ray of its closed chamber on which a single divisor survives. Along this ray, the singularity degenerates to a cone over this divisor, whose Hilbert series follows from the triple intersection numbers and whose equations follow from the positions of the gluing curves and blown-up points. When no such ray is suitable, we instead use the diagonal ray, along which the singularity degenerates to the cone over the anticanonical model of the union of all compact divisors. If the resulting cone is not isolated, we deform it by higher-weight terms constrained by its blow-up to obtain an isolated singularity. Applying the algorithm to 5d SCFTs of rank two and three, we obtain explicit isolated singularity equations for 64 rank-two and 264 rank-three SCFTs, far beyond the cases of complete intersection and toric singularities. The crepant resolutions of these singularities do not have any compact 3-cycles, hence they correspond to actual 5d Coulomb branches. We give the flavor symmetries of the 5d SCFTs, as well as a partial analysis of Higgs branch dimensions of these SCFTs from the deformation of the isolated singularities.",
+"authors": [
+"Yi-Nan Wang"
+],
+"categories": [
+"hep-th",
+"math-ph",
+"math.AG",
+"math.MP"
+],
+"link": "https://arxiv.org/abs/2612.06085",
+"pdf": "https://arxiv.org/pdf/2612.06085",
+"source": "arxiv",
+"announce": "cross",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00326",
 "title": "GAI-MUA Math: A Topos-Native Engine for Recursive Mathematical Discovery",
 "abstract": "GAI-MUA Math is the engineering realisation of the Grothendieckian Machine, the machine at the centre of the Grothendieckian Programme: an engine for mathematical structure discovery and creative reasoning, built from the machine's architecture and topos-native kernel through a specification of 1,716 requirements into a system whose every conclusion the Lean kernel decides. Its design follows the twelve theses of the programme. The unit of knowledge is a typed world, not a sentence; status is part of a type; attention is rebuilt as descent, so that a context is a site, the evidence a sheaf on it and a conclusion a global section, which exists only where the local data glue. Where they do not, the engine computes the obstruction as a certified object and makes it the start of new work: the rising-sea loop turns obstructions into conjectures, proofs, new structures, new languages and new worlds, each admitted by the kernel, and a calculus of proved methods supplies reusable shapes of argument. Topos-MoE routes proof experts by a coverage condition: an expert is the open sub-topos of a competence region, a family is admitted only when its regions cover every goal, and the glued proof stands only when the kernel accepts it whole. A self-reflective meta-layer extends the engine under a constitution in which no component judges what it produced. Language models propose and decide nothing, so the engine runs on one laptop GPU with 8 GB of memory and open models of seven and eight billion parameters. We present the system with the Lean theorems that state its guarantees, the engineering that traces every requirement to code, tests and receipts, an evaluation on its own research frontier, and its part in a campaign on Grothendieck's standard conjectures, where its scan of 146 hypergeometric data found the two new worlds that the fixed-point theorem of Alien Hodge Motives covers with the first.",
@@ -1679,6 +2022,29 @@
 "pdf": "https://arxiv.org/pdf/2608.19481",
 "source": "arxiv",
 "announce": "replace",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.06104",
+"title": "Gizatullin's problem for K3 surfaces in Fano threefolds",
+"abstract": "We formulate and study a version of Gizatullin's problem for anticanonical K3 surfaces in Fano threefolds: given a smooth K3 surface $S \\in |-K_Y|$, we ask which automorphisms of $S$ are induced by birational self-maps of the ambient threefold $Y$. We first describe three geometric settings in which involutions of anticanonical K3 surfaces arise from birational involutions of weak Fano threefolds, namely hyperelliptic anticanonical models, conic bundles, and del Pezzo fibrations of degree one or two. We then study blow-ups of Fano threefolds along curves contained in anticanonical K3 sections and use the volume-preserving Sarkisov program to obtain numerical restrictions on curves that can initiate such birational transformations. As a consequence, when $Y$ has Picard number one and $S$ has Picard number two, we prove that non-regular birational self-maps of $Y$ inducing automorphisms of $S$ can occur for only finitely many Picard lattices of $S$. Finally, we give a complete analysis for Aut-general K3 surfaces of Picard number two embedded in $\\mathbb{P}^4$ as complete intersections of a quadric and a cubic. Viewing these surfaces as anticanonical sections of three different Fano threefolds, we determine, in terms of the discriminant of their Picard lattice, when their automorphism groups are induced by birational transformations of each ambient threefold.",
+"authors": [
+"Michela Artebani",
+"Alice Garbagnati",
+"Daniela Paiva"
+],
+"categories": [
+"math.AG"
+],
+"link": "https://arxiv.org/abs/2612.06104",
+"pdf": "https://arxiv.org/pdf/2612.06104",
+"source": "arxiv",
+"announce": "new",
 "date": "2026-12-04",
 "ai_mode": "",
 "other_links": {},
@@ -2553,6 +2919,28 @@
 "watched_authors": []
 },
 {
+"pid": "2612.06115",
+"title": "Refined $b$-conjecture, Hurwitz theory and Hilbert schemes",
+"abstract": "We study the equivariant intersection theory of Hilbert schemes of points on the affine plane and its connections with Jack symmetric functions and Hurwitz theory. We formulate two-parameter positivity conjectures for cup-product coefficients and connected correlators, and prove their integrality. We show that our conjectures are refinements of the matching--Jack and $b$-conjectures. We also realize weighted $b$-Hurwitz numbers as matrix coefficients of tautological cup-product operators.",
+"authors": [
+"Sergey Mozgovoy"
+],
+"categories": [
+"math.AG",
+"math.CO"
+],
+"link": "https://arxiv.org/abs/2612.06115",
+"pdf": "https://arxiv.org/pdf/2612.06115",
+"source": "arxiv",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.05298",
 "title": "Refined attractor Donaldson--Thomas invariants of local toric del Pezzo surfaces and local $\\mathrm{PdP}_2$",
 "abstract": "For each smooth toric del Pezzo surface $S$, we compute the refined attractor Donaldson--Thomas invariants of a quiver with potential for $\\operatorname{Tot}(K_S)$. They equal $1$ at the vertex simples, $-y^3-b_2(S)y-y^{-1}$ at positive multiples of the all-ones vector, and zero in all other nonzero degrees. For the weak del Pezzo surface $\\mathrm{PdP}_2$, a deformation to the $\\mathrm{dP}_2$ model yields two additional families with invariant $-y$, arising from odd-length nilpotent chains of an oriented two-cycle.",
@@ -2609,6 +2997,31 @@
 "pdf": "https://arxiv.org/pdf/2601.18985",
 "source": "arxiv",
 "announce": "replace",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.06200",
+"title": "Rescaling shapes the geometry and dynamics of learning in ReLU networks",
+"abstract": "The rescaling symmetry of neural networks with homogeneous activations partitions the parameter space into orbits of observationally equivalent configurations. Gradient flow then confines every trajectory to an invariant set $\\mathcal{H}(c)$, a quadratic algebraic affine set fixed at initialization and indexed by the balance vector $c$. Prior work has revealed how gradient flow dynamics can be influenced by the geometry and topology of the invariant set where training starts. In this paper, we characterize, for a general class of networks (DAGs), the relationships and trade-offs between different invariant sets, and thus different initializations, from three complementary points of view: functional, topological, and dynamical. Among all invariant sets, the balanced $\\mathcal{H}(0)$ is singled out as the most identifiable one and as the categorical quotient of the parameter space by the rescaling action.",
+"authors": [
+"Pierrick Leroy",
+"Marco Nurisso",
+"Francesco Vaccarino"
+],
+"categories": [
+"cs.LG",
+"math.AG",
+"math.DS"
+],
+"link": "https://arxiv.org/abs/2612.06200",
+"pdf": "https://arxiv.org/pdf/2612.06200",
+"source": "arxiv",
+"announce": "cross",
 "date": "2026-12-04",
 "ai_mode": "",
 "other_links": {},
@@ -2944,6 +3357,29 @@
 "watched_authors": []
 },
 {
+"pid": "2612.05737",
+"title": "Symmetric transformations of inner product spaces",
+"abstract": "We determine the orbits of the action of the orthogonal group $O_n(\\mathbb{F}_q)$ on symmetric matrices over a finite field of odd characteristic. In the spirit of \\cite[Chapter E]{Seminar} we give a full description of the orbits and enumerate their sizes. In the special case of symmetric nilpotent matrices our classification is also valid over any not necessarily finite field of characteristic different from $2$.",
+"authors": [
+"\\'Arp\\'ad T\\'oth",
+"Gergely Z\\'abr\\'adi"
+],
+"categories": [
+"math.NT",
+"math.RT"
+],
+"link": "https://arxiv.org/abs/2612.05737",
+"pdf": "https://arxiv.org/pdf/2612.05737",
+"source": "arxiv",
+"announce": "cross",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.04852",
 "title": "Symplectic Configurations on Dolgachev Surfaces and Exotic Four-Manifolds",
 "abstract": "We construct two triples of disjoint symplectic rational six-sections on a common marked Dolgachev surface $E(1)_{2,3}$, with any prescribed admissible projection. The associated $(-3,-2,-2)$ plumbing configurations are componentwise homologous after an ambient diffeomorphism, but their complements have nonisomorphic fundamental groups. Consequently, the order-seven quotients of the corresponding fake projective planes are homotopy equivalent but not homeomorphic, and the fundamental groups of their smooth loci are not abstractly commensurable. We establish relative realization results and braid-monodromy obstructions for immersed six-sections, and construct a symplectic rational blowdown in Keum's configuration yielding an exotic $\\CP^2\\#8\\overline{\\CP}{}^2$. We also construct simply connected minimal symplectic four-manifolds homeomorphic to $\\#_n(S^2\\times S^2)$ and $\\#_n(\\CP^2\\#\\overline{\\CP}{}^2)$ for every odd $n\\ge5$. These manifolds contain disjoint primitive square-zero symplectic surfaces of genera one and two with simply connected joint complement, and each homeomorphism type admits infinitely many distinct smooth structures.",
@@ -2961,6 +3397,28 @@
 "pdf": "https://arxiv.org/pdf/2612.04852",
 "source": "arxiv",
 "announce": "cross",
+"date": "2026-12-04",
+"ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.06158",
+"title": "The $\\Gamma_{00}$ conjecture and hyperelliptic Jacobians",
+"abstract": "We present two proofs of the $\\Gamma_{00}$ conjecture of van Geemen and van der Geer and an application to a question of Smith and Varley on the geometry of the Gauss map.",
+"authors": [
+"Samuel Grushevsky",
+"Anatoli Shatsila"
+],
+"categories": [
+"math.AG"
+],
+"link": "https://arxiv.org/abs/2612.06158",
+"pdf": "https://arxiv.org/pdf/2612.06158",
+"source": "arxiv",
+"announce": "new",
 "date": "2026-12-04",
 "ai_mode": "",
 "other_links": {},
@@ -3007,6 +3465,28 @@
 "announce": "new",
 "date": "2026-12-03",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.06257",
+"title": "The dual pair $\\mathrm{SL}_2^3/\\mu_2^\\Delta\\times \\mathrm{Spin}_8$ (1): principal series",
+"abstract": "We study the exceptional dual pair $(\\mathbf{H},\\mathbf{G})=(\\mathrm{SL}_2^3/\\mu_2^\\Delta,\\mathrm{Spin}_8)$ in the split adjoint $\\mathrm{E}_7$ over a $p$-adic field $F$. For a Zariski open dense subset of inducing characters, the big theta of a full principal series of $H$ is expressed as a degenerate principal series of $G$. We determine the big theta of each unitary principal series constituent explicitly, in terms of Langlands classification and $\\mathrm{G}_2(F)$-distinction. A byproduct in this study is an example of $\\pi \\in \\mathrm{Irr}(G)$ with $\\dim \\operatorname{Hom}_{\\mathrm{G}_2(F)}(\\pi,\\mathbf{1})=2$.",
+"authors": [
+"Yiyang Wang"
+],
+"categories": [
+"math.NT",
+"math.RT"
+],
+"link": "https://arxiv.org/abs/2612.06257",
+"pdf": "https://arxiv.org/pdf/2612.06257",
+"source": "arxiv",
+"announce": "cross",
+"date": "2026-12-04",
+"ai_mode": "",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3393,6 +3873,28 @@
 "announce": "new",
 "date": "2026-12-04",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "2612.05676",
+"title": "Uniform operator formulas for bases of extended Catalan and Shi arrangements",
+"abstract": "Let $\\Phi$ be a reduced irreducible crystallographic root system. We construct a difference analogue of the Euler operator that preserves Weyl group invariant logarithmic derivations of the extended Catalan arrangement. A polynomial realization and a finite spectral projection lift Terao's homogeneous basis of the corresponding Coxeter multiarrangement to an explicit basis of the Catalan cone. The existence of a lift follows from known freeness and Ziegler restriction. From the Catalan element of least degree, we construct an initial Shi derivation by a corrected affine reflection associated with the highest root. Corrected simple reflections then give both simple-root bases of the extended Shi arrangement for every type. This gives a uniform operator formula for the explicit basis problem of Abe and Terao.",
+"authors": [
+"Daisuke Suyama"
+],
+"categories": [
+"math.CO",
+"math.AG"
+],
+"link": "https://arxiv.org/abs/2612.05676",
+"pdf": "https://arxiv.org/pdf/2612.05676",
+"source": "arxiv",
+"announce": "cross",
+"date": "2026-12-04",
+"ai_mode": "",
 "other_links": {},
 "tier": 9,
 "reasons": [],
