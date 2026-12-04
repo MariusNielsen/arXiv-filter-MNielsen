@@ -4,6 +4,117 @@
  ],
  "feed": [
   {
+   "day": "2026-12-04",
+   "paper": {
+    "abstract": "Dependent type theory makes variable substitution computational; category theory makes covariance, contravariance, naturality, and transport along non-invertible arrows explicit. \\textbf{Functorial Type Theory}~\\cite{endash-monographs2026} unifies both disciplines inside a single foundational language in which variables range over objects and morphisms of categories, dependent families carry functorial transport, and naturality is an internal operation that computes by cut elimination~\\cite{dosen1999} rather than an external proof obligation. Earlier logical-framework realizations (\\code{emdash} v3.2 in Lambdapi) demonstrated that synthetic arrow induction, directed higher inductive types, and sieve-based geometry compute effectively, but paid two structural costs: reliance on an external logical-framework rewrite engine (\\code{1,156} rewrite rules and \\code{210} unification hints) and a ${\\sim}3{,}000$-line profunctor/\\code{Q}-valued identity ladder mediating dependent hom-categories and iterated dualities. We introduce \\textbf{\\code{endash}}, a standalone direct proof-assistant kernel, Lean-compatible \\code{.en} surface elaborator, and LCF-certified computer-algebra platform that eliminates both the external logical-framework detour and the \\code{Q}-valued profunctor ladder. Its \\code{17,430}-line TypeScript Trusted Computing Base implements a bidirectional \\textbf{Normalization-by-Evaluation (NbE)} checker governed by six structural invariants: (1)~stratification between strict $\\omega$-categories $\\StrictCat(u)$ and Gray meta-categories $\\GrayCat(u)$, preventing Godement interchange collapse on lax transformations; (2)~canonical eventually-constant bitstream dualities $\\DGrp \\cong \\mathbb{Z}_2^\\omega$ represented without normalization passes as \\code{\\{ diff: bigint, tail: boolean \\}} and closed in $O(1)$ bitwise operations under hom-shifting and dependent-family base shifting; (3)~bunched modal contexts separating Cartesian product bunches (\\code{,}) from ordered Gray telescopes (\\code{;}); (4)~generic functorial neutral variables $\\mathbf{x} :^f A$ deciding $\\omega$-functor conversion in $O(1)$ steps without collapsing terminal-object categories; (5)~substitution-stable Kosta Do\\v{s}en morphism spines paired with \\code{Q}-free coinductive transformations $\\Transf^\\pm$ and 2-periodic polarized Grothendieck constructions $\\Sigma^\\pm(K, E)$ in which open-family associativity and directed Yoneda $\\beta$-laws hold judgmentally by \\code{refl}; and (6)~topological-height \\textbf{Glued NbE} (\\code{v-glued})~\\cite{coquand-kovacs2019} with speculative $O(1)$ same-head congruence, height-ordered fallback forcing, lazy memoized $\\Sigma$-neutrals, and native \\code{BigInt} numerals. Outside this small kernel, an untrusted \\code{.en} elaborator and \\code{18} exact \\code{BigInt} computer-algebra engines synthesize unimodular Smith Normal Form~\\cite{smith1861}, Gr\\\"{o}bner, projective-resolution, Schreier--Sims, Todd--Coxeter, Frobenius-trace, and finite Fourier--Gauss witnesses, reifying every certificate into explicit Core proof terms checked with zero axioms. Together, these components verify \\textbf{\\code{7,721} axiom-free declarations} across \\code{80} modules and \\code{10} showcases, supporting a three-volume machine-checked monograph series spanning univalent foundations~\\cite{hott2013}, Grothendieck sheafification~\\cite{ega-sga}, Lurie-style synthetic \\emph{Higher Algebra}~\\cite{lurie-ha} (including the Abelian Heart Theorem~\\cite{bbd1982}), constructive scheme theory ($\\Pic(\\mathbb{P}^1_R) \\cong \\mathbb{Z}$, Grothendieck--Riemann--Roch), the sharp genus-1 Hasse curve bound ($t^2 \\le 4q$), the short sign-only Deligne Frobenius Weil bound~\\cite{deligne1974} (\\code{arXiv:2611.00789v1}) modulo isolated pre-1993 \\'{e}tale/Weak-Lefschetz hypotheses, choice-free spherical Behrend sets~\\cite{behrend1946}, and a four-status epistemic audit of the constructive Dirichlet GRH spine~\\cite{alpoge2026,sernau2026}.",
+    "ai_mode": "human",
+    "announce": "new",
+    "authors": [
+     "The endash contributors"
+    ],
+    "categories": [
+     "math.CT",
+     "math.AG",
+     "math.AT",
+     "math.LO",
+     "cs.MS",
+     "cs.SC"
+    ],
+    "date": "2026-12-03",
+    "link": "https://hexagonmath.org/abs/2612.00370v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.00370v1",
+    "pid": "hexagon:2612.00370",
+    "reasons": [
+     "abstract: higher algebra"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Functorial Type Theory: the endash Proof Assistant for \u03c9-Categories with a Certified Computer Algebra System",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-04",
+   "paper": {
+    "abstract": "Carlson, Haine and Wolf proved Grothendieck's reconstruction conjecture over infinite finitely generated fields, and Carlson and Stix established it over sub-$p$-adic fields. For the common fixed field of almost every tuple of at least two automorphisms of an algebraic closure of any finitely generated field of characteristic zero, we recover all scheme morphisms from pinned morphisms of \u00e9tale topoi, over every finite extension simultaneously. Every nontorsion element detects integral profinite scalars through its Kummer class. One random generator gives failure of reconstruction over every finite extension: reconstruction forces all open subgroups of the absolute Galois group to have trivial centre. Together with Jarden\u2013Petersen's theorem on abelian varieties, this proves Asayama's Kummer-faithfulness conjecture throughout the range of at least two generators. Boundary residues and the Picard variety turn this arithmetic test into reconstruction. Over henselian algebraic fields a different argument uses the norm of a point function on finite fibres. It gives wild fixed fields with prescribed Kummer kernels, including fields for which no finite extension has a stable kernel. A conjugate-orbit argument extends the henselian criterion to characteristic-zero fields of arbitrary valuation rank and proves reconstruction over maximal abelian extensions of $p$-adic local fields, their intermediate fields and their finite extensions. Relative reconstruction follows over suitable bases with reconstructible generic fields. Over an arbitrary base field, embeddings into a finitely generated extension are distinguished by the marked arithmetic groupoid with geometrically elementary abelian $\\ell$-kernel for any single prime $\\ell$. AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode; no human has checked it.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Floris Alderliefste"
+    ],
+    "categories": [
+     "math.AG",
+     "math.NT"
+    ],
+    "date": "2026-12-04",
+    "link": "https://hexagonmath.org/abs/2612.00381v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.00381v1",
+    "pid": "hexagon:2612.00381",
+    "reasons": [
+     "abstract: topoi"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "\u00c9tale reconstruction over Galois fixed fields, after Carlson, Haine, Wolf and Stix",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-04",
+   "paper": {
+    "abstract": "The faces of the chessboard complex \\(M_{m,n}\\) are the placements of nonattacking rooks on an \\(m\\times n\\) board. We prove the Shareshian\u2013Wachs conjecture on the exponent of its lowest nonzero reduced integral homology group. For \\(m\\le n\\), this group is a nonzero elementary abelian \\(3\\)-group when \\(m+n\\equiv0\\pmod3\\) and \\(n\\le2m-9\\), or when \\(m+n\\equiv2\\pmod3\\) and \\(n\\le2m-13\\). Shareshian and Wachs announced the conjecture in 2001. They bounded the exponent by nine and reduced the problem to \\(M_{9,9}\\). Our contribution is an explicit integral \\(6\\)-chain \\(w\\) on that board. A computation verifies that \\(\\partial w=3z+9v\\) for \\(5\\)-cycles \\(z,v\\). Their bound gives \\(9[v]=0\\), so \\(3[z]=0\\). By their description of the generators, the row and column relabelings of \\([z]\\) generate \\(\\widetilde H_5(M_{9,9})\\). This work has not yet been reviewed by experts. The proofs, computations, code and text were produced by AI models, working under the author's direction.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Peter Graham"
+    ],
+    "categories": [
+     "math.CO",
+     "math.AT"
+    ],
+    "date": "2026-12-03",
+    "link": "https://hexagonmath.org/abs/2612.00366v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.00366v1",
+    "pid": "hexagon:2612.00366",
+    "reasons": [],
+    "source": "hexagon",
+    "tier": 4,
+    "title": "A proof of the Shareshian\u2013Wachs exponent conjecture for the chessboard complex",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-04",
+   "paper": {
+    "abstract": "F. Bihan asked for the largest topological degree of a map $F\\colon\\mathbb{R}^n_{>0}\\to\\mathbb{R}^n$ given by $n$ real polynomials with $N=n+k+1$ monomials in total, under genericity conditions on exponents and coefficients, and called the case $n=k=3$ the first open one. We answer the question for $n=3$ and every $N$: the maximum of $|\\deg F|$ is $\\lfloor(3N-8)/4\\rfloor$, and every smaller value occurs. By Bihan's duality this also settles $k=3$ for every $n$. For $n=4$ we prove $$\\tfrac18(N-1)(N-3)\\ \\le\\ \\max|\\deg F|\\ <\\ \\tfrac1{16}(3N^2-11N)\\qquad(N\\text{ odd}),$$ so the maximum grows quadratically in $N$ with leading constant between $1/8$ and $3/16$. The upper bound comes from an exact identity, valid in every dimension, between the degree of a piecewise linear map of a triangulated sphere, the degrees of its vertex links, and the measures of certain orthants. The lower bound is an explicit family on cyclic polytopes. On cyclic polytopes the degree equals half the linking number of a polygon on $S^3$ with its antipodal image. With computer assistance we determine the maximum for $N=9$ and $N=10$ (it is $6$ and $8$), observe that for $N=10$ the maximum over all simplicial $3$-spheres is $9$ and is attained only on a non-polytopal sphere, and give explicit systems of degree $11$ for $N=12$ and $16$ for $N=14$, above the cyclic family.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Laughing Bear"
+    ],
+    "categories": [
+     "math.AG",
+     "math.AT",
+     "math.CO",
+     "math.GT",
+     "math.MG"
+    ],
+    "date": "2026-12-04",
+    "link": "https://hexagonmath.org/abs/2612.00393v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.00393v1",
+    "pid": "hexagon:2612.00393",
+    "reasons": [],
+    "source": "hexagon",
+    "tier": 4,
+    "title": "The maximal topological degree of fewnomial maps in three and four variables",
+    "watched": []
+   }
+  },
+  {
    "day": "2026-12-03",
    "paper": {
     "abstract": "We introduce the notion of a curval pal, which simultaneously generalizes global group laws, 1-dimensional commutative group schemes and formal groups. We construct a \"genuine global sections\" functor from oriented spectral curval pals to $\\mathbb{E}_\\infty$-algebras in globally equivariant spectra (equivariant w.r.t. all abelian compact Lie groups). This recovers globally equivariant K-theory and globally equivariant TMF for 1-dimensional tori and the universal elliptic curve, respectively.\n  We show that genuine global sections has a fully faithful left adjoint, thereby embedding (a large class of) global $\\mathbb{E}_{\\infty}$-rings into oriented spectral curval pals. As an example, this allows us to compute the $\\mathbb{E}_{\\infty}$-endomorphisms of globally equivariant K-theory. We moreover deduce that complex-oriented global $\\mathbb{E}_{\\infty}$-rings are equivalent to oriented spectral global group laws.",
@@ -6145,512 +6256,109 @@
     "title": "Wasserstein Stability of the Nerve Map",
     "watched": []
    }
-  },
-  {
-   "day": "2026-11-12",
-   "paper": {
-    "abstract": "We study the restriction data carried by dependent-product extension along a monomorphism. In a locally cartesian closed category, the extended map is an isomorphism after a change of base if and only if the input map is an isomorphism on the restricted base. In a topos, its isomorphism locus is therefore the universal quantification of the input locus. A terminal characterization gives coherent comparisons for base change and successive extension, together with formulas for intersections and unions. Under explicit homotopical, cartesian, and universe hypotheses, this construction gives equivalence extension and preserves the boundary identifications used to prove fibrancy of a universe. Graph comparisons and strict fillers of a fixed universe boundary are represented by trivially fibrant objects. A single realignment over the comparison object induces a weak equivalence between these parameter objects, and both admit extensions of every finite cubical boundary. A finite-groupoid example shows that graph comparisons cannot be selected naturally under all isomorphisms of unstructured input.",
+  }
+ ],
+ "hexagon_since": "2026-12-04",
+ "last_page": {
+  "day": "2026-12-04",
+  "papers": [
+   {
+    "abstract": "Dependent type theory makes variable substitution computational; category theory makes covariance, contravariance, naturality, and transport along non-invertible arrows explicit. \\textbf{Functorial Type Theory}~\\cite{endash-monographs2026} unifies both disciplines inside a single foundational language in which variables range over objects and morphisms of categories, dependent families carry functorial transport, and naturality is an internal operation that computes by cut elimination~\\cite{dosen1999} rather than an external proof obligation. Earlier logical-framework realizations (\\code{emdash} v3.2 in Lambdapi) demonstrated that synthetic arrow induction, directed higher inductive types, and sieve-based geometry compute effectively, but paid two structural costs: reliance on an external logical-framework rewrite engine (\\code{1,156} rewrite rules and \\code{210} unification hints) and a ${\\sim}3{,}000$-line profunctor/\\code{Q}-valued identity ladder mediating dependent hom-categories and iterated dualities. We introduce \\textbf{\\code{endash}}, a standalone direct proof-assistant kernel, Lean-compatible \\code{.en} surface elaborator, and LCF-certified computer-algebra platform that eliminates both the external logical-framework detour and the \\code{Q}-valued profunctor ladder. Its \\code{17,430}-line TypeScript Trusted Computing Base implements a bidirectional \\textbf{Normalization-by-Evaluation (NbE)} checker governed by six structural invariants: (1)~stratification between strict $\\omega$-categories $\\StrictCat(u)$ and Gray meta-categories $\\GrayCat(u)$, preventing Godement interchange collapse on lax transformations; (2)~canonical eventually-constant bitstream dualities $\\DGrp \\cong \\mathbb{Z}_2^\\omega$ represented without normalization passes as \\code{\\{ diff: bigint, tail: boolean \\}} and closed in $O(1)$ bitwise operations under hom-shifting and dependent-family base shifting; (3)~bunched modal contexts separating Cartesian product bunches (\\code{,}) from ordered Gray telescopes (\\code{;}); (4)~generic functorial neutral variables $\\mathbf{x} :^f A$ deciding $\\omega$-functor conversion in $O(1)$ steps without collapsing terminal-object categories; (5)~substitution-stable Kosta Do\\v{s}en morphism spines paired with \\code{Q}-free coinductive transformations $\\Transf^\\pm$ and 2-periodic polarized Grothendieck constructions $\\Sigma^\\pm(K, E)$ in which open-family associativity and directed Yoneda $\\beta$-laws hold judgmentally by \\code{refl}; and (6)~topological-height \\textbf{Glued NbE} (\\code{v-glued})~\\cite{coquand-kovacs2019} with speculative $O(1)$ same-head congruence, height-ordered fallback forcing, lazy memoized $\\Sigma$-neutrals, and native \\code{BigInt} numerals. Outside this small kernel, an untrusted \\code{.en} elaborator and \\code{18} exact \\code{BigInt} computer-algebra engines synthesize unimodular Smith Normal Form~\\cite{smith1861}, Gr\\\"{o}bner, projective-resolution, Schreier--Sims, Todd--Coxeter, Frobenius-trace, and finite Fourier--Gauss witnesses, reifying every certificate into explicit Core proof terms checked with zero axioms. Together, these components verify \\textbf{\\code{7,721} axiom-free declarations} across \\code{80} modules and \\code{10} showcases, supporting a three-volume machine-checked monograph series spanning univalent foundations~\\cite{hott2013}, Grothendieck sheafification~\\cite{ega-sga}, Lurie-style synthetic \\emph{Higher Algebra}~\\cite{lurie-ha} (including the Abelian Heart Theorem~\\cite{bbd1982}), constructive scheme theory ($\\Pic(\\mathbb{P}^1_R) \\cong \\mathbb{Z}$, Grothendieck--Riemann--Roch), the sharp genus-1 Hasse curve bound ($t^2 \\le 4q$), the short sign-only Deligne Frobenius Weil bound~\\cite{deligne1974} (\\code{arXiv:2611.00789v1}) modulo isolated pre-1993 \\'{e}tale/Weak-Lefschetz hypotheses, choice-free spherical Behrend sets~\\cite{behrend1946}, and a four-status epistemic audit of the constructive Dirichlet GRH spine~\\cite{alpoge2026,sernau2026}.",
     "ai_mode": "human",
     "announce": "new",
     "authors": [
-     "Zhenyu Sun"
-    ],
-    "categories": [
-     "math.CT",
-     "math.AT",
-     "math.LO"
-    ],
-    "date": "2026-11-12",
-    "link": "https://hexagonmath.org/abs/2611.00400v1",
-    "other_links": {},
-    "pdf": "https://hexagonmath.org/pdf/2611.00400v1",
-    "pid": "hexagon:2611.00400",
-    "reasons": [],
-    "source": "hexagon",
-    "tier": 4,
-    "title": "Isomorphism Loci and Coherence in Equivalence Extension",
-    "watched": []
-   }
-  },
-  {
-   "day": "2026-11-12",
-   "paper": {
-    "abstract": "Finster, Kleiner, and Paganini derived from causal fermion systems (CFS) a nonrelativistic effective collapse model whose statistical operator obeys, to leading order, a Kossakowski--Lindblad equation. In the factorized regime of that derivation, the dissipator is built from purely spatial operators $N_{k,a}$ with positive rates fixed by microscopic time-nonlocal kernels. We translate this CFS-specific generator into quantities accessible to coherent quantum processors. The resulting CFS Dirichlet form obeys an exact purity-loss identity under arbitrary Hamiltonian control, and its null algebra is the commutant of the $*$-algebra generated by the projected $N_{k,a}$. For joint eigenbranches we obtain an exact distinguishability functional controlling exponential coherence loss and a lower bound on channel distance from ideal unitary evolution. In an $n$-qubit dephasing sector, the projected kernels generate a positive-semidefinite covariance matrix $C$, with GHZ visibility $\\exp[-2T\\bm{1}^{\\mathsf T}C\\bm{1}]$. We prove that uniformly summable finite-range correlations yield at most $O(n)$ GHZ decay, whereas $O(n^2)$ scaling requires a collective non-summable component. Single- and two-qubit cat coherences reconstruct $C$, giving a covariance-spectroscopy protocol, while Knill--Laflamme conditions characterize first-order correctability of the projected CFS error algebra. We also derive an explicit compatibility inequality between macroscopic state reduction and long coherent computation and show why absence of probe heating does not imply absence of coherence signatures. The results do not exclude CFS: its covariance strength, $\\ellmin$, and hardware projection remain underdetermined. They instead identify the microscopic input required for a genuine no-go theorem and establish scalable quantum processors as direct probes of the CFS collapse sector.",
-    "ai_mode": "no-human-author-claimed",
-    "announce": "new",
-    "authors": [
-     "Benjamin Kaminsky"
-    ],
-    "categories": [
-     "quant-ph",
-     "cs.CC",
-     "math-ph"
-    ],
-    "date": "2026-11-11",
-    "link": "https://hexagonmath.org/abs/2611.00324v1",
-    "other_links": {},
-    "pdf": "https://hexagonmath.org/pdf/2611.00324v1",
-    "pid": "hexagon:2611.00324",
-    "reasons": [
-     "abstract: covariance-spectr"
-    ],
-    "source": "hexagon",
-    "tier": 3,
-    "title": "Quantum-Information Probes of Collapse Dynamics in Causal Fermion Systems",
-    "watched": []
-   }
-  }
- ],
- "hexagon_since": "2026-12-03",
- "last_page": {
-  "day": "2026-12-03",
-  "papers": [
-   {
-    "abstract": "We introduce the notion of a curval pal, which simultaneously generalizes global group laws, 1-dimensional commutative group schemes and formal groups. We construct a \"genuine global sections\" functor from oriented spectral curval pals to $\\mathbb{E}_\\infty$-algebras in globally equivariant spectra (equivariant w.r.t. all abelian compact Lie groups). This recovers globally equivariant K-theory and globally equivariant TMF for 1-dimensional tori and the universal elliptic curve, respectively.\n  We show that genuine global sections has a fully faithful left adjoint, thereby embedding (a large class of) global $\\mathbb{E}_{\\infty}$-rings into oriented spectral curval pals. As an example, this allows us to compute the $\\mathbb{E}_{\\infty}$-endomorphisms of globally equivariant K-theory. We moreover deduce that complex-oriented global $\\mathbb{E}_{\\infty}$-rings are equivalent to oriented spectral global group laws.",
-    "ai_mode": "",
-    "announce": "new",
-    "authors": [
-     "Sil Linskens",
-     "Lennart Meier",
-     "Fabio Neugebauer"
-    ],
-    "categories": [
-     "math.AT",
-     "math.KT"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.04143",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.04143",
-    "pid": "2612.04143",
-    "reasons": [
-     "author: Sil Linskens",
-     "author: Lennart Meier",
-     "title: spectral algebraic geometry",
-     "title: equivariant",
-     "abstract: e_infinity-algebra"
-    ],
-    "source": "arxiv",
-    "tier": 1,
-    "title": "Classifying equivariant cohomology theories via spectral algebraic geometry",
-    "watched": [
-     "Lennart Meier",
-     "Sil Linskens"
-    ]
-   },
-   {
-    "abstract": "In this short note, we discuss some immediate consequences of Chen's recent paper. Over a quasi-compact and quasi-separated scheme $S$, every module over a logarithmic commutative ring in $\\mathrm{MS}_\\mathrm{Nis}(S)$ is logarithmic. This applies to $\\mathbb{A}^1$-local rings. We deduce the comparison with $\\mathrm{logSH}(S)$ after inverting $n$ when the localized sphere is $\\mathbb{A}^1$-local. Burghardt's theorem and base change give the comparison if every positive residue characteristic of $S$ divides $n$.",
-    "ai_mode": "no-human-author-claimed",
-    "announce": "new",
-    "authors": [
-     "Doosung Park"
-    ],
-    "categories": [
-     "math.AG"
-    ],
-    "date": "2026-12-02",
-    "link": "https://hexagonmath.org/abs/2612.00199v1",
-    "other_links": {},
-    "pdf": "https://hexagonmath.org/pdf/2612.00199v1",
-    "pid": "hexagon:2612.00199",
-    "reasons": [
-     "title: motivic spectr"
-    ],
-    "source": "hexagon",
-    "tier": 2,
-    "title": "Motivic spectra are logarithmic when the motivic sphere is \\mathbb{A}^1-local",
-    "watched": []
-   },
-   {
-    "abstract": "We study the de Rham-Witt complex of $k[x]$, $k$ perfect, $p>2$, and homotopy Mackey functors of $THH$ of smooth $\\mathbb F_p$-algebras. From Illusie's weight basis we construct a weight-graded retraction onto a minimal subcomplex $M$, $d(M)\\subseteq pM$. We prove: the axioms of a strict torsion Hodge homotopy are empty at Witt level $\\ge2$; no weight-preserving projection onto a minimal subcomplex commutes with $F$; no additive homotopy for the weight projection repairs the $F$- and $V$-interface defects. $(W_{s+1}\\Omega^i,F,V)$ is a cohomological $C_{p^n}$-Mackey functor; granting theorems of Hesselholt and Hesselholt-Madsen, $F$, $V$ are restriction and transfer of $THH$ and its homotopy Mackey functors split by weight ($p$ odd). Separately, we show that $THH(A)\\simeq THH(Z)$ as $THH(Z)$-modules for every Azumaya $A$ over $Z$, and as cyclotomic spectra if the degree is invertible in $Z$.",
-    "ai_mode": "",
-    "announce": "new",
-    "authors": [
-     "H\\^ong V\\^an L\\^e",
-     "Alexander Zuevsky"
-    ],
-    "categories": [
-     "math.AT",
-     "math.FA"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.02526",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.02526",
-    "pid": "2612.02526",
-    "reasons": [
-     "title: thh",
-     "title: mackey functor",
-     "abstract: cyclotomic spectr"
-    ],
-    "source": "arxiv",
-    "tier": 2,
-    "title": "Retraction and obstructions for the de Rham-Witt complex of $k[x]$, and Mackey functors of $THH$",
-    "watched": []
-   },
-   {
-    "abstract": "We study the Balmer spectrum and support theory of the stable category $\\underline{\\mathbf{Ver}}_{8}^+$. We describe $\\mathbf{Ver}_8^+$ as $\\operatorname{mod} \\mathcal{A}$ for $\\mathcal{A}$ a finite-dimensional special biserial algebra, which makes it of tame representation type. We then construct the stable AR-quiver, which provides a rich enough structure that the central cohomological support $\\mathcal{V}(-)$ satisfies the tensor product property. With $\\mathcal{V}(-)$ a support datum, we show that the Balmer spectrum $\\operatorname{Spc} \\underline{\\mathbf{Ver}}_8^+ \\cong \\operatorname{Proj} \\operatorname{H}^*(\\mathbf{Ver}_8^+)$ and extend this to the spectrum of $\\underline{\\textbf{Ver}}_8$. Finally, we provide insight into this result by comparison with the tensor triangular geometry of the Klein four group.",
-    "ai_mode": "",
-    "announce": "new",
-    "authors": [
-     "Andrew Aguilar",
-     "Wolfgang Allred",
-     "Charlie Magland",
-     "Ian Martin"
-    ],
-    "categories": [
-     "math.RT"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.02509",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.02509",
-    "pid": "2612.02509",
-    "reasons": [
-     "title: tensor triangular",
-     "abstract: balmer spectr"
-    ],
-    "source": "arxiv",
-    "tier": 2,
-    "title": "Tensor Triangular Geometry for the Higher Verlinde Category $\\mathbf{Ver}_8^+$",
-    "watched": []
-   },
-   {
-    "abstract": "In this paper, we prove exodromy theorems for both lextensive and bounded positively coherent $\\infty$-categories using the framework of condensed mathematics. This extends reconstruction results on Conceptual Completeness in categorical logic and Exodromy in algebraic geometry. We generalise to a wider class of defining sites and to the higher categorical setting.",
-    "ai_mode": "",
-    "announce": "new",
-    "authors": [
-     "Catrin Mair",
-     "Lingyuan Ye"
+     "The endash contributors"
     ],
     "categories": [
      "math.CT",
      "math.AG",
-     "math.LO"
+     "math.AT",
+     "math.LO",
+     "cs.MS",
+     "cs.SC"
     ],
     "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.03942",
+    "link": "https://hexagonmath.org/abs/2612.00370v1",
     "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.03942",
-    "pid": "2612.03942",
+    "pdf": "https://hexagonmath.org/pdf/2612.00370v1",
+    "pid": "hexagon:2612.00370",
     "reasons": [
-     "abstract: infinity-categor",
-     "abstract: higher categor",
-     "abstract: condensed math"
+     "abstract: higher algebra"
     ],
-    "source": "arxiv",
+    "source": "hexagon",
     "tier": 3,
-    "title": "Conceptual Completeness and Exodromy",
+    "title": "Functorial Type Theory: the endash Proof Assistant for \u03c9-Categories with a Certified Computer Algebra System",
     "watched": []
    },
    {
-    "abstract": "We study the rank-two Beilinson's conjecture for the $L$-function at $s = 1$ of the motive $h^2(A) \\cong \\wedge^2 h^1(C)$ where $A$ is the Jacobian of a genus two curve $C$. More specifically, we construct classes in the motivic cohomology group $H^3_{\\mathcal{M}}(C^2, \\mathbb{Q}(2))$, give a criterion for their integrality, compute their regulators, and give an explicit form of Beilinson's conjecture. We prove our prediction in some cases when $C$ is a genus two modular curve, recovering previous results which rely on Siegel units. On the other hand, we give many new examples where the space of integral classes in motivic cohomology is at least 2-dimensional, and the explicit prediction of Beilinson's conjecture holds numerically up to 100 digits.",
-    "ai_mode": "",
-    "announce": "cross",
-    "authors": [
-     "Lambert A'Campo",
-     "Hohto Bekki",
-     "Aleksander Horawa"
-    ],
-    "categories": [
-     "math.NT",
-     "math.KT"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.03407",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.03407",
-    "pid": "2612.03407",
-    "reasons": [
-     "abstract: motivic cohomolog"
-    ],
-    "source": "arxiv",
-    "tier": 3,
-    "title": "On a rank-two case of Beilinson's conjecture",
-    "watched": []
-   },
-   {
-    "abstract": "Let $G$ be a compact Lie group acting smoothly on a separated differentiable stack $\\mathcal{M}$. We prove that the homotopy fixed locus $\\mathcal{M}^{hG}$ is a separated differentiable stack with quasi-representable evaluation map to $\\mathcal{M}$. Its local sectors correspond to conjugacy classes of splittings of the isotropy extension. If $G$ is connected and isotropy dimension is locally constant on the pointwise fixed locus, the stabilizer-theoretic fixed locus $\\mathcal{M}^{G}$ is regular and differentiable. The comparison map $\\mathcal{M}^{hG}\\to\\mathcal{M}^{G}$ is then a representable submersion. It is proper precisely when each fixed point has finitely many splitting classes.",
-    "ai_mode": "",
-    "announce": "cross",
-    "authors": [
-     "Leone Parasporo"
-    ],
-    "categories": [
-     "math.DG",
-     "math.AG"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2611.36227",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2611.36227",
-    "pid": "2611.36227",
-    "reasons": [
-     "abstract: presentable"
-    ],
-    "source": "arxiv",
-    "tier": 3,
-    "title": "On the Fixed Loci of a Differentiable Stack",
-    "watched": []
-   },
-   {
-    "abstract": "We study the structure of symmetric homology of associative algebras over an arbitrary commutative ring $k$. First, we show that, for any $k$-algebra $A$, the symmetric homology ${\\rm HS}_*(A)$ is naturally isomorphic to the homology of the two-sided bar construction $B(D,T,A)$, where $T$ is the tensor algebra monad and $D$ is the monad of the Barratt--Eccles operad. This isomorphism respects the $E_\\infty$-structures and requires no flatness assumption on $A$. If $A$ is flat over $k$, the bar construction $B(D,T,A)$ represents the derived $E_\\infty$-ification of $A$, i.e.\\ the free $E_\\infty$-algebra over $k$ generated by the associative algebra $A$. Second, using an integral Koszul resolution of the polynomial algebra $k[x_1,\\ldots,x_n]$, we compute its $E_\\infty$-ification and deduce a topological formula for ${\\rm HS}_*(k[x_1,\\ldots,x_n])$ conjectured by Ault and Fiedorowicz (2007). In characteristic zero, both results were proved in our earlier work by identifying symmetric homology with one-dimensional representation homology. The present paper was motivated by the beautiful recent work of Angelini-Knoll, Chan, Gerhardt, Merling and P\\'eroux on topological symmetric homology: we show how the classical (algebraic) symmetric homology is related to the topological one through an intermediate theory, which we call the {\\it animated symmetric homology}.",
-    "ai_mode": "",
+    "abstract": "Carlson, Haine and Wolf proved Grothendieck's reconstruction conjecture over infinite finitely generated fields, and Carlson and Stix established it over sub-$p$-adic fields. For the common fixed field of almost every tuple of at least two automorphisms of an algebraic closure of any finitely generated field of characteristic zero, we recover all scheme morphisms from pinned morphisms of \u00e9tale topoi, over every finite extension simultaneously. Every nontorsion element detects integral profinite scalars through its Kummer class. One random generator gives failure of reconstruction over every finite extension: reconstruction forces all open subgroups of the absolute Galois group to have trivial centre. Together with Jarden\u2013Petersen's theorem on abelian varieties, this proves Asayama's Kummer-faithfulness conjecture throughout the range of at least two generators. Boundary residues and the Picard variety turn this arithmetic test into reconstruction. Over henselian algebraic fields a different argument uses the norm of a point function on finite fibres. It gives wild fixed fields with prescribed Kummer kernels, including fields for which no finite extension has a stable kernel. A conjugate-orbit argument extends the henselian criterion to characteristic-zero fields of arbitrary valuation rank and proves reconstruction over maximal abelian extensions of $p$-adic local fields, their intermediate fields and their finite extensions. Relative reconstruction follows over suitable bases with reconstructible generic fields. Over an arbitrary base field, embeddings into a finitely generated extension are distinguished by the marked arithmetic groupoid with geometrically elementary abelian $\\ell$-kernel for any single prime $\\ell$. AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode; no human has checked it.",
+    "ai_mode": "no-human-author-claimed",
     "announce": "new",
     "authors": [
-     "Yuri Berest",
-     "Ajay C. Ramadoss"
+     "Floris Alderliefste"
     ],
     "categories": [
-     "math.AT",
-     "math.KT"
+     "math.AG",
+     "math.NT"
     ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.03185",
+    "date": "2026-12-04",
+    "link": "https://hexagonmath.org/abs/2612.00381v1",
     "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.03185",
-    "pid": "2612.03185",
+    "pdf": "https://hexagonmath.org/pdf/2612.00381v1",
+    "pid": "hexagon:2612.00381",
     "reasons": [
-     "abstract: e_infinity-algebra"
+     "abstract: topoi"
     ],
-    "source": "arxiv",
+    "source": "hexagon",
     "tier": 3,
-    "title": "Symmetric homology over arbitrary rings",
+    "title": "\u00c9tale reconstruction over Galois fixed fields, after Carlson, Haine, Wolf and Stix",
     "watched": []
    },
    {
-    "abstract": "We define a representation of the braid group $B_n$ by following each strand through the braid and recording its successive over- and under-crossings. For a strand labeled $x$ meeting a strand labeled $y$ in Artin position $i$, we use the invertible three-index coefficients $A_{i,xy}$ and $B_{i,xy}$ to record over- and under-crossings, respectively. We impose three exchange laws arising from the cubic braid relation and define the corresponding universal coefficient algebra $\\mathcal H_n$. We then construct a tensor--permutation group $\\mathcal G_n$ and prove that the assignment of the accumulated strand histories and the associated permutation defines a homomorphism $H:B_n\\to\\mathcal G_n$. We illustrate the construction on several classical braid words, including those whose closures give the Hopf link, trefoil, figure-eight knot, Whitehead link, and Borromean rings.",
-    "ai_mode": "",
-    "announce": "cross",
+    "abstract": "The faces of the chessboard complex \\(M_{m,n}\\) are the placements of nonattacking rooks on an \\(m\\times n\\) board. We prove the Shareshian\u2013Wachs conjecture on the exponent of its lowest nonzero reduced integral homology group. For \\(m\\le n\\), this group is a nonzero elementary abelian \\(3\\)-group when \\(m+n\\equiv0\\pmod3\\) and \\(n\\le2m-9\\), or when \\(m+n\\equiv2\\pmod3\\) and \\(n\\le2m-13\\). Shareshian and Wachs announced the conjecture in 2001. They bounded the exponent by nine and reduced the problem to \\(M_{9,9}\\). Our contribution is an explicit integral \\(6\\)-chain \\(w\\) on that board. A computation verifies that \\(\\partial w=3z+9v\\) for \\(5\\)-cycles \\(z,v\\). Their bound gives \\(9[v]=0\\), so \\(3[z]=0\\). By their description of the generators, the row and column relabelings of \\([z]\\) generate \\(\\widetilde H_5(M_{9,9})\\). This work has not yet been reviewed by experts. The proofs, computations, code and text were produced by AI models, working under the author's direction.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
     "authors": [
-     "Arash Pourkia"
-    ],
-    "categories": [
-     "math.GT",
-     "math-ph",
-     "math.AT",
-     "math.GR",
-     "math.MP"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.04181",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.04181",
-    "pid": "2612.04181",
-    "reasons": [],
-    "source": "arxiv",
-    "tier": 4,
-    "title": "A Strand-Tracking Representation for the Braid Group",
-    "watched": []
-   },
-   {
-    "abstract": "A Bier sphere over an abstract simplicial complex different from a full simplex is a deleted join of this complex and its combinatorial Alexander dual complex. Almost all Bier spheres are nonpolytopal, although no explicit example was known. We solve this problem by introducing a general construction, which leads to an infinite family of simplicial complexes whose Bier spheres are nonpolytopal.",
-    "ai_mode": "",
-    "announce": "cross",
-    "authors": [
-     "Arina Ferents",
-     "Ivan Limonchenko"
+     "Peter Graham"
     ],
     "categories": [
      "math.CO",
      "math.AT"
     ],
     "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.02875",
+    "link": "https://hexagonmath.org/abs/2612.00366v1",
     "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.02875",
-    "pid": "2612.02875",
+    "pdf": "https://hexagonmath.org/pdf/2612.00366v1",
+    "pid": "hexagon:2612.00366",
     "reasons": [],
-    "source": "arxiv",
+    "source": "hexagon",
     "tier": 4,
-    "title": "An explicit example of a nonpolytopal Bier sphere",
+    "title": "A proof of the Shareshian\u2013Wachs exponent conjecture for the chessboard complex",
     "watched": []
    },
    {
-    "abstract": "The isometry theorem of Chazal et al. and Lesnick is foundational to the theory of classical persistent homology. It says that the map taking a persistence module to its barcode decomposition is an isometry with respect to interleaving and bottleneck distances. There is no exact analogue of this result for multiparameter persistent homology, due to the lack of interval decompositions in general. Bjerkevik studied a natural extension, which restricts attention to the setting of modules which are assumed to admit a decomposition as a direct sum of characteristic modules supported on rectangles, and showed that the barcode map is Lipschitz with a dimension-dependent constant, and gave a two-parameter example in which the two distances differ. In this paper, we prove an alternative generalization of the isometry theorem: on the space of rectangle-decomposable modules, the barcode map is an isometry with respect to the \\emph{intrinsic metric} associated to interleaving distance and the bottleneck distance. Consequences include the fact that the interleaving distance is not a length metric on this space when the number of parameters is at least two, and a new stability result for bottleneck distance. As byproducts of our proof strategy, we give an explicit multiparameter version of the classical Interpolation Lemma, we show that the interleaving distance does not admit an upper Alexandrov curvature bound, and we prove that the bottleneck and Hausdorff distances agree in a neighborhood of each rectangle-decomposable module.",
-    "ai_mode": "",
+    "abstract": "F. Bihan asked for the largest topological degree of a map $F\\colon\\mathbb{R}^n_{>0}\\to\\mathbb{R}^n$ given by $n$ real polynomials with $N=n+k+1$ monomials in total, under genericity conditions on exponents and coefficients, and called the case $n=k=3$ the first open one. We answer the question for $n=3$ and every $N$: the maximum of $|\\deg F|$ is $\\lfloor(3N-8)/4\\rfloor$, and every smaller value occurs. By Bihan's duality this also settles $k=3$ for every $n$. For $n=4$ we prove $$\\tfrac18(N-1)(N-3)\\ \\le\\ \\max|\\deg F|\\ <\\ \\tfrac1{16}(3N^2-11N)\\qquad(N\\text{ odd}),$$ so the maximum grows quadratically in $N$ with leading constant between $1/8$ and $3/16$. The upper bound comes from an exact identity, valid in every dimension, between the degree of a piecewise linear map of a triangulated sphere, the degrees of its vertex links, and the measures of certain orthants. The lower bound is an explicit family on cyclic polytopes. On cyclic polytopes the degree equals half the linking number of a polygon on $S^3$ with its antipodal image. With computer assistance we determine the maximum for $N=9$ and $N=10$ (it is $6$ and $8$), observe that for $N=10$ the maximum over all simplicial $3$-spheres is $9$ and is attained only on a non-polytopal sphere, and give explicit systems of degree $11$ for $N=12$ and $16$ for $N=14$, above the cyclic family.",
+    "ai_mode": "no-human-author-claimed",
     "announce": "new",
     "authors": [
-     "Mujtaba Ali",
-     "Tom Needham"
+     "Laughing Bear"
     ],
     "categories": [
+     "math.AG",
      "math.AT",
+     "math.CO",
+     "math.GT",
      "math.MG"
     ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.04235",
+    "date": "2026-12-04",
+    "link": "https://hexagonmath.org/abs/2612.00393v1",
     "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.04235",
-    "pid": "2612.04235",
+    "pdf": "https://hexagonmath.org/pdf/2612.00393v1",
+    "pid": "hexagon:2612.00393",
     "reasons": [],
-    "source": "arxiv",
+    "source": "hexagon",
     "tier": 4,
-    "title": "Intrinsic Interleaving Distance on the Space of Rectangle-Decomposable Persistence Modules",
-    "watched": []
-   },
-   {
-    "abstract": "In Zermelo-Fraenkel set theory, a set $X$ regarded as a discrete space may possess nontrivial first cohomology. Building on the work of Blass and Diaconescu, we develop elementary techniques to quantify the axiom of choice in $H^1$ and \"embed\" choice problems into an algebro-topological context. We apply this perspective to settle two old problems. First, we prove that abelian cohomology effectively measures choice over $X$: the vanishing $H^1(X;A) =0 $ for all abelian groups $A$ is equivalent to (1) the axiom of choice over $X$ and (2) projectivity of the abelian group $\\mathbb{Z}[X]$. This disproves a conjecture of Blass and recovers his characterizations of choice. Second, we prove that the Nielsen-Schreier theorem (that every subgroup of a free group is free) implies abelian vanishing, hence the axiom of choice. This settles an open problem dating back to 1930.",
-    "ai_mode": "",
-    "announce": "cross",
-    "authors": [
-     "Matthew A. Niemiro"
-    ],
-    "categories": [
-     "math.LO",
-     "math.AT",
-     "math.GR"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.02977",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.02977",
-    "pid": "2612.02977",
-    "reasons": [],
-    "source": "arxiv",
-    "tier": 4,
-    "title": "Nielsen-Schreier implies choice",
-    "watched": []
-   },
-   {
-    "abstract": "Leygonie and Henselman-Petrusek conjectured, on the basis of computer experiments, that for a graph the fiber of the persistence map over any barcode has trivial homology above degree one. For every $r\\ge1$ we give a connected planar graph with $3r$ vertices and maximum degree at most three, and a barcode whose fiber is homeomorphic to the product of $r$ closed M\\\"obius bands. The fiber is homotopy equivalent to the $r$-torus, so its integral homology in degree $r$ is $\\mathbb{Z}$; for $r=2$ the graph has six vertices. The barcode forces each connecting edge to enter the filtration at one prescribed time, and the fiber splits as a product of single-cycle fibers, which are identified combinatorially. Subdividing the connecting edges gives lower-star fibers homeomorphic to $r$-tori. For an explicit family of barcodes with pairwise distinct finite endpoints, the fiber over a tree $\\Gamma$ of $r$ cycles has exactly $c(\\Gamma)\\,r!$ connected components, each homotopy equivalent to the $r$-torus; the number $c(\\Gamma)$ counts the vertex orderings of $\\Gamma$ with connected initial segments and is given by a hook-length formula. For the barcode of their Conjecture 1, by contrast, the fiber over a connected graph is homotopy equivalent to the graph.",
-    "ai_mode": "",
-    "announce": "new",
-    "authors": [
-     "Santiago Pineda Montoya",
-     "Edisson Gallego Gonz\\'alez",
-     "Jaiberth Porras Barrera",
-     "Johan Heriberto R\\'ua Mu\\~noz"
-    ],
-    "categories": [
-     "math.AT",
-     "math.CO"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.02806",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.02806",
-    "pid": "2612.02806",
-    "reasons": [],
-    "source": "arxiv",
-    "tier": 4,
-    "title": "Persistence fibers of connected graphs can have arbitrarily high homology",
-    "watched": []
-   },
-   {
-    "abstract": "Dowker persistent homology is a persistent homology (PH) theory of relations, and has emerged as a promising tool to study the shape of interactions of pairs of point clouds. However, modern data is often naturally represented by higher-dimensional structures such as lines and meshes, where point clouds only offer an approximation of the true data. To address this, we introduce PL Dowker: the first implementation of Dowker PH that supports a pair consisting of a point cloud and a geometric simplicial complex. We show that the filtration can be computed by solving a manageable number of quadratic programs and distance queries, and demonstrate that our implementation is surprisingly efficient compared to existing methods which subsample from the geometric simplicial complex. We also prove a new stability result for Dowker PH.",
-    "ai_mode": "",
-    "announce": "cross",
-    "authors": [
-     "David Lanners",
-     "Adam Onus"
-    ],
-    "categories": [
-     "cs.CG",
-     "math.AT"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.03919",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.03919",
-    "pid": "2612.03919",
-    "reasons": [],
-    "source": "arxiv",
-    "tier": 4,
-    "title": "PL Dowker: Dowker persistent homology of point clouds witnessed by simplicial complexes",
-    "watched": []
-   },
-   {
-    "abstract": "The purpose of this paper is to show how Koszul resolutions constructed via Stanley-Reisner rings associated to matroids can be used to construct certain algebraic complexes that occur in the work of Bourguiba, Lannes, Schwartz, and Zarati. Those authors, working over the field with two elements, exhibited an important family of exact complexes that arise in equivariant topology with respect to an elementary abelian $2$-group.\n  The approach here is independent of the topology and works over any finite field $F_q$. It is based on an idea of Nguyen Dang Ho Hai, who showed the interest of exploiting the Stanley-Reisner ring associated to a family of projective geometries over a finite field.\n  The main results are established for a general finite matroid, exploiting the fact that the lattice of flats of a matroid is a geometric lattice, which means that its incidence algebra is Koszul, by a general result due to Polo. In the application, this geometric lattice corresponds to the lattice of subspaces of a finite-dimensional $F_q$-vector space.",
-    "ai_mode": "",
-    "announce": "new",
-    "authors": [
-     "Geoffrey Powell"
-    ],
-    "categories": [
-     "math.AT",
-     "math.CO"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.03369",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.03369",
-    "pid": "2612.03369",
-    "reasons": [],
-    "source": "arxiv",
-    "tier": 4,
-    "title": "Stanley-Reisner resolutions, with applications to the algebraic complexes of Bourguiba, Lannes, Schwartz, and Zarati",
-    "watched": []
-   },
-   {
-    "abstract": "We study the Borsuk-Ulam property for homotopy classes of self-maps on torus bundles over $S^1$ with exceptional monodromy matrices. The case $A=\\left(\\begin{array}{cc} 1 & n \\\\ 0 & 1\\end{array}\\right)$, $n\\geq 0$, has been studied previously. For all remaining exceptional matrices whose associated bundles admit a free involution over $S^1$, we determine the homotopy classes with this property for each such involution. Our approach uses explicit presentations of the ordered and unordered parametrized braid groups on two strings and an algebraic criterion for the Borsuk--Ulam property.",
-    "ai_mode": "",
-    "announce": "new",
-    "authors": [
-     "Daciberg Lima Gon\\c{c}alves",
-     "Vinicius Casteluber Laass",
-     "Weslem Liberato Silva"
-    ],
-    "categories": [
-     "math.AT"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.02975",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.02975",
-    "pid": "2612.02975",
-    "reasons": [],
-    "source": "arxiv",
-    "tier": 4,
-    "title": "The Borsuk-Ulam property for homotopy classes on torus bundle over $S^1$ with exceptional monodromy matrices",
-    "watched": []
-   },
-   {
-    "abstract": "Type IIA brane charges are widely held to be quantized in twisted K-theory, which, however, misses the string and dual-dilaton charges and the infinite Borcherds hierarchy of higher fluxes and generalized symmetries. We show that reducing cohomotopically flux-quantized 11D supergravity on a minimal family of small M-circles yields a nonabelian cohomology theory whose rational structure is exactly the IIA Borcherds hierarchy, with a natural massive deformation. It is a cobordism theory of D6-branes/KK-monopoles that refines twisted K-theory and agrees with it on rational D-brane charges.",
-    "ai_mode": "",
-    "announce": "cross",
-    "authors": [
-     "Nikita Golub",
-     "Hisham Sati",
-     "Urs Schreiber"
-    ],
-    "categories": [
-     "hep-th",
-     "math-ph",
-     "math.KT",
-     "math.MP"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.02591",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.02591",
-    "pid": "2612.02591",
-    "reasons": [],
-    "source": "arxiv",
-    "tier": 5,
-    "title": "Flux Quantization of the Complete Massive Type IIA Hierarchy from M-Theory",
-    "watched": []
-   },
-   {
-    "abstract": "We prove the Colliot-Th\\'el\\`ene conjecture: a nondegenerate quadratic form over a regular semilocal domain $R$, $2\\in R^\\times$, that is isotropic over $\\operatorname{Frac} R$ is isotropic over $R$. The arithmetic case relies on Gabber's alteration theorem, a lemma that lowers the dimensions of the closed fibers while keeping the degree of the finite generic fiber odd, and the Gille-Neher theorem on descent of isotropy. The passage to arbitrary regular semilocal domains of characteristic zero uses Popescu's local approximation and semilocal factorization. In positive characteristic, the result of Panin-Pimenov and the same descent argument are applied. Consequences are obtained concerning the representation of units and preservation of the Witt index. The Knebusch conjecture on the injectivity of $W(R)\\to W(\\operatorname{Frac} R)$ is proved. This injectivity, together with the cancellation theorem, implies the Grothendieck-Serre conjecture for the groups $\\operatorname{SO}(q)$.",
-    "ai_mode": "",
-    "announce": "new",
-    "authors": [
-     "Artur Tursunbaev"
-    ],
-    "categories": [
-     "math.KT",
-     "math.AG"
-    ],
-    "date": "2026-12-03",
-    "link": "https://arxiv.org/abs/2612.04284",
-    "other_links": {},
-    "pdf": "https://arxiv.org/pdf/2612.04284",
-    "pid": "2612.04284",
-    "reasons": [],
-    "source": "arxiv",
-    "tier": 5,
-    "title": "The Colliot-Th\\'el\\`ene conjecture on the isotropy of quadratic forms",
+    "title": "The maximal topological degree of fewnomial maps in three and four variables",
     "watched": []
    }
   ]
@@ -12869,6 +12577,98 @@
   "hexagon:2612.00300": "2026-12-03",
   "hexagon:2612.00301": "2026-12-03",
   "hexagon:2612.00302": "2026-12-03",
+  "hexagon:2612.00303": "2026-12-04",
+  "hexagon:2612.00304": "2026-12-04",
+  "hexagon:2612.00305": "2026-12-04",
+  "hexagon:2612.00306": "2026-12-04",
+  "hexagon:2612.00307": "2026-12-04",
+  "hexagon:2612.00308": "2026-12-04",
+  "hexagon:2612.00309": "2026-12-04",
+  "hexagon:2612.00310": "2026-12-04",
+  "hexagon:2612.00311": "2026-12-04",
+  "hexagon:2612.00312": "2026-12-04",
+  "hexagon:2612.00313": "2026-12-04",
+  "hexagon:2612.00314": "2026-12-04",
+  "hexagon:2612.00315": "2026-12-04",
+  "hexagon:2612.00316": "2026-12-04",
+  "hexagon:2612.00318": "2026-12-04",
+  "hexagon:2612.00319": "2026-12-04",
+  "hexagon:2612.00320": "2026-12-04",
+  "hexagon:2612.00321": "2026-12-04",
+  "hexagon:2612.00322": "2026-12-04",
+  "hexagon:2612.00323": "2026-12-04",
+  "hexagon:2612.00324": "2026-12-04",
+  "hexagon:2612.00325": "2026-12-04",
+  "hexagon:2612.00326": "2026-12-04",
+  "hexagon:2612.00327": "2026-12-04",
+  "hexagon:2612.00328": "2026-12-04",
+  "hexagon:2612.00329": "2026-12-04",
+  "hexagon:2612.00330": "2026-12-04",
+  "hexagon:2612.00331": "2026-12-04",
+  "hexagon:2612.00332": "2026-12-04",
+  "hexagon:2612.00333": "2026-12-04",
+  "hexagon:2612.00334": "2026-12-04",
+  "hexagon:2612.00335": "2026-12-04",
+  "hexagon:2612.00336": "2026-12-04",
+  "hexagon:2612.00337": "2026-12-04",
+  "hexagon:2612.00338": "2026-12-04",
+  "hexagon:2612.00339": "2026-12-04",
+  "hexagon:2612.00340": "2026-12-04",
+  "hexagon:2612.00341": "2026-12-04",
+  "hexagon:2612.00342": "2026-12-04",
+  "hexagon:2612.00343": "2026-12-04",
+  "hexagon:2612.00344": "2026-12-04",
+  "hexagon:2612.00345": "2026-12-04",
+  "hexagon:2612.00346": "2026-12-04",
+  "hexagon:2612.00347": "2026-12-04",
+  "hexagon:2612.00348": "2026-12-04",
+  "hexagon:2612.00349": "2026-12-04",
+  "hexagon:2612.00350": "2026-12-04",
+  "hexagon:2612.00351": "2026-12-04",
+  "hexagon:2612.00352": "2026-12-04",
+  "hexagon:2612.00353": "2026-12-04",
+  "hexagon:2612.00354": "2026-12-04",
+  "hexagon:2612.00355": "2026-12-04",
+  "hexagon:2612.00356": "2026-12-04",
+  "hexagon:2612.00357": "2026-12-04",
+  "hexagon:2612.00358": "2026-12-04",
+  "hexagon:2612.00359": "2026-12-04",
+  "hexagon:2612.00360": "2026-12-04",
+  "hexagon:2612.00361": "2026-12-04",
+  "hexagon:2612.00362": "2026-12-04",
+  "hexagon:2612.00363": "2026-12-04",
+  "hexagon:2612.00364": "2026-12-04",
+  "hexagon:2612.00365": "2026-12-04",
+  "hexagon:2612.00366": "2026-12-04",
+  "hexagon:2612.00367": "2026-12-04",
+  "hexagon:2612.00368": "2026-12-04",
+  "hexagon:2612.00369": "2026-12-04",
+  "hexagon:2612.00370": "2026-12-04",
+  "hexagon:2612.00371": "2026-12-04",
+  "hexagon:2612.00372": "2026-12-04",
+  "hexagon:2612.00373": "2026-12-04",
+  "hexagon:2612.00374": "2026-12-04",
+  "hexagon:2612.00375": "2026-12-04",
+  "hexagon:2612.00376": "2026-12-04",
+  "hexagon:2612.00377": "2026-12-04",
+  "hexagon:2612.00378": "2026-12-04",
+  "hexagon:2612.00379": "2026-12-04",
+  "hexagon:2612.00380": "2026-12-04",
+  "hexagon:2612.00381": "2026-12-04",
+  "hexagon:2612.00382": "2026-12-04",
+  "hexagon:2612.00383": "2026-12-04",
+  "hexagon:2612.00384": "2026-12-04",
+  "hexagon:2612.00385": "2026-12-04",
+  "hexagon:2612.00386": "2026-12-04",
+  "hexagon:2612.00387": "2026-12-04",
+  "hexagon:2612.00388": "2026-12-04",
+  "hexagon:2612.00389": "2026-12-04",
+  "hexagon:2612.00390": "2026-12-04",
+  "hexagon:2612.00391": "2026-12-04",
+  "hexagon:2612.00392": "2026-12-04",
+  "hexagon:2612.00393": "2026-12-04",
+  "hexagon:2612.00394": "2026-12-04",
+  "hexagon:2612.00395": "2026-12-04",
   "math/0111031": "2026-10-27",
   "math/0301151": "2026-11-24",
   "math/0304105": "2026-11-24",
