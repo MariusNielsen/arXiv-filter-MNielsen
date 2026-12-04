@@ -1,6 +1,6 @@
 {
 "day": "2026-12-04",
-"updated": "2026-12-04T15:54:23+00:00",
+"updated": "2026-12-04T18:18:02+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -855,6 +855,27 @@
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-03",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00454",
+"title": "A formally verified lower bound R(6,6;5) >= 86 from an AGL(1,83)-invariant colouring",
+"abstract": "We exhibit an explicit $\\mathrm{AGL}(1,83)$-invariant $2$-colouring of the $5$-element subsets of $\\mathbb{F}_{83}\\cup\\{\\infty_1,\\infty_2\\}$ ($85$ vertices) with no monochromatic $6$-element subset in either colour, establishing $R(6,6;5)\\ge 86$. This strictly improves Radziszowski's Dynamic Survey bound $R(6,6;5)\\ge 72$ (DS1, revision #18) and the prior record $R(6,6;5)\\ge 84$ of Lysenstøen (arXiv:2611.25143). The theorem is stated directly on Fin 85 without symmetry hypotheses and formally proved in Lean 4 (v4.34.1 with Mathlib, zero sorry, zero native_decide, standard axioms only), verified end-to-end by the dual-kernel Lean comparator tool (both the nanoda kernel and the Lean default kernel), leanchecker, and a standalone Python verifier checking all $\\binom{83}{3}=91{,}881$ normalized triples and $\\binom{83}{4}=1{,}837{,}620$ normalized $6$-subsets.",
+"authors": [
+"Whetstone Math"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00454v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00454v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-04",
 "ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
@@ -1941,6 +1962,51 @@
 "announce": "replace-cross",
 "date": "2026-12-04",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00455",
+"title": "Direct Spectral Extraction of Riemann Zeros, Prime Powers, and Next-Prime Detection via Blaschke-Circle Operators",
+"abstract": "In earlier work on normalized Dirichlet eta series, pairing the leading base-$p$ terms produced the origin-centered Blaschke circle $S_p(\\tfrac{1}{2}+ib) = (1 - p^{-1/2-ib})/(1 - p^{1/2-ib})$ whose boundary Jacobian $\\Phi'_p(\\theta) = (p-1)/(p+1-2\\sqrt{p}\\cos\\theta)$ identifies each local prime weight in the Guinand--Weil explicit formula as the deviation from uniform rotation, $w_p(b) = \\frac{\\ln p}{2\\pi}\\big(1 - \\Phi'_p(b\\ln p)\\big)$. Here we promote this Blaschke-circle geometry from a scalar wave identity to a self-adjoint operator framework and develop three direct spectral calculations: (1)~extracting the low-lying nontrivial zeros $\\gamma_n$ of $\\zeta(s)$ directly as generalized eigenvalues of a vanishing-endpoint Legendre $H_0^1$ derivative pencil built from finitely many Blaschke circles (with only $p \\in \\{2,3,5,7\\}$ pinning down $\\gamma_1 \\approx 14.13473$ to six digits); (2)~reversing the pencil in a scaled Hermite--Gauss basis to recover prime powers $n_j = p^k$ directly from a handful of Riemann zeros while automatically recovering the reciprocal exponent $1/k$ from each eigenvector (extracting $2, 3, 4, 5, 7, 8, 9, 11, 13$ from $18$ zeros and skipping $6, 10, 12$); and (3)~detecting the next prime power blindly---with neither primes nor zeros supplied---by tracking where positivity of the truncated Blaschke operator collapses as the support cutoff $L$ grows. We explain how the Blaschke peak-stretching decomposition and an exact wing-reflection diagonalization of $S_2$ drive these mechanisms, and we place the results within the contemporary literature on truncated Weil quadratic forms and crystalline rigidity.",
+"authors": [
+"Ryan Hackbarth"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00455v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00455v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00453",
+"title": "Dynamic Non-Commutative Proofs Beat Static Certificates; Rich-Gate Frege Trades Space",
+"abstract": "We prove two unconditional lower-bound theorems in algebraic and space-bounded proof complexity, establishing when step-by-step proofs outperform one-shot certificates and when rich semantic proofs must trade working memory against input axiom loads. First, over every nonzero associative ring with 1, we construct a small system of non-commutative polynomial equations that admits a quadratic-degree, polynomial-size step-by-step refutation in left polynomial calculus yet forces exponentially many written-out monomials in every static two-sided Nullstellensatz certificate. Over every field (including characteristic 2), we also separate commutative from non-commutative refutability, give an exact degree-preserving commutator simulation with explicit monomial-sum overhead, and establish sharp one-sided versus two-sided degree dichotomies. Second, for full-erasure semantic Frege systems whose lines combine either multiparty (number-on-forehead) group-product gates over finite bounded-dimension or finite and infinite virtually-abelian groups, or unbounded-weight real halfspaces and modular congruences, we prove explicit space--download trade-offs on lifted formulas and linear decision-DAG depth lower bounds in the group cases, separating these rich-gate systems from constant-space polynomial calculus over $\\mathbb{F}_2$. These results are verified in Lean.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"cs.CC",
+"math.GR",
+"math.LO",
+"math.RA"
+],
+"link": "https://hexagonmath.org/abs/2612.00453v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00453v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3918,6 +3984,31 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00449",
+"title": "Sharp self-ambiguity on a disk at large real exponents",
+"abstract": "We show that on any disk centered at the origin, the standard Gaussian maximizes the $L^p$ norm of the ambiguity function among all functions of unit $L^2$ norm, for sufficiently large real $p$. The only maximizers of unit norm are the time-frequency shifts of the standard Gaussian, multiplied by constants of modulus one. Integer powers of the ambiguity function are averages of ambiguity functions at a dilated point, which reduces the problem to exponents near four on large disks. For such exponents, a function whose integral over the disk is at least that of the Gaussian almost attains equality in Lieb's inequality. A stability theorem of Neuman for the Gowers--Host--Kra norm shows that it is close to the Gaussians. We then compare the disk with ellipses of the same area and use a quadratic estimate near the Gaussians to obtain the sharp bound.",
+"authors": [
+"Ricardo Motta",
+"João Pedro Ramos",
+"Mateus Sousa"
+],
+"categories": [
+"math.FA",
+"math.CA",
+"math.CV"
+],
+"link": "https://hexagonmath.org/abs/2612.00449v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00449v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00403",
 "title": "Sharp stability for the Zhang projection and mixed-volume Bézout inequalities",
 "abstract": "We prove stability with optimal exponent $1/(n-1)$ in Banach–Mazur distance for Zhang's projection inequality and its higher-order versions. The proof controls the surface area measure away from the facet normals of a minimum-volume enclosing simplex by integrating covariogram deficits near its edge directions. A boundary graph estimate recovers the distances from the vertices of the simplex to the body. The classical projection deficit is bounded in terms of the mixed-volume Bézout constant, even when the test pairs consist only of a segment and the corresponding translate intersection. This gives the same sharp stability exponent for the Bézout inequalities. We compute all the Bézout constants of a simplex with one vertex truncated.",
@@ -4029,6 +4120,28 @@
 "announce": "new",
 "date": "2026-12-03",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00452",
+"title": "Solutions to four problems in algebra: Lie algebras, representation type, and global dimension",
+"abstract": "We prove Vergne's non-rigidity conjecture (1970) and answer Simson's endo-wildness question (2002) affirmatively. We disprove the Grunewald--O'Halloran conjecture (1993) and Happel and Zacharia's fixed-quiver dimension bound (2012).",
+"authors": [
+"Qiyue Tang"
+],
+"categories": [
+"math.RT",
+"math.RA"
+],
+"link": "https://hexagonmath.org/abs/2612.00452v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00452v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -4298,6 +4411,30 @@
 "announce": "new",
 "date": "2026-12-03",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00450",
+"title": "THE CENTRAL CHARGE OF COMPLETELY RATIONAL CONFORMAL NETS MODULO EIGHT, AND HOLOMORPHIC CONFORMAL NETS OF CENTRAL CHARGE 8 AND 16",
+"abstract": "Let $\\A$ be an irreducible completely rational conformal net with central charge $c$ and representation category $\\Cat=\\Rep(\\A)$. We prove that \\[ e^{2\\pi i c/8}=\\frac{1}{\\sqrt{\\dim\\Cat}}\\sum_{i\\in\\Irr(\\Cat)}d_i^2\\theta_i . \\] The proof considers the lowest twisted sector $\\tau$ of the two-cycle permutation orbifold $(\\A\\otimes\\A)^{\\ZZ_2}$. The fusion rules of Kac, Longo and Xu show that $\\tau$ is self-dual and, together with the Ng--Schauenburg formula, that its second Frobenius--Schur indicator equals the real part of $e^{-2\\pi ic/8}$ times the normalized Gauss sum of $\\Cat$. Gui's categorical PCT theorem provides an antiunitary on the sector $\\tau$ which commutes with the conformal Hamiltonian and whose square is this indicator; since the lowest energy space of $\\tau$ is one-dimensional, the indicator equals $+1$. In particular the central charge of every holomorphic conformal net is divisible by $8$. We then classify holomorphic conformal nets of central charge $8$ and $16$, hence all holomorphic nets with $c<24$: they are the lattice nets of $E_8$, of $E_8\\oplus E_8$ and of $D_{16}^+$. The proof works with the unitary vertex operator algebra $V_\\A$ of Henriques and Tener. A bosonic simple current of weight one built from $\\tau$ and, when $c=8$, the Ising fermion, yields an index-two extension containing a $\\mathfrak u(1)$ current $j$. Computing the norm of $j_{(-1)}j$ in two ways gives $\\dim(V_\\A)_1=31c$, and positivity of affine levels then identifies $V_\\A$. Rationality and $C_2$-cofiniteness of $V_\\A$, as well as the modular invariance of its character, are consequences of the classification.",
+"authors": [
+"Ruizhi Liu"
+],
+"categories": [
+"math-ph",
+"math.CT",
+"math.OA",
+"math.QA"
+],
+"link": "https://hexagonmath.org/abs/2612.00450v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00450v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -4836,6 +4973,34 @@
 "announce": "new",
 "date": "2026-12-04",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00451",
+"title": "Two linear programs suffice for polynomial-time optimization",
+"abstract": "We show that under mild assumptions a continuous piecewise linear (CPWL) function that can be evaluated in polynomial time can also be expressed with a ReLU network of polynomial size and through a polynomial-size virtual extended formulation. More precisely, for families $(f_d\\colon \\mathbb{R}^d\\to \\mathbb{R})_{d\\geq 1}$ of positively homogeneous CPWL functions whose linear coefficients are integers of polynomial encoding size in $d$, the following statements are equivalent: - (i) Evaluating $(f_d)$ on integer inputs is in $\\mathsf{FP/poly}$. That is, for each $f_d$, there exist polynomial-size Boolean circuits evaluating $f_d$ assuming standard binary encoding of integers. - (ii) For each $f_d$ there exists a polynomial-size ReLU network with integer weights of polynomial encoding size that computes $f_d$ exactly on all real inputs in $\\mathbb{R}^{d}$. - (iii) For each $f_d$ there exists a polynomial-size $(\\max,+,-)$ circuit that computes $f_d$ exactly on all real inputs in $\\mathbb{R}^{d}$. - (iv) For each $f_d$ there exists a polynomial-size virtual extended formulation representing $f_d$. That is, for each $d$, there are rational polytopes $R,Q\\subseteq \\mathbb{R}^{\\operatorname{poly}(d)}$ in halfspace representation and linear maps $\\pi_{R},\\pi_{Q}$ into $\\mathbb{R}^{d}$, all of polynomial encoding size, such that $f_d(w)=\\max_{x\\in R}w^\\top \\pi_{R}(x)-\\max_{y\\in Q}w^\\top \\pi_{Q}(y)$ for all $w\\in \\mathbb{R}^{d}$. An analogous equivalence holds for CPWL functions that are not positively homogeneous. Moreover, the uniform version of the equivalence is also true. That is, if evaluating $(f_d)$ on integer inputs is in $\\mathsf{FP}$, then the objects in (ii) to (iv) can be constructed in polynomial time. One consequence from this is that for every family of 0-1 polytopes $(P_d)$ over which linear optimization can be done in polynomial time, the linear optimization problem over $P_d$ can be represented as a difference of two linear programs of polynomial size, showing that every such family has polynomial virtual extension complexity. Hence, virtual extended formulations are significantly more powerful than ordinary extended formulations, which require exponential size for some polynomial-time solvable problems such as matching. In particular, proving superpolynomial lower bounds on the virtual extension complexity of any 0-1 polytope family corresponding to an $\\mathsf{NP}$-hard problem would imply $\\mathsf{P}\\neq \\mathsf{NP}$.",
+"authors": [
+"Alex Black",
+"Christoph Hertrich",
+"Stefan Kober",
+"Georg Loho",
+"Moritz Stargalla"
+],
+"categories": [
+"math.CO",
+"math.OC",
+"cs.CC",
+"cs.DM"
+],
+"link": "https://hexagonmath.org/abs/2612.00451v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00451v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-04",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
