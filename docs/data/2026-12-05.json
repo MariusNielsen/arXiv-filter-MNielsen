@@ -1,6 +1,6 @@
 {
 "day": "2026-12-05",
-"updated": "2026-12-05T16:19:15+00:00",
+"updated": "2026-12-05T18:21:20+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -418,6 +418,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00530",
+"title": "Bezdek's (2013) Spherical Cap Covering Inequality Holds on the 2- and 3-Sphere",
+"abstract": "Let $B(o,a) \\subset \\mathbb{S}^d$ ($d \\ge 2$) be a spherical cap of angular radius $0 < a < \\pi/2$. Following Bezdek and Schneider's (2010) theorem for hemispheres and larger caps, Károly Bezdek asked in 2013 whether every finite covering of $B(o,a)$ by closed spherically convex bodies $K_1,\\dots,K_m$ has spherical inradius sum—the sum of angular radii of the largest spherical balls inscribed in each piece—at least $a$. We resolve this problem in the affirmative on both the two-sphere $\\mathbb{S}^2$ and the three-sphere $\\mathbb{S}^3$, including for the cap-clipped pieces $K_i \\cap B(o,a)$. On $\\mathbb{S}^3$, every cap-clipped convex body contains an explicit spherical ball, centered at a weighted centroid, whose radius is a linear combination of its $3$-volume and cap-boundary area that evaluates to $a$ on the full cap; a cone-cylinder lift transfers the covering bound to $\\mathbb{S}^2$. In addition, we extend Bezdek and Schneider's large-cap bound to every real Hilbert sphere and prove a dimension-free lower bound for all caps $0 < a \\le \\pi/2$; combined with the Bezdek–Schneider volume bound in dimensions $4$ and $5$, this ensures that the normalized inradius sum exceeds Steinhagen's inradius-to-half-width ratio by more than $1/100$ in every dimension $d \\ge 4$. Finally, while the sharp bound remains open for $d \\ge 4$, we derive a higher-dimensional projection inequality whose extra negative term vanishes precisely at $d = 3$, pinpointing why $\\mathbb{S}^4$ is the first open dimension.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.MG"
+],
+"link": "https://hexagonmath.org/abs/2612.00530v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00530v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-05",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00516",
 "title": "Bounded-degree Cutting Planes refutations for tractable finite-domain CSPs",
 "abstract": "Let \\(B\\) be a fixed finite relational template whose core admits a weak near-unanimity polymorphism. We prove that every unsatisfiable instance of \\(\\mathrm{CSP}(B)\\) admits a bounded-degree Cutting Planes refutation over the indicators of its direct one-hot encoding, with degree depending only on \\(B\\) and total binary length polynomial in the input size when every intermediate polynomial is written out in full. Building on the cohomological-width theorem of Peng and Wu, we turn each failed local pin into a modular certificate of polynomial bit length and exclude the corresponding assignment in three Chvátal–Gomory divisions from the unpinned premises. The construction and its explicit binary size bound are formalized end-to-end in Lean 4.",
@@ -510,6 +531,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00533",
+"title": "Conway's Thrackle Conjecture for n <= 14 and the Sharp 5/4 Upper Bound via Formally Verified SAT Proofs",
+"abstract": "A plane thrackle is a drawing of a finite simple graph $G = (V,E)$ in the plane such that every two distinct edges intersect in exactly one point, either at a common endpoint or at a single proper transverse crossing. Conway's Thrackle Conjecture asserts that every thrackleable graph on $n$ vertices has at most $n$ edges. Let $t(n)$ denote the maximum number of edges in an $n$-vertex thrackleable graph and $C_{78} := \\sup_{n \\ge 1} t(n)/n$. In this paper we establish four main results. First, extending the $n \\le 12$ census of Pammer (2014) and Simon (2026) by two full vertices, we prove that Conway's Thrackle Conjecture holds for all $n \\le 14$, via complete censuses of all $40$ minimal $13$-vertex bicycles and all $48$ minimal $14$-vertex bicycles. Second, we prove that five key $15$- and $16$-vertex generalized dumbbells—$\\mathrm{DB}(6,12,-2)$, $\\mathrm{DB}(8,8,0)$, $\\mathrm{DB}(8,10,-2)$, $\\mathrm{DB}(8,8,1)$, and $\\mathrm{DB}(8,10,-1)$—are not thrackleable, using an exact orientable combinatorial-map SAT/CEGAR encoding with zero reflection symmetry breaking and exhaustive $2^3 = 8$ Boolean cube-splitting for the $16$-vertex targets. Every single UNSAT refutation ($107$ distinct proof units across $93$ distinct graphs, totaling $86{,}489{,}819$ DRAT proof steps) is independently certified by strict_rup_check, lrat-check, and the HOL4/CakeML formally verified checker CakeLPR. Third, combining these obstructions with a neutral-edge-gap discharging argument on possibly non-simple $\\mathbb{RP}^2$ facial walks (via Karp's maximum cycle-mean theorem to target charge $d^* = 10$) and a block-cut reduction applied directly to the Conway-doubled bipartite graph, we prove that every thrackleable graph on $n \\ge 5$ vertices satisfies $m \\le \\lfloor 5(n-1)/4 \\rfloor$, whence $t(n) < \\frac{5}{4}n$ for all $n \\ge 1$ and $C_{78} \\le \\frac{5}{4} = 1.25$—improving the recent $4/3$ record and cutting the gap to Conway's conjecture by $25\\%$. Fourth, we show that the once-subdivided Cairo pentagonal tiling forms an infinite family of girth-$10$ bipartite planar graphs with no connected bicyclic subgraph on at most $16$ vertices and edge-to-vertex ratio tending to $5/4$, proving that $5/4$ is strictly best possible for local discharging methods based on obstructions of order at most $16$.",
+"authors": [
+"Chucheng Xiang"
+],
+"categories": [
+"math.CO",
+"math.GT"
+],
+"link": "https://hexagonmath.org/abs/2612.00533v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00533v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-05",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00517",
 "title": "Counterexamples to four conjectures in the representation theory of algebras",
 "abstract": "We disprove Crawley–Boevey’s generic dichotomy conjecture for Noetherian algebras (1992), Ringel’s matrix conjecture (2002), the general-field version of Ringel’s ten-simple-module bound for minimal wild algebras (2002), and Schröer’s generic tameness conjecture with wildness defined over the fixed ground field (2023).",
@@ -522,6 +565,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00517v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00517v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-05",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00528",
+"title": "Counterexamples to Happel's summand conjecture",
+"abstract": "We disprove Happel's conjecture (1995) that a selforthogonal module of finite projective dimension has at most as many pairwise nonisomorphic indecomposable summands as the algebra has isomorphism classes of simple modules.",
+"authors": [
+"Qiyue Tang"
+],
+"categories": [
+"math.RT",
+"math.RA"
+],
+"link": "https://hexagonmath.org/abs/2612.00528v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00528v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-05",
@@ -754,6 +819,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00531",
+"title": "Expanded Version of \"Bezdek's (2013) Spherical Cap Covering Inequality Holds on the 2- and 3-Sphere\"",
+"abstract": "Let $B(o,a) \\subset \\mathbb{S}^d$ ($d \\ge 2$) be a spherical cap of angular radius $0 < a < \\pi/2$. Following Bezdek and Schneider's (2010) theorem for hemispheres and larger caps, Károly Bezdek asked in 2013 whether every finite covering of $B(o,a)$ by closed spherically convex bodies $K_1,\\dots,K_m$ has spherical inradius sum—the sum of angular radii of the largest spherical balls inscribed in each piece—at least $a$. In Part I (matching the focused companion article), we resolve this problem unconditionally on both $\\mathbb{S}^2$ and $\\mathbb{S}^3$, including for the cap-clipped pieces $K_i \\cap B(o,a)$, and extend Bezdek and Schneider's large-cap bound to every real Hilbert sphere. We also prove a dimension-free lower bound that (combined with the Bezdek–Schneider volume bound in dimensions $4$ and $5$) ensures the normalized inradius sum exceeds Steinhagen's inradius-to-half-width ratio by more than $1/100$ in every dimension $d \\ge 4$, and derive a higher-dimensional projection inequality whose extra negative term vanishes precisely at $d = 3$, pinpointing why $\\mathbb{S}^4$ is the first open dimension. Parts II and III present two further completely analytic lines of higher-dimensional results beyond the focused article. In Part II (Section 7), we prove covering theorems across every remaining finite dimension $d \\ge 4$ for all cap radii $0 < a \\le \\pi/2$ under a fixed relative lower bound on the contact-tangent covariance at maximal inballs, allowing arbitrarily many exceptional pieces of small total inradius share. In Part III (Section 8), targeting the first open dimension $\\mathbb{S}^4$, we develop sharp and uniform analytic upper bounds on the projected polar volume of balanced rank-four contact laws on the unit tangent sphere $\\mathbb{S}^3 \\subset T_c\\mathbb{S}^4 \\cong \\mathbb{R}^4$—the key $3$-dimensional volume quantity governing codimension-one great-section covering comparisons on $\\mathbb{S}^4$: we determine the exact sharp simplex maximum in every finite rank, establish uniform bounds below the critical benchmark threshold $34.17$ for all six-contact laws, concentrated six-group supports, bounded-chord laws, and bounded signed-height products, and prove a pooled-isotropy stability transfer for singular multi-slice laws.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.MG"
+],
+"link": "https://hexagonmath.org/abs/2612.00531v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00531v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-05",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00464",
 "title": "Expanded Version of \"Counting Singularities of Flat Orbifolds: Lebedeva's Conjecture Resolved up to Dimension 4 and for Abelian Point Groups\"",
 "abstract": "For a discrete group $\\Gamma$ of Euclidean isometries on $\\mathbb{E}^n$, let $M(\\Gamma)$ count the $\\Gamma$-conjugacy classes of maximal finite subgroups---equivalently, the simple singular sets of the flat orbifold $\\mathbb{E}^n/\\Gamma$ or maximal Wyckoff positions of a crystal. Perelman and Lebedeva proved that at most $2^n$ such classes fix isolated points (with equality characterizing $n$-boxes, a special family of flat orbifolds whose point groups lie in $C_2^n$), and Fujioka established a non-explicit bound $M(\\Gamma) \\le C(n)$. Lebedeva (2015) and Petrunin (2026) conjectured that $M(\\Gamma) \\le 2^n$ in general and that equality forces every simple singular set to be $0$-dimensional. We introduce the dimension-weighted sum $W(\\Gamma) := \\sum_{[F]} 2^{\\dim \\operatorname{Fix}(F)}$, whose conjectured bound $W(\\Gamma) \\le 2^n$ unifies $M(\\Gamma) \\le 2^n$ with equality rigidity. In low dimensions, we give a computer-free proof of $M(\\Gamma) \\le 2^n$ for $n \\le 3$ and verify both $M(\\Gamma) \\le 2^n$ and $W(\\Gamma) \\le 2^n$ (with equality rigidity) across all $5{,}019$ crystallographic affine types in $2 \\le n \\le 4$ by two independent exact implementations. Across all dimensions, we reduce the problem to cocompact crystallographic groups, prove $W(\\Gamma) \\le 2^n$ for all abelian point groups (and normal-abelian sectors) via a midpoint-packing theorem, prove $W(\\Gamma) \\le 2^n$ for all non-torsion-free $\\mathbb{Q}$-irreducible actions whose rational commutant has dimension at least $n/2$, establish an unweighted $\\mathbb{Q}$-reducible fibration inequality and a universal projection bound for positive-dimensional fixed flats, and prove $W(\\Gamma) \\le 127^k < 2^{8k}$ unconditionally for an infinite split family spanning every dimension $8k$ ($k \\ge 1$). While both $M(\\Gamma) \\le 2^n$ and $W(\\Gamma) \\le 2^n$ remain open for general $n \\ge 5$, we prove inductive normalizer-descent and block-stabilizer split reductions together with three sharp obstructions showing where naive midpoint packing, weighted fiber-summing, and $3$-torsion congruence-grid heuristics fail. This expanded edition includes all proofs from the focused article together with three additional higher-dimensional obstruction and deep-grid results, complete exact low-dimensional census histograms, and a rational Aschbacher/Clifford--Wreath structural roadmap for $n \\ge 5$.",
@@ -771,6 +857,48 @@
 "announce": "new",
 "date": "2026-12-04",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00527",
+"title": "Folding the Plouffe-Bellard Digit-Extraction Scheme for $\\pi$: A Legendre-Symbol Block Identity and an $O(n^{3/2})$ Variant",
+"abstract": "The algorithm of Plouffe and Bellard computes the digits of $\\pi$ at positions $n+1, \\dots, n+g$ in any base from the series $\\pi = 2 \\sum_{k \\ge 0} k!/(2k+1)!!$ in $O(n^2)$ operations on machine words and $O(1)$ words of memory: for each of the $\\pi(2N)$ primes $q < 2N$ with $N \\approx n \\log_2(10)$, it runs a loop of length $N$. We prove that for every prime $q$ with $q^2 > 2N + q$, the sum of the contributions of all complete blocks $k \\equiv j \\pmod{q}$ collapses to the Legendre symbol $(-1/q)$, by the identity $\\sum_{i=0}^{(q-1)/2} \\binom{2i}{i} 2^{-i} \\equiv (-1)^{(q-1)/2} \\pmod{q}$. The loop of length $N$ is replaced by a partial sum of at most $\\min(L, h - L + 1)$ terms, where $h = (q - 1)/2$, and the total number of loop iterations drops from $(2 + o(1)) N^2 / \\ln N$ to at most $(7/24 + o(1)) N^2 / \\ln N$, a reduction factor of at least $6.8$. Each remaining partial sum is a prefix or suffix sum of a hypergeometric sequence modulo $q$; computing it with the baby-step giant-step method of Bostan, Gaudry, and Schost takes $O(\\sqrt{L} \\log L)$ operations and gives a total complexity of $O(n^{3/2})$ operations. The proposed framework returns the correct digits in all verification cases; on benchmarks with $n = 2000, \\dots, 32000$, it is $4.2$ to $18.7$ times faster than the standard loop of the Plouffe--Bellard scheme on the same series, and the measured execution time of a single tail sum scales strictly like $\\sqrt{L}$ up to $L = 4.1 \\times 10^7$. The complete source code, verification test suites, and benchmarks are made available.",
+"authors": [
+"Mark Kim"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00527v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00527v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-05",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00504",
+"title": "Fröberg’s Conjecture In Four Variables",
+"abstract": "We prove Fröberg’s conjecture for general homogeneous forms of arbitrary prescribed degrees in four variables over a field of characteristic zero. The ternary theorem reduces the Hilbert series to the two degrees immediately before and at its predicted first zero. In those degrees we use Pfaffian point schemes and an induction that lowers selected generator degrees by one. The first variation is determined by the restrictions of relations to a plane. We prove that it has maximal rank by counting regular sequences in the annihilators of linear functionals on the plane section.",
+"authors": [
+"Vlado Vojdanovski"
+],
+"categories": [
+"math.AC"
+],
+"link": "https://hexagonmath.org/abs/2612.00504v2",
+"pdf": "https://hexagonmath.org/pdf/2612.00504v2",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-05",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1266,6 +1394,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00529",
+"title": "Smooth solutions with unbounded Sobolev norms for the defocusing cubic nonlinear Schrödinger equation on the square torus",
+"abstract": "We prove that the defocusing cubic nonlinear Schr\\\"odinger equation on the square torus has a smooth global solution whose norm in a fixed higher Sobolev space tends to infinity. The construction uses finite transverse transfers that approach enlarged axial motions. Integer frequency packets calibrate the actual cubic coefficients and separate the divisors on the full symmetry lattice. A single autonomous graph controls the exterior forcing to arbitrary accuracy while retaining the reciprocal feedback. The loss in the terminal amplitude per dyadic layer is independent of the regularity prescribed at the entrance. Weighted variational inverses then restore all previous excursions and yield one initial datum in $C^\\infty$ with permanent higher-Sobolev growth.",
+"authors": [
+"Xi Chen"
+],
+"categories": [
+"math.AP"
+],
+"link": "https://hexagonmath.org/abs/2612.00529v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00529v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-05",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00477",
 "title": "The eight-vertex flexible polyhedron of Gallet, Grasegger, Legerský and Schicho answers a question of Alexandrov and Volokitin",
 "abstract": "Alexandrov and Volokitin (2024) asked whether there is a flexible polyhedron in $\\mathbb{R}^3$, without boundary and without self-intersections, all of whose diagonals change length during the flex (their Problem 3). We observe that the answer is yes, and that an example already exists: the flexible embedded polyhedron with 8 vertices constructed by Gallet, Grasegger, Legerský and Schicho (2024). It has 10 diagonals, and we show by an exact computation in rational arithmetic that each of them changes length along its flex. The polyhedron, its flex and the proof that it is embedded are theirs; our contribution is only the connection with Problem 3 and the verification. Because the dihedral angles at its vertex of degree 3 stay constant, it does not answer Problems 1 and 2 of the same paper.",
@@ -1342,6 +1491,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00503v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00503v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-05",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00532",
+"title": "The Riemann hypothesis analogue for Ono's extended zeta polynomials",
+"abstract": "We prove the Riemann hypothesis analogue that Katsuhiko Ono conjectured for extended zeta polynomials in coding theory. For every integer $m\\ge0$ and every real $\\alpha\\ge2$, each zero of $P_\\alpha^{(m)}(T)$ has modulus $1/\\sqrt\\alpha$. Under $T=\\alpha^{-s}$ this is the critical line $\\operatorname{Re}(s)=1/2$. We prove the Type I endpoint in every degree and use an evolution equation in $z+1/z$ to propagate the unit-circle property through the remaining interval. The negative parameters admitted by Ono's introductory formulation fail already at $m=1$.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"math.IT",
+"math.CV"
+],
+"link": "https://hexagonmath.org/abs/2612.00532v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00532v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-05",
