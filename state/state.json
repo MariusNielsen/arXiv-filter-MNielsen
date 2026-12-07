@@ -6,6 +6,32 @@
   {
    "day": "2026-12-07",
    "paper": {
+    "abstract": "Let $E(X)$ count the even integers $n \\in [4,X]$ not representable as a sum of two primes, and let $L(X) = 1 + \\log(2X)$. Building on Alp\u00f6ge's Lean-verified zero-line theorem for Dirichlet $L$-functions and the double-sieve circle-method architecture of Droll, we establish exact-endpoint exceptional-set bounds\u2014with no $X^{\\varepsilon}$ loss\u2014and uniform growing-order additive energy lower bounds for both binary Goldbach sums and bounded even prime differences. Our main analytic theorem shows that at the rough-number exponent $t = 3087/25000 = 0.12348$, there exist absolute constants $b_+, b_-, c, C, D > 0$ such that for all sufficiently large $X$: (i) $E(X) \\le D\\,X^{t}L(X)^{C}$, the set $S_{b_+}(X)$ of even integers $n \\in [X,2X]$ with at most $b_+ n/(\\log n)^2$ ordered prime-pair representations satisfies $|S_{b_+}(X)| \\le X^{t}L(X)^{C}$, and the analogous few-representation set $S^{-}_{b_-}(X)$ for prime differences $q - p = n$ ($X < p \\le 2X < q \\le 4X$) satisfies $|S^{-}_{b_-}(X)| \\le X^{t}L(X)^{C}$; (ii) uniformly for every integer $k$ satisfying $1 \\le k \\le c\\,(\\log X)\\log\\log L(X)/(\\log L(X))^2$ and every nonempty subset $A$ of $S_{b_+}(X)$ or $S^{-}_{b_-}(X)$, the $k$-fold additive energy satisfies $E_k(A) \\ge |A|^{2k} X^{-t} L(X)^{-C - 11k}$, improving to $L(X)^{-C - 10k}$ on $[X,5X/4]$ for sums and on $[X,2X]$ for differences. The proof introduces four new ingredients: (a) a uniform $C^4$-modulated Kloosterman average bound with spectral exponent $7/32$, which unconditionally resolves Droll's Kloosterman hypothesis; (b) a fixed-level spectral mean square separating the diagonal term and a two-frequency Kloosterman bound, breaking the $X^{1/4}$ short-side barrier for two-smooth-side boxes up to $Y \\le X^{y}$ for $y < 1/4 + \\min(3(a+b)/38, 9a/50)$ on target windows of length $O(X^{1-b})$ (in particular $y < 1/4 + 3a/38$ on $[X,2X]$); (c) a logarithmic-scale prime-short-side Fej\u00e9r\u2013Schur closure combined with Rankin-tilted product truncation of rough sieves, which removes the $X^{\\varepsilon}$ loss and yields the growing-$k$ window\u2014together with sharp $L^1$ and signed $L^2$ obstructions proving that the cutoff scale $\\log z \\asymp (\\log X)\\log\\log L(X)/\\log L(X)$ is optimal for direct product truncation; and (d) an offline-verified seven-stage exact rational comparison certificate across 83,506 rough-type signatures at $t = 3087/25000$. Finally, we report a complete, end-to-end, zero-sorry Lean 4 formalization of the exact-endpoint and uniform growing-order energy theorem at $t = 29/225$ (relying only on the three standard Lean axioms propext, Classical.choice, and Quot.sound), together with a standalone Mathlib-only Lean 4 library formalizing the prime-short-side Schur closure, stopping decomposition, probability-spectrum covering, product truncation, conditional 3087/25000 endpoint deduction, 35 Grundmann\u2013M\u00f6ller cubature rules, 505 Lichtman-type admission columns, and degree-2 simplex mass enclosures.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Yafu Wang"
+    ],
+    "categories": [
+     "math.NT"
+    ],
+    "date": "2026-12-07",
+    "link": "https://hexagonmath.org/abs/2612.00686v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.00686v1",
+    "pid": "hexagon:2612.00686",
+    "reasons": [
+     "abstract: presentable"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Exact Endpoint Bounds and Uniform Growing-Order Additive Energy for the Binary Goldbach Exceptional Set",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-07",
+   "paper": {
     "abstract": "Brunerie's number is the integer $n$ such that $\\pi_4(\\mathbb{S}^3)\\cong\\mathbb{Z}/n\\mathbb{Z}$. In homotopy type theory it is defined, up to sign, as the image under an isomorphism $\\pi_3(\\mathbb{S}^2)\\cong\\mathbb{Z}$ of the Whitehead product $[i_2,i_2]\\in\\pi_3(\\mathbb{S}^2)$, where $i_2\\in\\pi_2(\\mathbb{S}^2)$ is the class of the identity map of $\\mathbb{S}^2$. We give a new proof that $n=\\pm2$, based on the James-Hopf map $H:\\mathsf{J}(\\mathbb{S}^1)\\to\\mathsf{J}(\\mathbb{S}^2)$ between James constructions, which model the loop spaces $\\Omega\\mathbb{S}^2$ and $\\Omega\\mathbb{S}^3$. We use the abelianized form of $H$, which sends a word $[x_1,\\dots,x_k]$ of points of $\\mathbb{S}^1$ to $\\sum_{i<j}x_i\\smile x_j\\in K(\\mathbb{Z},2)$. We apply it to a representative of $[i_2,i_2]$ given by a commutator of two loops in $\\Omega\\mathbb{S}^2$. This commutator is a word of four letters, and the six terms of the sum add up to $-2$. By contrast, the word obtained from the Hopf map $\\mathbb{S}^3\\to\\mathbb{S}^2$, the projection of the Hopf fibration, has three letters, and the three terms of its sum add up to $1$. These counts are the values at $[i_2,i_2]$ and at the Hopf map of a group homomorphism $\\pi_3(\\mathbb{S}^2)\\to\\mathbb{Z}$ induced by the James-Hopf map. Since the latter is $1$, this homomorphism is an isomorphism, so $n=\\pm2$ and $\\pi_4(\\mathbb{S}^3)\\cong\\mathbb{Z}/2\\mathbb{Z}$. Unlike Brunerie's original proof, ours uses neither cohomology rings nor the Gysin sequence, and unlike Ljungstr\\\"om and M\\\"ortberg's direct proof, it needs no lift through the Hopf fibration. The proof is formalized in Cubical Agda.",
     "ai_mode": "",
     "announce": "new",
@@ -6872,6 +6898,29 @@
     "source": "arxiv",
     "tier": 2,
     "title": "The James-Hopf Invariant in Univalent Foundations: Or How Brunerie's Number Is $-2$, Yet Again",
+    "watched": []
+   },
+   {
+    "abstract": "Let $E(X)$ count the even integers $n \\in [4,X]$ not representable as a sum of two primes, and let $L(X) = 1 + \\log(2X)$. Building on Alp\u00f6ge's Lean-verified zero-line theorem for Dirichlet $L$-functions and the double-sieve circle-method architecture of Droll, we establish exact-endpoint exceptional-set bounds\u2014with no $X^{\\varepsilon}$ loss\u2014and uniform growing-order additive energy lower bounds for both binary Goldbach sums and bounded even prime differences. Our main analytic theorem shows that at the rough-number exponent $t = 3087/25000 = 0.12348$, there exist absolute constants $b_+, b_-, c, C, D > 0$ such that for all sufficiently large $X$: (i) $E(X) \\le D\\,X^{t}L(X)^{C}$, the set $S_{b_+}(X)$ of even integers $n \\in [X,2X]$ with at most $b_+ n/(\\log n)^2$ ordered prime-pair representations satisfies $|S_{b_+}(X)| \\le X^{t}L(X)^{C}$, and the analogous few-representation set $S^{-}_{b_-}(X)$ for prime differences $q - p = n$ ($X < p \\le 2X < q \\le 4X$) satisfies $|S^{-}_{b_-}(X)| \\le X^{t}L(X)^{C}$; (ii) uniformly for every integer $k$ satisfying $1 \\le k \\le c\\,(\\log X)\\log\\log L(X)/(\\log L(X))^2$ and every nonempty subset $A$ of $S_{b_+}(X)$ or $S^{-}_{b_-}(X)$, the $k$-fold additive energy satisfies $E_k(A) \\ge |A|^{2k} X^{-t} L(X)^{-C - 11k}$, improving to $L(X)^{-C - 10k}$ on $[X,5X/4]$ for sums and on $[X,2X]$ for differences. The proof introduces four new ingredients: (a) a uniform $C^4$-modulated Kloosterman average bound with spectral exponent $7/32$, which unconditionally resolves Droll's Kloosterman hypothesis; (b) a fixed-level spectral mean square separating the diagonal term and a two-frequency Kloosterman bound, breaking the $X^{1/4}$ short-side barrier for two-smooth-side boxes up to $Y \\le X^{y}$ for $y < 1/4 + \\min(3(a+b)/38, 9a/50)$ on target windows of length $O(X^{1-b})$ (in particular $y < 1/4 + 3a/38$ on $[X,2X]$); (c) a logarithmic-scale prime-short-side Fej\u00e9r\u2013Schur closure combined with Rankin-tilted product truncation of rough sieves, which removes the $X^{\\varepsilon}$ loss and yields the growing-$k$ window\u2014together with sharp $L^1$ and signed $L^2$ obstructions proving that the cutoff scale $\\log z \\asymp (\\log X)\\log\\log L(X)/\\log L(X)$ is optimal for direct product truncation; and (d) an offline-verified seven-stage exact rational comparison certificate across 83,506 rough-type signatures at $t = 3087/25000$. Finally, we report a complete, end-to-end, zero-sorry Lean 4 formalization of the exact-endpoint and uniform growing-order energy theorem at $t = 29/225$ (relying only on the three standard Lean axioms propext, Classical.choice, and Quot.sound), together with a standalone Mathlib-only Lean 4 library formalizing the prime-short-side Schur closure, stopping decomposition, probability-spectrum covering, product truncation, conditional 3087/25000 endpoint deduction, 35 Grundmann\u2013M\u00f6ller cubature rules, 505 Lichtman-type admission columns, and degree-2 simplex mass enclosures.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Yafu Wang"
+    ],
+    "categories": [
+     "math.NT"
+    ],
+    "date": "2026-12-07",
+    "link": "https://hexagonmath.org/abs/2612.00686v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.00686v1",
+    "pid": "hexagon:2612.00686",
+    "reasons": [
+     "abstract: presentable"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Exact Endpoint Bounds and Uniform Growing-Order Additive Energy for the Binary Goldbach Exceptional Set",
     "watched": []
    },
    {
@@ -13743,6 +13792,40 @@
   "hexagon:2612.00658": "2026-12-07",
   "hexagon:2612.00659": "2026-12-07",
   "hexagon:2612.00660": "2026-12-07",
+  "hexagon:2612.00661": "2026-12-07",
+  "hexagon:2612.00662": "2026-12-07",
+  "hexagon:2612.00663": "2026-12-07",
+  "hexagon:2612.00664": "2026-12-07",
+  "hexagon:2612.00665": "2026-12-07",
+  "hexagon:2612.00666": "2026-12-07",
+  "hexagon:2612.00667": "2026-12-07",
+  "hexagon:2612.00668": "2026-12-07",
+  "hexagon:2612.00669": "2026-12-07",
+  "hexagon:2612.00670": "2026-12-07",
+  "hexagon:2612.00672": "2026-12-07",
+  "hexagon:2612.00673": "2026-12-07",
+  "hexagon:2612.00674": "2026-12-07",
+  "hexagon:2612.00675": "2026-12-07",
+  "hexagon:2612.00676": "2026-12-07",
+  "hexagon:2612.00677": "2026-12-07",
+  "hexagon:2612.00678": "2026-12-07",
+  "hexagon:2612.00679": "2026-12-07",
+  "hexagon:2612.00680": "2026-12-07",
+  "hexagon:2612.00681": "2026-12-07",
+  "hexagon:2612.00682": "2026-12-07",
+  "hexagon:2612.00683": "2026-12-07",
+  "hexagon:2612.00684": "2026-12-07",
+  "hexagon:2612.00685": "2026-12-07",
+  "hexagon:2612.00686": "2026-12-07",
+  "hexagon:2612.00687": "2026-12-07",
+  "hexagon:2612.00688": "2026-12-07",
+  "hexagon:2612.00689": "2026-12-07",
+  "hexagon:2612.00690": "2026-12-07",
+  "hexagon:2612.00691": "2026-12-07",
+  "hexagon:2612.00692": "2026-12-07",
+  "hexagon:2612.00693": "2026-12-07",
+  "hexagon:2612.00694": "2026-12-07",
+  "hexagon:2612.00695": "2026-12-07",
   "math/0111031": "2026-10-27",
   "math/0301151": "2026-11-24",
   "math/0304105": "2026-11-24",
