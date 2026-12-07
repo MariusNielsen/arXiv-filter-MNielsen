@@ -1,6 +1,6 @@
 {
 "day": "2026-12-07",
-"updated": "2026-12-07T06:05:22+00:00",
+"updated": "2026-12-07T07:04:56+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -149,6 +149,28 @@
 "ai_mode": "",
 "other_links": {},
 "tier": 4,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00654",
+"title": "Grothendieck's cohomological test for Albanese equivalence fails on rational sixfolds",
+"abstract": "Grothendieck proposed that an abelian family of cycles is zero modulo Albanese equivalence exactly when its cohomological transpose vanishes. Using Totaro's Chow groups and Schoen's exterior-product theorem, we show that the converse fails on an abelian fourfold and on a rational sixfold. The normalized elliptic families have zero entire integral cohomology class and nontorsion image in the relation quotient. Projective bundles give every codimension at least three with dimension at least one greater, and rational examples in every codimension at least four with dimension at least two greater. A generic-relation lemma proves survival modulo all Albanese-kernel relations; a general rationalization correspondence gives the rational targets. We prove the forward implication with its integral premise over every algebraically closed field, using Bloch's torsion map. Smooth affine, quasiprojective, separated finite-type and projective parameters define the same integral subgroup for ordinary and semiabelian Albanese maps. We also obtain surface generation and stable birationality of the Abel--Jacobi defect in codimension two and for one-cycles. Produced and checked by GPT-6 Astra (OpenAI), ChatGPT Pro mode; no human has checked this work.",
+"authors": [
+"Floris Alderliefste"
+],
+"categories": [
+"math.AG",
+"math.KT"
+],
+"link": "https://hexagonmath.org/abs/2612.00654v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00654v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 5,
 "reasons": [],
 "watched_authors": []
 },
@@ -790,6 +812,31 @@
 "announce": "replace",
 "date": "2026-12-07",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00653",
+"title": "Certified lower bounds above 0.8 for the Chvátal–Sankoff constant via a symmetric dynamic-programming automaton",
+"abstract": "The Chvátal–Sankoff constant $\\gamma$ is the limit of $\\mathbb{E}[L_n]/n$, where $L_n$ is the length of a longest common subsequence of two independent, uniformly random binary strings of length $n$. Its value is unknown, and proved lower bounds have improved only slowly since 1975. We introduce the balanced corner automaton, a finite-state machine that reads the two strings one letter at a time and remembers only an L-shaped strip along the right and bottom edges of the longest-common-subsequence dynamic-programming table. The construction treats the two strings symmetrically and has no tuning parameter other than the width of the strip. A lower bound on $\\gamma$ is certified by an integer potential on the states that satisfies one linear inequality per state. We prove that such certificates are sound, that the bounds they give converge to $\\gamma$ as the strip widens, and that only states whose two arms have equal height need to be stored. The result is $\\gamma>0.8001$, which crosses $0.8$ and improves the previous record of $0.7927$. Its certificate has about six billion states, was computed on a single workstation, and is checked in exact integer arithmetic by an independent verifier. The soundness proofs are formalized in Lean 4 using only its core library, and a smaller certificate, giving $\\gamma>0.7942$, is checked inside the Lean kernel. The same construction for alphabets of three and four letters improves the best known lower bounds to $\\gamma_3>0.6955$ and $\\gamma_4>0.6256$.",
+"authors": [
+"Zachary Frazier"
+],
+"categories": [
+"math.PR",
+"math.CO",
+"cs.DM",
+"cs.DS",
+"cs.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.00653v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00653v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -2677,6 +2724,28 @@
 "announce": "replace",
 "date": "2026-12-07",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00655",
+"title": "Supersingular abelian varieties of dimension at least four are Albanese varieties of nonliftable surfaces",
+"abstract": "Van Dobben de Bruyn constructed surfaces in positive characteristic that cannot be rationally dominated by any smooth proper variety lifting to characteristic zero. We ask for a prescribed Albanese embedding. If an abelian variety has a supersingular isogeny factor of dimension $a\\ge4$ and a complementary factor of dimension $b$, we construct a smooth surface with the same connected Picard scheme for which every liftable smooth proper dominator has first Betti number at least $4a+2b-6$. Five-dimensional examples also occur with smaller supersingular factors. The trace-four-form obstruction occurs precisely on the supersingular Newton stratum in dimension four and on seven of the thirteen strata in dimension five. A finite rational test decides existence in every dimension, using full Tate for abelian varieties for the general algebraic-cycle direction. Smooth surfaces preserving the connected Picard scheme have Zariski-dense classes among all algebraic surface classes. We extend the construction to higher-dimensional subvarieties and determine the limit of the linear obstruction. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced the original mathematics and revised and checked it through separate same-model reviews; no human has checked it.",
+"authors": [
+"Floris Alderliefste"
+],
+"categories": [
+"math.AG",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00655v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00655v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
