@@ -1,6 +1,6 @@
 {
 "day": "2026-12-07",
-"updated": "2026-12-07T15:40:42+00:00",
+"updated": "2026-12-07T17:30:42+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -662,6 +662,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00704",
+"title": "Automorphisms of products of complete varieties",
+"abstract": "We characterize when every geometric automorphism of a product of geometrically indecomposable complete varieties is induced by automorphisms of the individual factors and permutations of isomorphic factors. Under the same criterion, every isomorphism to another product of geometrically indecomposable complete varieties is, up to permutation, a product of isomorphisms between the individual factors. The criterion gives the full automorphism group scheme over an arbitrary field. For two geometrically non-isomorphic factors it applies whenever one is geometrically unirational.",
+"authors": [
+"Giancarlo Lucchini Arteche",
+"Ronan Terpereau"
+],
+"categories": [
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.00704v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00704v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00553",
 "title": "Batch auxiliary information for Jacobi transfer recovery in vacuum plane waves",
 "abstract": "For a calibrated class of classical vacuum plane waves, we study recovery of the exact transverse Jacobi transfer from uniform samples of a causal recorder of the shear primitive and a continuous batch of scalar area-radius observations. We prove that five suitably chosen scalar radius functionals are necessary and sufficient for cubic-order recovery when the recorder is available first. When the radius measurement map must be fixed independently of the recorder, the optimal asymptotic count for this accuracy is $\\Theta(N^{1/4})$. The lower bound uses exact vacuum pulses with common recorder data, a sign-independent radius library and the classical Borsuk–Ulam theorem. The upper bound combines an error split derived from the focusing equation with dyadic details and sparse-vector sketches. Even full exact radius history leaves a minimax floor of order $N^{-3}+\\eta$, where $\\eta$ bounds deterministic recorder noise. We give normalized batch designs with per-value auxiliary error $\\delta$ and worst error $O(N^{-3}+\\eta+\\delta)$, and a matching noise floor at exact recorder data under a fixed Lipschitz constraint. For an arbitrary predetermined budget $m$ we also obtain matching error bounds, including recorder and normalized auxiliary noise. Count optimality concerns continuous batches in a restricted mathematical model, not physical detector implementation or discontinuous sequential branching.",
@@ -908,6 +930,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00701",
+"title": "Certified Explicit Limit Cycles and Algebraic Obstructions for Smale's 13th Problem",
+"abstract": "We exhibit four explicit exact dyadic-rational classical polynomial Lienard systems (x'' + f(x)x' + x = 0, equivalently x' = y - F(x), y' = -x) of degrees n = 6, 7, 8, 9 independently certified in outward-rounded arbitrary-precision interval arithmetic (mpmath.iv) to support L(9) >= 6, L(8) >= 5, L(7) >= 5, and L(6) >= 4 --- a total of 20/20 strictly hyperbolic, minimal-period, pairwise-disjoint finite-amplitude limit cycles across all 41/41 intra-system orbit pairs. Complementing these explicit witnesses, we formalize in pure-kernel Lean 4.36.0 (9/9 theorems strictly on standard axioms [propext, Classical.choice, Quot.sound]) the exact degrees, unique equilibrium (0, 0), repelling origin linearization, reversibility equivalence, the Christopher composition-center obstruction proving no non-even composition center exists when g(x) = x, the odd-perturbation basis bounds underlying the Lyapunov ceiling floor((n-1)/2) and first-order Melnikov ceiling floor((n-1)/2) + 2, and the Banach-Krawczyk contraction bridge.",
+"authors": [
+"Ivan Besevic"
+],
+"categories": [
+"math.DS",
+"math.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.00701v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00701v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00653",
 "title": "Certified lower bounds above 0.8 for the Chvátal–Sankoff constant via a symmetric dynamic-programming automaton",
 "abstract": "The Chvátal–Sankoff constant $\\gamma$ is the limit of $\\mathbb{E}[L_n]/n$, where $L_n$ is the length of a longest common subsequence of two independent, uniformly random binary strings of length $n$. Its value is unknown, and proved lower bounds have improved only slowly since 1975. We introduce the balanced corner automaton, a finite-state machine that reads the two strings one letter at a time and remembers only an L-shaped strip along the right and bottom edges of the longest-common-subsequence dynamic-programming table. The construction treats the two strings symmetrically and has no tuning parameter other than the width of the strip. A lower bound on $\\gamma$ is certified by an integer potential on the states that satisfies one linear inequality per state. We prove that such certificates are sound, that the bounds they give converge to $\\gamma$ as the strip widens, and that only states whose two arms have equal height need to be stored. The result is $\\gamma>0.8001$, which crosses $0.8$ and improves the previous record of $0.7927$. Its certificate has about six billion states, was computed on a single workstation, and is checked in exact integer arithmetic by an independent verifier. The soundness proofs are formalized in Lean 4 using only its core library, and a smaller certificate, giving $\\gamma>0.7942$, is checked inside the Lean kernel. The same construction for alphabets of three and four letters improves the best known lower bounds to $\\gamma_3>0.6955$ and $\\gamma_4>0.6256$.",
@@ -1014,6 +1058,30 @@
 "announce": "new",
 "date": "2026-12-07",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00702",
+"title": "Computing the treewidth of planar graphs in time $2^{O(\\sqrt n\\log\\log n)}$",
+"abstract": "Whether the treewidth of planar graphs can be computed in polynomial time is a long-standing open problem. The fastest known algorithm runs in time $2^{O(\\sqrt n\\log n)}$: since planar graphs have treewidth $O(\\sqrt n)$, it suffices to enumerate all $n^{O(\\sqrt n)}$ vertex sets of size $O(\\sqrt n)$ as candidate potential maximal cliques (PMCs), and to then run the dynamic programming algorithm of Bouchitt\\'e and Todinca on them. We present the first algorithm that achieves a better worst-case running time. This paper shows that the treewidth of an $n$-vertex planar graph can be computed in time $2^{O(\\sqrt n\\log\\log n)}$. The algorithm first preprocesses the graph by repeatedly replacing a region that is bounded by a short noose with a smaller region that is equivalent with respect to treewidth. In the resulting graph, the number of radial paths of length at most $r$ between any two nodes is at most $2^{O(r\\log r+r\\log(2+n/k^2))}$, where $k$ is the treewidth bound being tested. Choosing $r\\approx\\log n/\\log\\log n$, this bounds the number of candidate PMCs that need to be considered by $2^{O(\\sqrt n\\log\\log n)}$. The equivalence is expressed through a finite \\emph{signature} of a boundaried graph, similar to the Bodlaender--Kloks typical sequence characteristics; the main technical ingredient is a polynomial bound on the length of strictly decreasing chains of signatures that arise from \\emph{corridors}, analogous to known results on lengthening ladders.",
+"authors": [
+"Tom C. van der Zanden"
+],
+"categories": [
+"cs.CC",
+"math.CO",
+"cs.DM",
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.00702v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00702v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1357,6 +1425,50 @@
 "announce": "new",
 "date": "2026-12-07",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00696",
+"title": "Disproof of Boulanger's Modulo-Two Orbit Conjecture for the Heptagonal Hecke Group",
+"abstract": "Let \\lambda := 2\\cos(\\pi/7), let O := \\mathbb{Z}[\\lambda] be the ring of integers of the cubic trace field K := \\mathbb{Q}(\\lambda), and let G_7 = \\langle S, T \\rangle \\le \\mathrm{SL}_2(O) be the lift of the heptagonal Hecke triangle group \\mathcal{H}_7 \\subset \\mathrm{PSL}_2(\\mathbb{R}), where S = (0, -1; 1, 0) and T = (1, \\lambda; 0, 1). In his study of connection points and periodic directions on the double regular heptagon (J. Mod. Dyn. 21 (2025), 693-718; arXiv:2501.14657), J. Boulanger introduced the modulo-two projection \\Psi : \\mathbb{P}^1(K) \\to \\mathbb{P}^1(O/(2)) and proposed Conjecture 3.6, asserting that \\mathcal{H}_7 \\cdot \\infty = \\Psi^{-1}(\\overline{\\mathcal{H}}_7 \\cdot \\Psi(\\infty)). We disprove Conjecture 3.6 completely by exhibiting an explicit coprime counterexample x := 5 + 2\\lambda + 3\\lambda^2, y := -2 - 6\\lambda + 4\\lambda^2 (x,y \\in O), certified by the Bezout identity (-7 - 5\\lambda + 5\\lambda^2)x + (-12 - 5\\lambda + \\lambda^2)y = 1. Modulo 2, we have y \\equiv 0 and x(1+\\lambda+\\lambda^2) \\equiv 1 (mod 2), so [\\bar{x}:\\bar{y}] = [\\bar{1}:\\bar{0}] = \\Psi(\\infty) \\in \\overline{\\mathcal{H}}_7 \\cdot \\Psi(\\infty). On the other hand, we exhibit an explicit 18-step hyperbolic word W \\in G_7 that projectively fixes [x:y] with \\mathrm{tr}(W) = 936053182 - 1349582976\\lambda - 1693572160\\lambda^2 < -2 (indeed W = -(JV_1)^2 giving a purely periodic nearest-\\lambda Rosen continued fraction of period 18). Using the 7-torsion normal form of G_7, we prove that every matrix in G_7 has entries in {0} \\cup (-\\infty,-1] \\cup [1,\\infty), forcing any G_7-element fixing a point of G_7 \\cdot [1:0] to have trace in [-2,2]; hence [x:y] \\notin G_7 \\cdot [1:0] and x/y \\notin \\mathcal{H}_7 \\cdot \\infty. The entire disproof is formally verified end-to-end in Lean 4.33.1 + Mathlib (519 lines, axioms [propext, Classical.choice, Quot.sound]), accepted as Left to Solve receipt #11109.",
+"authors": [
+"Jon McBee"
+],
+"categories": [
+"math.DS",
+"math.GR",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00696v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00696v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00697",
+"title": "Disproof of the Billey-Pawlowski Conjecture on Multiplicity-Free Stanley Symmetric Functions (Conjecture 3 / OEIS A224287)",
+"abstract": "A permutation w \\in S_n is multiplicity-free if every Schur coefficient in its Stanley symmetric function F_w = \\sum_\\lambda a_{w\\lambda} s_\\lambda lies in {0,1}; equivalently, by the Edelman-Greene correspondence, w admits at most one semistandard Young tableau of each shape whose column reading word is a reduced word for w. Billey and Pawlowski (2014, Conjecture 3; OEIS A224287) and Billey, Gao, and Pawlowski (2025, arXiv:2506.21064 Conjecture 4.152) conjectured that the multiplicity-free permutations are characterized by avoiding 189 minimal patterns of size at most 11, and in particular that w \\in S_n is multiplicity-free if and only if every pattern of size k \\le 11 contained in w is multiplicity-free. We disprove this conjecture by exhibiting the explicit S_{12} involution w = (4,5,6,1,2,3,11,12,9,10,7,8) = 456123 \\oplus 563412. We exhibit two distinct Edelman-Greene tableaux of the self-conjugate staircase shape \\delta_6 = (6,5,4,3,2,1) for w (yielding [s_{\\delta_6}]F_w \\ge 2, and in fact [s_{\\delta_6}]F_w = 2 in F_w = s_{(3,3,3)} s_{(4,4,2,2)}), while proving unconditionally that every proper pattern v of w (of size k \\le 11) is multiplicity-free. The proof classifies all proper patterns of w into a two-block direct-sum family a(r,c) \\oplus b(x,y,z), establishes a clean reduced-word and tableau splitting across the block boundary, and certifies uniqueness of the Schur shapes for all 119 nontrivial proper configurations via a verified skew-tableau enumerator. The complete disproof is formalized end-to-end in Lean 4.33.1 + Mathlib (1,997 lines, zero sorry, standard axioms only, Left to Solve PR #186861).",
+"authors": [
+"Jon McBee"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00697v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00697v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -2058,6 +2170,30 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00700",
+"title": "Global Synchronization of Dense Kuramoto Networks at Connectivity 0.702: Breaking the 0.01 Gap Barrier with Pure-Kernel Lean 4 Verification",
+"abstract": "We prove that every finite simple graph G = (V, E) on n >= 1 vertices with minimum degree delta(G) >= (702/1000)(n - 1) (indeed delta(G) + 1 >= (702/1000)n) is both statically and dynamically globally synchronizing: full synchronization is the unique local minimum of the homogeneous Kuramoto energy, every flat equilibrium is a square state (D_4 = 0), and Lebesgue-almost every initial condition converges under the Kuramoto gradient flow to full synchronization. Combined with O'Keeffe's S_7 lower bound 0.6929077..., this establishes 0.6929077... <= mu_c <= mu_g <= 702/1000 = 0.702, breaking the 0.01 gap barrier for the first time (width 0.00909, reducing the remaining open gap by 35.5% relative to 0.707). The proof combines a three-tier Far Fourier moment relaxation (introducing sparse octic tier sp8_H9, 69 exact rational Farkas leaves) with a four-case Rational Pythagorean Rhombus Near proof strengthened by the exact 4-cut torque-degree inequality E_4cut (146,771 boxes). All 20 exported theorems are formally verified in pure-kernel Lean 4.36.0 strictly on standard axioms [propext, Classical.choice, Quot.sound], and we document the two exact structural walls at mu = 7/10 = 0.700.",
+"authors": [
+"Ivan Besevic"
+],
+"categories": [
+"math.DS",
+"math.CO",
+"math.LO",
+"math.OC"
+],
+"link": "https://hexagonmath.org/abs/2612.00700v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00700v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.06807",
 "title": "Globalization of partial Hopf actions in braided monoidal categories",
 "abstract": "We prove that, in a braided monoidal category that is abelian and left closed, every partial action of a Hopf algebra $H$ on an algebra $A$ has a minimal enveloping action, which is unique up to a unique isomorphism and terminal among all enveloping actions. This enveloping action lies inside the convolution algebra $[H,A]$, and its construction is functorial. The braiding need not be symmetric, and most proofs use string diagrams. Over vector spaces this result recovers the classical globalization theorem for partial actions of Hopf algebras; graded, super and anyonic vector spaces give further examples, as do abelian groups, whose tensor product is not exact.",
@@ -2551,6 +2687,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00698",
+"title": "Monodromy of Rational Curves on K3 Surfaces of Genera Five and Six",
+"abstract": "We prove that the geometric monodromy groups of primitive rational hyperplane sections of complex K3 surfaces in genera five and six are $S_{176256}$ and $S_{1073720}$, respectively. For a general del Pezzo surface $Y$ of degree four or five and a general anticanonical curve $E$, we study the restriction of rational curves in $|-2K_Y|$ to $E$. The inertia groups away from the discriminant of the elliptic linear system generate a transitive subgroup. Applying this result to two del Pezzo surfaces meeting along $E$ gives double transitivity for the K3 sections. At a general point of the cuspidal divisor, exactly two sections coalesce, while all the others remain unramified.",
+"authors": [
+"Aarush Sheth"
+],
+"categories": [
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.00698v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00698v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "human",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00688",
 "title": "Monotone Sections and an Entropy Formula for 2-Comparable Triples",
 "abstract": "Let $G(n)$ be the largest size of a set in $[n]^3$ in which one of any two distinct triples is strictly larger in at least two coordinates. We express its growth exponent $\\rho_3$ as a variational ratio of joint entropy to the information needed to describe three monotone sections. A random chain construction turns these information costs into packing volumes. The variational problem on two levels has value $3/2$, and every finite 2-comparable point support has weighted exponent strictly below $\\rho_3$. A median cut gives $G(n)\\le n^{1.98}$. Exact certificates for a six-interval upper bound and an explicit packing give $1.56<\\rho_3<1.89$. The packing also gives a lower bound with one coefficient valid at every side length.",
@@ -2606,6 +2763,30 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00646v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00646v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00632",
+"title": "New Cluster Phenomena and Cluster Structures (I): Quiver Representations, Quantum Exchanges, and Operator Algebras, Nodal Bundles, Azumaya Algebras, and Finite Generation",
+"abstract": "We study six settings for cluster structures and Laurent phenomenon algebras. For acyclic quivers over finite local rings, we classify locally free rigid representations by reduction and recover principal-coefficient cluster characters from locally free counts. For specified Grassmannian patterns of types A, D, and E, we construct graded planar models for quantum exchanges. We compute Shilov boundaries of positive-weight cluster-monomial completions and $C^*$-envelopes of joint seed realizations of the standard quantizations for finite ADE cluster algebras with principal coefficients. We construct upper cluster structures on section spaces of simple rank-two bundles of odd degree at least three on a nodal genus-one curve. At odd roots of unity we determine the centers of the quantizations and identify their smooth loci with the Azumaya loci. We construct Laurent phenomenon varieties with prescribed finite Brauer groups and compute minimum algebraic and holomorphic Azumaya degrees in an explicit cyclic family. Over a Noetherian unique factorization domain, we characterize finite generation of coordinate-face Laurent phenomenon algebras of rank at least three arising from convenient weighted homogeneous polynomials with irreducible coordinate faces. Finite generation holds exactly when a pure-power exponent is one.",
+"authors": [
+"Qiyue Tang"
+],
+"categories": [
+"math.QA",
+"math.AG",
+"math.OA",
+"math.RT"
+],
+"link": "https://hexagonmath.org/abs/2612.00632v2",
+"pdf": "https://hexagonmath.org/pdf/2612.00632v2",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-07",
@@ -2983,6 +3164,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00706",
+"title": "Polynomial-Time Recognition of Rank-Four Segment Representations",
+"abstract": "We give polynomial-time recognition of non-strict straight-segment representations of hypergraphs with rank at most four and vertex degree at most two, answering the remaining case posed by Dobler, Kobourov, Mondal and Nöllenburg. The algorithm reduces to a simple contact carrier and separates at cuts of at most two contacts. Three- and four-contact cuts in the remaining dense carriers give affirmative instances. The four-contact step uses completion by pairs or a triangle, as well as exact port-type certificates for four and five supports. Carriers with larger cuts use the quartic classification and a one-contact deletion theorem. Affirmative instances have rational coordinates.",
+"authors": [
+"Chia Chuan Hsu"
+],
+"categories": [
+"cs.CG",
+"cs.DM",
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.00706v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00706v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00636",
 "title": "Premet and Strade's (2006) Grading Problem Has an Affirmative Answer: Reductive Quotients of First-Kind Hamiltonian Automorphism Groups",
 "abstract": "Let F be an algebraically closed field of characteristic p > 3. In Problem 4 of their 2006 classification survey, Alexander Premet and Helmut Strade asked whether every finite-dimensional simple Lie algebra L over F admits a nontrivial Z-grading L = direct sum of L_i with L_0 != L, or equivalently whether the identity component Aut(L)^o of its automorphism group is never unipotent. We resolve Premet and Strade's grading problem completely in the affirmative. Every finite-dimensional simple Lie algebra over F admits a nontrivial Z-grading, and for every filtered Cartan-type simple Lie algebra we exhibit explicit closed-form primitive integer weights defining a closed one-dimensional torus G_m -> Aut(L)^o across all classification families and all Skryabin normal forms, including deformed first-kind Hamiltonian algebras H(2r; n; omega)^{(2)}. We also determine the exact linear algebraic group isomorphism type (not merely up to isogeny) of the connected reductive quotient Aut(L)^o / R_u(Aut(L)^o), the exact maximal toral rank, and the exact solvability criterion for every first-kind Hamiltonian simple Lie algebra; the unipotent radicals and finite component groups of Aut(L) remain open in general. The connected reductive quotient exhibits a sharp trichotomy controlled by balanced periodic summands and a central mu_2-coupling generalizing GSp_{2m}, and the diagonal stabilizer torus in Skryabin normal coordinates is always a maximal torus of Aut(L)^o. To establish this algebraic-group isomorphism, we upgrade Skryabin's pointwise Moser conjugacy to a regular parametric lift avoiding p-th roots, whose failure to be a homomorphism lies strictly in the unipotent radical.",
@@ -3044,6 +3248,27 @@
 "announce": "replace-cross",
 "date": "2026-12-07",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00699",
+"title": "Proof of Colin Barker's Conjecture for OEIS A206198",
+"abstract": "Let a(n) (n \\ge 1) be the number of (n+1) x (n+1) arrays with entries in {0,1,2,3} such that every contiguous 2 x 3 and 3 x 2 subblock has exactly one strictly increasing edge along its clockwise boundary 6-cycle (OEIS A206198). In January 2018, Colin Barker conjectured that a(n) = 100 a(n-3) for all n > 7 and that the ordinary generating function is \\sum_{n=1}^{\\infty} a(n) x^n = 4x(64 + 265x + 1284x^2 + 1830x^3 + 3234x^4 - 7224x^5 - 5440x^6)/(1 - 100x^3). We prove both conjectures completely. Using four symmetry transformations (S_1-S_4) and six minimal rectangular rigidity certificates (6x6, 6x7, 6x8, two 7x7 L-bends, and 5x7), we show that for every side length m = n+1 \\ge 7, valid grids split disjointly and symmetrically into two anti-diagonal/main-diagonal regimes, |Good_m| = 2 |Good^{AD}_m|, in which the interior diamond D_m = {(i,j) : 1 \\le i,j \\le m-2, |i-j| \\le m-5} is constant along anti-diagonals and partitioned into strict period-3 constant bands. Boundary-forcing patches isolate three disjoint phases whose central bands decouple completely from the upper-left and lower-right corner triangles T(d,b), yielding the exact closed formula a(n) = 2(2 * 25792 w(m-6) w(m-7) + 876 w(m-5)^2) (m = n+1 \\ge 7), where w(0)=1, w(1)=3, w(2)=w(3)=10, and w(d)=10 w(d-3) for d \\ge 4 via an exact 10-way corner-arc bijection. Combined with constructive symmetry-reduced dynamic programming for a(1),...,a(5), this proves a(n) = 100 a(n-3) for all n > 7 and establishes the conjectured rational generating function. The entire proof is formally verified end-to-end in Lean 4.33.1 + Mathlib (10,286 lines, zero sorry, zero native_decide, strictly standard axioms [propext, Classical.choice, Quot.sound], verification receipt #55739).",
+"authors": [
+"Jon McBee"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00699v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00699v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3277,6 +3502,28 @@
 "announce": "replace",
 "date": "2026-12-07",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00705",
+"title": "Ryser's conjecture when the order divides the group order",
+"abstract": "A difference set in a cyclic group of order $v$, with parameters $(v,k,\\lambda)$, has order $n=k-\\lambda$. Ryser conjectured that $v$ and $n$ are coprime for every cyclic difference set with $1<k<v-1$. We prove that $n$ does not divide $v$. The case $v=4n$ is the circulant Hadamard conjecture, which OpenAI proved in 2026; the theorem also excludes cyclic difference sets with McFarland parameters $(m^2(m+2),m(m+1),m)$ for every $m\\ge2$. If $n$ divides $v$, then $n=m^2$. For odd $m$, each prime $p$ dividing $m$ carries a sign, according as $k\\equiv m$ or $k\\equiv-m$ modulo the $p$-part of $v$, and an alternating product of character values, built on OpenAI's local comparison lemma, forces the signs to agree. They agree only at Menon parameters, which the circulant Hadamard theorem excludes, and at McFarland parameters, where a prime of $m+2$ carries the opposite sign. Turyn's parity argument excludes even $m$. The comparison needs only a cyclic quotient of the group. With Giraudin's theorem on Menon parameters, it gives the conclusion of Lander's conjecture for abelian groups with $n\\mid v$ whose Sylow subgroups at the primes of $n$ are cyclic. In Gordon's La Jolla Difference Set Repository it excludes 60 cyclic parameter sets listed as open, and 417 open cases in noncyclic abelian groups. Theorem 1 and the McFarland corollary are formalized in Lean 4, building on OpenAI's formalization of the circulant Hadamard theorem.",
+"authors": [
+"Jeffery Kline"
+],
+"categories": [
+"math.CO",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00705v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00705v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3905,6 +4152,28 @@
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-06",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00703",
+"title": "THE THREE LAWS OF AI DEGENERATION: THE MATHEMATICS OF HIDDEN INSTABILITIES IN SELF-LEARNING ALGORITHMS",
+"abstract": "Algorithms are increasingly retrained on a world they have changed. We study such self-learning loops in Quantum Data Statistics (QDS) and state three laws. First, self-learning systems degenerate: a generative model retrained on a fraction $\\lambda$ of its own samples at temperature $T$ loses its diversity at $\\lambda_c=T$, as found independently by Khanh and Hoa. Second, stable systems can lose control: long before $\\lambda_c$ an unplanned regime already exists, invisible to every analytic indicator of the current one (local blindness); feedback that is symmetric in amplitudes can only tip, non-reciprocal feedback can oscillate. The danger is measured by a global stress margin, bounded by the distance to a saddle, whose product with the recovery time tends to a constant. With $K$ modes the unplanned regime is born at $\\lambda_s\\simeq e^{H(T)}(K-1)^{-(1-T)}$, $H$ the binary entropy, and the margin falls like $K^{-1/2}$: rich models live next to a monoculture almost from the first synthetic sample. Third, is the loss of control inevitable? Inside this blind window the healthy state is only metastable: sampling noise alone eventually tips it, and the mean lifetime grows exponentially with the fresh data per topic $n=N/K$, $\\ln\\mathbb E\\tau\\simeq n\\,\\Delta\\Phi(\\lambda,T)$, with a computable barrier $\\Delta\\Phi$; only below $\\lambda_s$ is the collapse impossible. Experiments confirm the laws on a 26-state die, on Gaussian mixtures with $6$ and $50$ modes, on a transformer that stays collapsed from $\\lambda=0.20$ with a hundred topics but recovers up to $0.35$ with six, on noisy loops whose lifetimes follow the barrier, and on the pre-trained language model Pythia-70m, which loses its diversity at a synthetic fraction that falls with the number of topics. A recommender with a sequential rule develops fads that distributional monitors never see and tests of the arrow of time detect.",
+"authors": [
+"Pedro Caceres"
+],
+"categories": [
+"cs.AI",
+"stat.TH"
+],
+"link": "https://hexagonmath.org/abs/2612.00703v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00703v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
 "ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
