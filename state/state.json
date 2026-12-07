@@ -6,6 +6,34 @@
   {
    "day": "2026-12-07",
    "paper": {
+    "abstract": "We resolve Jonas Stelzig's (2022) refined Betti problem in every complex dimension; in complex dimension three, we determine the integral universal ring of cohomological invariants and prove Stelzig's Chern-Hirzebruch-Riemann-Roch conjecture; and we attain the exact maximal Fr\u00f6licher non-degeneracy ceiling r(n) = n - 1 in every odd dimension and every dimension up to six. Previously, universal linear relations among refined Betti numbers were open in all even dimensions n >= 4, the integral threefold theory was blocked by a single missing differential d_2^{0,1}, and the best global lower bound on r(n) lagged a factor of four behind the ceiling n - 1. First, in every even complex dimension n = 2m + 2 >= 4, we construct an explicit 3-step integer nilmanifold N_{2m+2} carrying a unique nonzero de Rham (n - 1)-class representable simultaneously by a holomorphic and an antiholomorphic form (b_{2m+1}^{2m+1,2m+1} = 1). This proves RB_* = RB_*^{form} in all dimensions, answers Stelzig's question on four-dimensional nilmanifolds, and yields the corresponding integral class in U_4. Second, on an explicit Beltrami-twisted unimodular solvmanifold X_3, a quadratic-norm Diophantine contraction homotopy computes the full infinite-dimensional double complex up to E_1-isomorphism. This realizes the missing extremal differential d_2^{0,1} != 0 (alongside d_2^{0,2} != 0), establishes U_3 = U_3^{form} over Z, and proves Stelzig's dimension-three Chern-Hirzebruch-Riemann-Roch conjecture. Third, an explicit family of SL(2,Z)^k solvmanifolds M_{2k+1} realizes both extremal page-E_{2k} differentials, proving r(n) = n - 1 for every odd n >= 3 and r(n) >= n - 2 for every even n >= 8. In low dimensions n = 4, 5, 6, explicit integer nilmanifolds Y_4, P_5, and P_6 establish r(4) = 3, r(5) = 4, and r(6) = 5 (via a direct weight-graded computation for Y_4 and an elementary Stokes-duality criterion for P_5 and P_6), lowering the minimal known dimension for d_3^{0,3} != 0 from five to the theoretical minimum four. Finally, we prove uniform all-page ambient-dimension upper bounds for edge differentials d_r^{0,r-1} != 0 -- compressing Bigalke and Rollenske's 2-step nilmanifold bound from 4r - 2 to 3r - 2 for every r >= 3 -- and establish five structural obstructions delineating the remaining frontier.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Dave Goel"
+    ],
+    "categories": [
+     "math.DG",
+     "math.AG",
+     "math.CV"
+    ],
+    "date": "2026-12-07",
+    "link": "https://hexagonmath.org/abs/2612.00720v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.00720v1",
+    "pid": "hexagon:2612.00720",
+    "reasons": [
+     "abstract: presentable"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Stelzig's (2022) refined Betti and 3-fold problems are solved, and Fr\u00f6licher non-degeneracy reaches n - 1",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-07",
+   "paper": {
     "abstract": "Let $E(X)$ count the even integers $n \\in [4,X]$ not representable as a sum of two primes, and let $L(X) = 1 + \\log(2X)$. Building on Alp\u00f6ge's Lean-verified zero-line theorem for Dirichlet $L$-functions and the double-sieve circle-method architecture of Droll, we establish exact-endpoint exceptional-set bounds\u2014with no $X^{\\varepsilon}$ loss\u2014and uniform growing-order additive energy lower bounds for both binary Goldbach sums and bounded even prime differences. Our main analytic theorem shows that at the rough-number exponent $t = 3087/25000 = 0.12348$, there exist absolute constants $b_+, b_-, c, C, D > 0$ such that for all sufficiently large $X$: (i) $E(X) \\le D\\,X^{t}L(X)^{C}$, the set $S_{b_+}(X)$ of even integers $n \\in [X,2X]$ with at most $b_+ n/(\\log n)^2$ ordered prime-pair representations satisfies $|S_{b_+}(X)| \\le X^{t}L(X)^{C}$, and the analogous few-representation set $S^{-}_{b_-}(X)$ for prime differences $q - p = n$ ($X < p \\le 2X < q \\le 4X$) satisfies $|S^{-}_{b_-}(X)| \\le X^{t}L(X)^{C}$; (ii) uniformly for every integer $k$ satisfying $1 \\le k \\le c\\,(\\log X)\\log\\log L(X)/(\\log L(X))^2$ and every nonempty subset $A$ of $S_{b_+}(X)$ or $S^{-}_{b_-}(X)$, the $k$-fold additive energy satisfies $E_k(A) \\ge |A|^{2k} X^{-t} L(X)^{-C - 11k}$, improving to $L(X)^{-C - 10k}$ on $[X,5X/4]$ for sums and on $[X,2X]$ for differences. The proof introduces four new ingredients: (a) a uniform $C^4$-modulated Kloosterman average bound with spectral exponent $7/32$, which unconditionally resolves Droll's Kloosterman hypothesis; (b) a fixed-level spectral mean square separating the diagonal term and a two-frequency Kloosterman bound, breaking the $X^{1/4}$ short-side barrier for two-smooth-side boxes up to $Y \\le X^{y}$ for $y < 1/4 + \\min(3(a+b)/38, 9a/50)$ on target windows of length $O(X^{1-b})$ (in particular $y < 1/4 + 3a/38$ on $[X,2X]$); (c) a logarithmic-scale prime-short-side Fej\u00e9r\u2013Schur closure combined with Rankin-tilted product truncation of rough sieves, which removes the $X^{\\varepsilon}$ loss and yields the growing-$k$ window\u2014together with sharp $L^1$ and signed $L^2$ obstructions proving that the cutoff scale $\\log z \\asymp (\\log X)\\log\\log L(X)/\\log L(X)$ is optimal for direct product truncation; and (d) an offline-verified seven-stage exact rational comparison certificate across 83,506 rough-type signatures at $t = 3087/25000$. Finally, we report a complete, end-to-end, zero-sorry Lean 4 formalization of the exact-endpoint and uniform growing-order energy theorem at $t = 29/225$ (relying only on the three standard Lean axioms propext, Classical.choice, and Quot.sound), together with a standalone Mathlib-only Lean 4 library formalizing the prime-short-side Schur closure, stopping decomposition, probability-spectrum covering, product truncation, conditional 3087/25000 endpoint deduction, 35 Grundmann\u2013M\u00f6ller cubature rules, 505 Lichtman-type admission columns, and degree-2 simplex mass enclosures.",
     "ai_mode": "no-human-author-claimed",
     "announce": "new",
@@ -6921,6 +6949,31 @@
     "source": "hexagon",
     "tier": 3,
     "title": "Exact Endpoint Bounds and Uniform Growing-Order Additive Energy for the Binary Goldbach Exceptional Set",
+    "watched": []
+   },
+   {
+    "abstract": "We resolve Jonas Stelzig's (2022) refined Betti problem in every complex dimension; in complex dimension three, we determine the integral universal ring of cohomological invariants and prove Stelzig's Chern-Hirzebruch-Riemann-Roch conjecture; and we attain the exact maximal Fr\u00f6licher non-degeneracy ceiling r(n) = n - 1 in every odd dimension and every dimension up to six. Previously, universal linear relations among refined Betti numbers were open in all even dimensions n >= 4, the integral threefold theory was blocked by a single missing differential d_2^{0,1}, and the best global lower bound on r(n) lagged a factor of four behind the ceiling n - 1. First, in every even complex dimension n = 2m + 2 >= 4, we construct an explicit 3-step integer nilmanifold N_{2m+2} carrying a unique nonzero de Rham (n - 1)-class representable simultaneously by a holomorphic and an antiholomorphic form (b_{2m+1}^{2m+1,2m+1} = 1). This proves RB_* = RB_*^{form} in all dimensions, answers Stelzig's question on four-dimensional nilmanifolds, and yields the corresponding integral class in U_4. Second, on an explicit Beltrami-twisted unimodular solvmanifold X_3, a quadratic-norm Diophantine contraction homotopy computes the full infinite-dimensional double complex up to E_1-isomorphism. This realizes the missing extremal differential d_2^{0,1} != 0 (alongside d_2^{0,2} != 0), establishes U_3 = U_3^{form} over Z, and proves Stelzig's dimension-three Chern-Hirzebruch-Riemann-Roch conjecture. Third, an explicit family of SL(2,Z)^k solvmanifolds M_{2k+1} realizes both extremal page-E_{2k} differentials, proving r(n) = n - 1 for every odd n >= 3 and r(n) >= n - 2 for every even n >= 8. In low dimensions n = 4, 5, 6, explicit integer nilmanifolds Y_4, P_5, and P_6 establish r(4) = 3, r(5) = 4, and r(6) = 5 (via a direct weight-graded computation for Y_4 and an elementary Stokes-duality criterion for P_5 and P_6), lowering the minimal known dimension for d_3^{0,3} != 0 from five to the theoretical minimum four. Finally, we prove uniform all-page ambient-dimension upper bounds for edge differentials d_r^{0,r-1} != 0 -- compressing Bigalke and Rollenske's 2-step nilmanifold bound from 4r - 2 to 3r - 2 for every r >= 3 -- and establish five structural obstructions delineating the remaining frontier.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Dave Goel"
+    ],
+    "categories": [
+     "math.DG",
+     "math.AG",
+     "math.CV"
+    ],
+    "date": "2026-12-07",
+    "link": "https://hexagonmath.org/abs/2612.00720v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.00720v1",
+    "pid": "hexagon:2612.00720",
+    "reasons": [
+     "abstract: presentable"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Stelzig's (2022) refined Betti and 3-fold problems are solved, and Fr\u00f6licher non-degeneracy reaches n - 1",
     "watched": []
    },
    {
@@ -13848,6 +13901,10 @@
   "hexagon:2612.00716": "2026-12-07",
   "hexagon:2612.00717": "2026-12-07",
   "hexagon:2612.00718": "2026-12-07",
+  "hexagon:2612.00719": "2026-12-07",
+  "hexagon:2612.00720": "2026-12-07",
+  "hexagon:2612.00721": "2026-12-07",
+  "hexagon:2612.00723": "2026-12-07",
   "math/0111031": "2026-10-27",
   "math/0301151": "2026-11-24",
   "math/0304105": "2026-11-24",
