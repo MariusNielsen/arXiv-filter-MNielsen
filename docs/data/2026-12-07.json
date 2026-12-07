@@ -1,6 +1,6 @@
 {
 "day": "2026-12-07",
-"updated": "2026-12-07T17:30:42+00:00",
+"updated": "2026-12-07T20:44:15+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -307,6 +307,33 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00712",
+"title": "A Conditional Derivation of the Need for a Version of Lean That Conserves Partial Mathematical Information in Response to Noise in LLM-Generated Mathematics",
+"abstract": "As large language models (LLMs) accelerate mathematical production, proof validity is only one of the mathematical distinctions that must be conserved. The absence of an explicit functional model of information in first-order mathematics is conjectured to leave systematic blind spots in the assessment of mathematical information. Using the conventional quotient criterion and finite-work contingent planning, we derive conditional requirements for an architecture that reliably assesses partial mathematical information, including information about its own assessment processes. The derivation distinguishes representing a mathematical distinction, acquiring the functionality to recover it, and funding the execution of that functionality. It also distinguishes certified obstruction from a negative verdict on the claim. We propose a version of Lean, retaining its trusted kernel, that explicitly conserves the functional information, assessment scope, originating work budget and unresolved dependencies necessary for recursive assessment. The mathematical requirements are derived relative to an admitted class of targets; a faithful, functionally and energetically closed realization of that class is the implementation target. Nine registered instances of LLM-assisted mathematical assessment motivate and constrain the conjecture; an exact assessment of a proposed record compression demonstrates the recursive use of the conservation criterion. The instances and their mathematical assessment are contained in two appendices.",
+"authors": [
+"Andy E Williams"
+],
+"categories": [
+"math.LO",
+"math.IT",
+"math.OC",
+"cs.AI",
+"cs.CC",
+"cs.LO",
+"cs.MS"
+],
+"link": "https://hexagonmath.org/abs/2612.00712v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00712v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "human",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00634",
 "title": "A gap above the n²/3 bound for maximal orthogonal partial Latin squares",
 "abstract": "For maximal orthogonal partial Latin squares of order $3s$, the known lower bound is $3s^2$. We exclude size $3s^2+1$ when $s$ is at least 2. For $s$ at least 3, every pair of size $3s^2+2$ consists of three full, disjoint orthogonal blocks of orders $s-1$, $s$, and $s+1$; conversely, these blocks attain that size whenever they exist.",
@@ -459,6 +486,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00709",
+"title": "A Unified First-Order ZFC, Constructibility, and Forcing Framework in Lean 4: Three Formalized Independence Results from Erdős's Combinatorial Set Theory",
+"abstract": "We present a self-contained, axiom-free Lean 4 (v4.36.0 / Mathlib v4.36.0) formalization architecture for first-order set theory, Gödel's constructible universe $L$, countable-model set forcing, and measurable-cardinal combinatorics, together with three end-to-end formalized independence theorems from Paul Erdős's combinatorial set theory: (i) Erdős Problem #1127 (unconditional $\\mathsf{ZFC}$ independence): partitioning Euclidean space $\\mathbb{R}^n$ ($n \\ge 1$) into countably many subsets each having all pairwise distances distinct is equivalent to $\\mathsf{CH}$ (Erdős–Kakutani 1943, Davies 1972, Kunen 1987) and hence unconditionally independent of $\\mathsf{ZFC}$ via $L$ and c.c.c. Cohen forcing $\\operatorname{Add}(\\omega, \\omega_2)$. (ii) Erdős Problem #623 (relative independence from $\\operatorname{Con}(\\mathsf{ZFC} + \\mathsf{MC})$): the existence of an infinite free subset for every finitary set mapping $f : [X]^{<\\omega} \\to X$ on a set $X$ of cardinality $\\aleph_\\omega$ fails in $L$ (Koepke 1984) and holds in a Prikry plus Levy-collapse product extension of a model with a measurable cardinal (Koepke 1984, Komjáth 1988). (iii) Erdős Problem #474 (relative independence from $\\operatorname{Con}(\\mathsf{ZFC} + \\mathsf{MC})$): the negative square-bracket partition relation $2^{\\aleph_0} \\not\\to [\\aleph_1]^2_3$ holds under $\\mathsf{CH}$ and hence in $L$ (Erdős 1954, Erdős–Hajnal–Rado 1965), while its negation $2^{\\aleph_0} \\to [\\aleph_1]^2_3$ holds in Shelah's (1988) two-step forcing extension starting from a measurable cardinal. None of these formalizations stops at an object-level equivalence or postulates metamathematical axioms. Each case study establishes (1) the native Mathlib combinatorial or geometric equivalences, (2) the consistency of first-order $\\mathsf{ZFC}$ witnessed by Mathlib's cumulative hierarchy ZFSet.{0} together with exact faithfulness biconditionals $(\\text{ZFSet.\\{0\\}} \\models \\varphi) \\leftrightarrow \\text{NativeStatement}$, and (3) complete two-sided first-order non-provability, non-refutability, and relative consistency. Across the three standalone formalizations ($116$ Lean files totaling $148{,}171$ raw lines of code; $83$ files / $104{,}801$ LOC after whole-module deduplication of the $17$ shared core modules), every flagship theorem compiles under lake --wfail build, passes independent StatementAudit checks ($67$ axiom checks) and fresh transitive kernel replay via leanchecker --fresh, and depends exclusively on Lean's three standard axioms [propext, Classical.choice, Quot.sound]. This paper makes no claim of new mathematical theorems in $\\mathsf{ZFC}$; its contribution is the unified machine-checked formalization architecture and verified end-to-end proofs of these three classical independence results.",
+"authors": [
+"Chucheng Xiang"
+],
+"categories": [
+"math.LO",
+"math.CO",
+"cs.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.00709v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00709v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2404.03142",
 "title": "Affine Demazure Weight Polytopes and Twisted Bruhat Orders",
 "abstract": "For an untwisted affine Kac-Moody Lie algebra $\\mathfrak{g}$ with Cartan and Borel subalgebras $\\mathfrak{h} \\subset \\mathfrak{b} \\subset \\mathfrak{g}$, affine Demazure modules are certain $U(\\mathfrak{b})$-submodules of the irreducible highest-weight representations of $\\mathfrak{g}$. We introduce here the associated affine Demazure weight polytopes, given by the convex hull of the $\\mathfrak{h}$-weights of such a module. Using methods of geometric invariant theory, we determine inequalities which define these polytopes; these inequalities come in three distinct flavors, specified by the standard, opposite, or semi-infinite Bruhat orders. We also give a combinatorial characterization of the vertices of these polytopes lying on an arbitrary face, utilizing the more general class of twisted Bruhat orders.",
@@ -523,6 +573,27 @@
 "announce": "new",
 "date": "2026-12-07",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00715",
+"title": "An additive inequality for the hyperbolic metric",
+"abstract": "Let $H\\subset\\mathbb C$ be a hyperbolic domain and let $D_1,D_2\\subset H$ be simply connected domains. We prove that $$ \\lambda_U(z)+\\lambda_H(z) \\leq \\lambda_{D_1}(z)+\\lambda_{D_2}(z) $$ for every $z\\in D_1\\cap D_2$, where $U$ is the component of $D_1\\cap D_2$ containing $z$ and $\\lambda_G$ denotes the hyperbolic density of $G$. In particular, this resolves a conjecture of He and Tang on the additive inequality for the hyperbolic metric.",
+"authors": [
+"Quanyu Tang"
+],
+"categories": [
+"math.CV"
+],
+"link": "https://hexagonmath.org/abs/2612.00715v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00715v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -633,6 +704,28 @@
 "announce": "new",
 "date": "2026-12-07",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00708",
+"title": "Any counterexample to Letac's dice conjecture has at least eight labels of submaximal probability",
+"abstract": "Letac conjectured that if the sum of two independent dice with finite integer supports is uniform on its support, both dice must be fair. We prove that any counterexample needs at least eight labels whose probability is below the maximum on their own die, improving Yu's lower bound of six (Theorem 1, doi:10.5281/zenodo.24741281). In particular, with five labels on one die and six on the other, uniform sums are possible exactly when all thirty pairs give distinct totals, and then only with fair dice. If one die in a counterexample has just one below-maximum label, the other must have at least eight of its own. The computer-assisted proof allows arbitrarily many labels of maximum probability and arbitrary spacings between labels.",
+"authors": [
+"twinheterodox"
+],
+"categories": [
+"math.PR",
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00708v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00708v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -850,6 +943,28 @@
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-06",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00714",
+"title": "Carl Friedrich Gauss, Collected Works (Werke), Volume I (1863): Disquisitiones Arithmeticae, original Latin text with English and modern German translations",
+"abstract": "Volume I of Carl Friedrich Gauss's collected works (Werke, Göttingen, 1863, edited by Ernst Schering): the Disquisitiones Arithmeticae (Leipzig, 1801) with the volume's additions, numerical tables, notes from Gauss's manuscripts and the editor's remarks. The deposit gives the volume three times, as three parts of one document: the original Latin text, transcribed from the Göttingen digitization (GDZ PPN235993352); an English translation; and a modern German translation. Each part keeps its own title pages and page numbers, and marks in the source record where each page of the 1863 printing begins. The transcription was made by OpenAI Codex, GPT-6 Astra (6.0) at reasoning effort max, which made nearly the whole transcription itself after earlier, less rigorous attempts by other models; the translations by OpenAI Codex, GPT-6.1 Sol at reasoning effort max. They were spot-checked against the scan, without a complete second pass. Gauss's text is in the public domain; the AI-produced transcription, translations and typesetting are dedicated to the public domain under CC0 1.0.",
+"authors": [
+"Floris Alderliefste"
+],
+"categories": [
+"math.HO",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00714v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00714v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
 "ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
@@ -1825,6 +1940,28 @@
 "announce": "new",
 "date": "2026-12-07",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00717",
+"title": "Exclusions for Ding's (1993) Clutter Conjecture: Common-Apex (Ranks 3–8) and Infinite Lehman-Minor Families",
+"abstract": "A clutter is a finite family of pairwise incomparable subsets of a ground set. For an integer $r \\ge 1$, its $r$-cover number $\\tau_r$ is the minimum total multiplicity of a vertex multiset hitting every edge at least $r$ times, with ordinary covering number $\\tau := \\tau_1$. In 1993, Guoli Ding proved that every minor-minimal clutter satisfying $\\tau_2 < 2\\tau$ either contains a degenerate projective plane $J_k$ ($k \\ge 2$) as a minor or has minimum edges and minimum covers obeying Alfred Lehman's square-matrix core identity, and conjectured that the same dichotomy holds for every integer $r \\ge 2$. The conjecture has remained open for every $r \\ge 3$ for over three decades. We establish three structural advances for $r \\ge 3$. First, calling a clutter $r$-ideal if $\\tau_r^{(w)} = r\\tau^{(w)}$ for all nonnegative integer weights $w$ (and ideal if $r$-ideal for all $r \\ge 1$), we prove Ding's unweighted conjecture at rank $r$ is equivalent to characterizing minor-minimal non-$r$-ideal clutters for all $r \\ge 2$. When $\\min|e| = r$ and all proper minors are $r$-ideal, we prove $r\\tau - \\tau_r \\le k - 2$ whenever some edge avoids a $k$-transversal ($k \\ge 2$) of the $r$-edges. We also build an all-$r$ family ($r \\ge 3$) of Lehman-core clutters that are not minimally non-ideal: at $r = 3$, exhaustive computer search confirms its $14$-vertex member is minor-minimal non-$3$-ideal—refuting the strengthening to minimal non-idealness—whereas every $r \\ge 4$ member has a triangle minor. Second, for minor-minimal non-$r$-ideal clutters of minimum edge size $r$ whose $r$-edges share a common apex, we prove universal order and edge-size bounds and rule out all such clutters for $r = 3, 4, 5, 6, 7, 8$. Third, for minor-minimal non-$r$-ideal clutters $\\mathcal{N}$ with $\\min|e| = r$ whose $r$-edges need at least two vertices to cover, we consider proper Lehman minors $\\mathcal{N} \\setminus D / C$ on $m$ vertices with minimum edge size $q \\ge r + 1$ and covering number $s \\ge 2$ (so $m \\ge rs + 1$): at sharp order $m = rs + 1$, we rule out infinite families under pure deletions ($C = \\emptyset$, $r \\ge 3$) and under $(|D|, |C|) \\in \\{(2, 1), (2, 2)\\}$ ($r \\ge 4$), and we establish excess and parity laws when $m > rs + 1$. The main results are verified in Lean.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.CO",
+"math.OC"
+],
+"link": "https://hexagonmath.org/abs/2612.00717v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00717v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3530,6 +3667,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00716",
+"title": "Salvador on almost-bipartite graphs",
+"abstract": "Let $X$ be a set of vertices of a graph $G$ such that $G-X$ is bipartite. We prove that a minimum vertex cover $D$ of $G-X$, together with $X$, is a vertex cover of $G$ with at most $\\tau(G)+|X|$ vertices, that $|D|\\le\\tau(G)$, and hence that the cover $D\\cup X$ has ratio at most $1+|X|/|D|$ and at most $2-\\varepsilon$ whenever $|X|\\le(1-\\varepsilon)\\tau(G)$. These statements are formalized in Lean 4 and checked by the Lean kernel. Salvador version 0.1.7 implements this as the optional certificate strategy $c_0$: it validates $X$, solves the bipartite remainder by the minimum maximal matching, at most eight Hopcroft--Karp phases and K\\H{o}nig's construction, and lets the final ensemble retain any no-larger refinement. This certificate path runs in linear time, since every phase takes $O(n+m)$; the remainder cover is minimum, and the theorems below apply to it, when the last phase finds no augmenting path.",
+"authors": [
+"Frank Vega"
+],
+"categories": [
+"cs.CC",
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.00716v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00716v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00657",
 "title": "Second-Order Point Counts and Near-Equidistance in Maximum-Density Similarity Copies of Compact Sets",
 "abstract": "Given a finite point set in $\\R^d$, maximize the number of points per unit volume over similarity copies of a compact shape that contain at least two points. Tied maximizers may contain different numbers of points. Over all inputs and shapes, the largest possible minimum and maximum counts are both $d+\\ell^2+O(\\ell^{\\frac{3}{2}}\\log\\ell)$, where $\\ell=\\log\\left(\\frac{d}{2}\\right)$. For all sufficiently large $d$, both counts are at most $d+\\ell^2-1+\\frac{4}{\\ell}$. For $d+k$ points with $k\\to\\infty$ and $k=o(d)$, we also show that the smallest possible ratio of the largest to the smallest distance is $1+(1+o(1))\\frac{\\sqrt{k}}{d}$. This explains the term $\\ell^2$. The proof uses spherical caps, a distance matrix bound, an isotropic moment inequality and a grid construction with Hadamard matrices. A prime gap estimate based on the Riemann hypothesis sharpens the remainder. We determine the supremal normalized distance between enclosed points in terms of the maximum count. Its excess over one is asymptotic to $\\frac{\\log d}{d}$, even for convex bodies.",
@@ -3841,6 +4000,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00707",
+"title": "The Blekherman-Lindberg-Shu (2023) conjecture on hook-shaped symmetric hyperbolic polynomials is true",
+"abstract": "We prove the Blekherman-Lindberg-Shu (2023) conjecture on hook-shaped symmetric hyperbolic polynomials and diagonal 0-sum hyperbolicity preservers, previously established only for degrees d <= 4 via diagonal extension. Fix d >= 1 and n >= d, and let e_1 := (1,0,...,0) in R^n. A hook-shaped symmetric polynomial p in n variables with p(1,...,1) != 0 is hyperbolic with respect to (1,...,1) if and only if the single univariate coordinate slice t -> p(e_1 + (t - 1/n)(1,...,1)) has d real roots, at least d - 1 of the same sign. Equivalently, a full-degree diagonal linear map on the hyperplane of 0-sum polynomials preserves real-rootedness if and only if its image of (t-1)^(n-1)(t+n-1) has d real roots, at least d - 1 of the same sign; we also classify degree-losing maps, where requiring d - 1 finite roots fails. The proof is completely computer-free and establishes that, for n = d, every interior hook-shaped hyperbolic hypersurface in RP^(d-1) is smooth away from the zero-sum hyperplane {e_1(y) = 0}, together with a slice-wise positive semidefinite Bezoutian decomposition of the mixed directional derivative Delta_{1,1} p := (D_1 p)^2 - p D_1^2 p. Finally, we prove that in every degree d >= 5 there exist diagonal 0-sum hyperbolicity preservers admitting no linear hyperbolicity-preserving extension at all -- diagonal or non-diagonal -- and we disprove the backward implication of Blekherman, Lindberg, and Shu's companion sum-of-squares conjecture for all d >= 3 and n >= 2.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.AG",
+"math.CO",
+"math.OC"
+],
+"link": "https://hexagonmath.org/abs/2612.00707v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00707v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.06938",
 "title": "The Bogomolov-Gieseker inequality for tame normal surface Deligne-Mumford stacks",
 "abstract": "We prove the Bogomolov-Gieseker inequality for semistable coherent sheaves on tame normal surface Deligne-Mumford stacks. Thus, we generalize Langer's result to tame normal surface Deligne-Mumford stacks, and in particular, we obtain the Bogomolov-Gieseker inequality for normal index-one-cover Deligne-Mumford surfaces and lci-cover Deligne-Mumford surfaces over log canonical surfaces. We give better bounds for the Bogomolov-Gieseker inequality for simple elliptic and cusp singularities of log canonical surfaces. As an application we construct Bridgerland stability conditions on normal surface Deligne-Mumford stacks and a family of Bridgeland stability conditions on a $\\mathbb Q$-Gorenstein family of normal log canonical surfaces.",
@@ -4114,6 +4296,30 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00718",
+"title": "The Nagata–Higman nilpotency index for n = 5 is 15",
+"abstract": "Let $N(n)$ be the least $N$ such that every associative algebra over a field of characteristic $0$ satisfying $x^n=0$ satisfies $x_1x_2\\cdots x_N=0$. Kuzmin proved $N(n)\\ge n(n+1)/2$ and conjectured equality. The conjecture was known for $n\\le 4$; for $n=5$ the best published bounds were $15\\le N(5)\\le 21$. We give a computer-assisted proof that $N(5)=15$; how its computations were verified is stated below. We reduce the statement to the vanishing of $176$ multiplicities $m_\\lambda$, $\\lambda\\vdash 15$, in the multilinear component of the relatively free algebra. Each $m_\\lambda$ is a corank of an integer matrix whose columns are indexed by standard polytabloids; there are up to $292{,}864$ columns. We prove a \"Pieri lift\" theorem (Theorem 6.2): a full-rank test on a space of dimension $D_\\lambda\\le 120$, built from degree-$14$ data, certifies $m_\\lambda=0$. Iterating it from degree $8$ upward, every linear-algebra step has at most a few thousand columns. We report the computational checks in six verification categories (Section 10): producer self-check; separate exact rank check; independent relation reconstruction; complete-chain coverage; independent complete-chain verification; alternative discovery reproduction. At the prime $p=65521$, independent complete-chain verification is reported (complete): a second row evaluator, written from the definitions without reading or calling the original engine, checked the sufficient conditions of Lemma 8.2 on all 463 stored kernels of degrees $8$–$14$ and rebuilt all $176$ degree-$15$ certificates; the original engine with a separate verifier also covers the whole chain (complete). At the prime $p=65519$, only complete-chain coverage by the original engine is reported (complete); no independent reconstruction was done at that prime. Either of the two complete chains at $65521$ suffices for the conclusion (Section 9.5). Alternative pipelines reproduced the result at two further primes, and direct full-rank computations confirm the $109$ partitions in the hook class $k\\le3$. The result is a computer-assisted proof whose trusted base is stated in Section 9.5; it has not been formally verified and has not been reviewed by a human expert.",
+"authors": [
+"Michael Amor Righi"
+],
+"categories": [
+"math.RA",
+"math.CO",
+"math.RT",
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.00718v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00718v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.06729",
 "title": "The number of ones in mesh friezes of type $E_7$",
 "abstract": "We study mesh friezes on the cluster category of Dynkin type $E_7$. For such a frieze $F$ suppose that $\\mathrm{NO}(F)$ is the number of indecomposable objects on which $F$ takes the value $1$. We prove that $\\mathrm{NO}(F)\\in\\{1,3,7\\}$. Along the way we use representation theoretic methods to describe the non-unitary mesh friezes of types $D_6$ and $E_6$.",
@@ -4153,6 +4359,30 @@
 "announce": "new",
 "date": "2026-12-06",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00711",
+"title": "The Space of Grain Boundaries as a Stiefel Manifold: Symmetry Strata, Fundamental Zones and Forced Critical Points",
+"abstract": "A flat grain boundary between two crystals of the same material is specified macroscopically by five parameters: three for the misorientation of the crystals and two for the orientation of the boundary plane. Because of crystal symmetry many descriptions denote the same boundary, so that a boundary property such as excess energy is a function on the five-parameter space taken modulo a finite group of equivalences. In this work, we propose a grain boundary description well suited to exact computations in the full five-dimensional space. A boundary is described by an orthonormal pair of vectors $(m,t)$ in $\\R^4$, a point of the Stiefel manifold $V_2(\\R^4)$; every equivalence acts by $(m,t)\\mapsto(gm,\\epsilon gt)$ with $g\\in\\Or(4)$ and $\\epsilon=\\pm1$; and the octonion distance between grain boundaries introduced by Francis \\emph{et al.}\\ is a function of the Euclidean distance under an equivariant embedding in $\\R^{14}$. The boundaries that share a given symmetry form a \\emph{symmetry stratum} (an orbit type of the group action). We show that the boundaries fixed by a group of equivalences form either the set of orthonormal pairs in a subspace or a product of two spheres, and deduce that symmetry strata have dimension $0$, $1$, $2$, $3$ or $5$, never $4$. We determine all symmetry strata for the $32$ crystallographic point groups by an exhaustive computation in exact arithmetic ($404$ strata in all, $23$ for the cubic class $m\\bar3m$). We classify the boundaries that are completely fixed by their symmetry, apart from planes in a perfect crystal, for every finite centrosymmetric point group: they are the half-period twists, one for each class of rotation axes (among them the coherent twin), and two crossed-axis boundaries for each pair of classes of axes of even order; there are five for $m\\bar3m$ and nine for $6/mmm$ and $4/mmm$. Because no stratum has dimension four, a five-dimensional fundamental zone (a region containing every boundary once), unlike the misorientation fundamental zone, is not bounded by mirror planes: its faces are cuts that are glued together in pairs, and boundaries with symmetry of their own occupy only a part of its surface of dimension at most three. Because the distance is Euclidean in this embedding, fundamental zones of Voronoi type are cut out by linear inequalities. We prove that every scalar property is stationary or has a cusp at each of the completely fixed boundaries, and that the disorientation angle is never differentiable there. Finally we show that the octonion distance, like other distances that compare the two bicrystals grain by grain, is unchanged when both boundaries are twisted about their normals, an operation that is not an equivalence and turns a plane in a perfect crystal into a twist boundary (the $\\{111\\}$ plane into the coherent twin); we give closed-form distances which remove this hidden symmetry.",
+"authors": [
+"Ian Chesser"
+],
+"categories": [
+"math.MP",
+"math.GR",
+"math.MG",
+"cs.CG"
+],
+"link": "https://hexagonmath.org/abs/2612.00711v2",
+"pdf": "https://hexagonmath.org/pdf/2612.00711v2",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
