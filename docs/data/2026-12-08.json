@@ -1,6 +1,6 @@
 {
 "day": "2026-12-08",
-"updated": "2026-12-08T07:05:48+00:00",
+"updated": "2026-12-08T08:04:35+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -122,6 +122,48 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00775",
+"title": "A strict gap above the information bound for binary heap construction",
+"abstract": "How many comparisons are necessary on average to build a binary heap? Counting heaps gives a lower bound of $\\gamma=1.3644364843\\ldots$ comparisons per key. We show that the optimal limiting mean exceeds $\\gamma$ by a positive constant, answering the average-case part of a question of McDiarmid and Reed. The proof allows arbitrary comparison trees, storage and choice of output heap. Near equality in the counting bound would force many comparisons between previously untouched keys. Their winners cannot all be accommodated in a nearly uniform heap at negligible information cost. We first prove strictness without numerical computation. A separate computer-assisted argument gives a gap of at least $0.00449$ comparisons per key, with finite integer checks specified in the paper.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.00775v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00775v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00773",
+"title": "Algebraic independence of $\\log n$ and $n^\\beta$ for almost all integers $n$",
+"abstract": "Let $\\beta$ be an algebraic irrational number. Schanuel's conjecture predicts that $\\log n$ and $n^\\beta$ are algebraically independent for every integer $n\\ge2$. We show that the integers $n\\le X$ for which the two numbers are algebraically dependent number at most a constant times $X\\log\\log X/\\log X$, where the constant does not depend on $\\beta$. More generally, if $1,\\gamma_1,\\ldots,\\gamma_{r-1}$ are algebraic numbers linearly independent over the rationals, then $\\log n,n^{\\gamma_1},\\ldots,n^{\\gamma_{r-1}}$ are algebraically independent for almost all $n$. For several integers and a matrix of algebraic exponents we give a lower bound for the transcendence degree at almost all tuples. The proofs combine theorems of Baker, Waldschmidt and Diaz with an argument on differentials and a count over prime factors. No particular $n$ is settled.",
+"authors": [
+"Haokai Zhang"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00773v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00773v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00767",
 "title": "All Kronecker coefficients are stable plethysm coefficients",
 "abstract": "We study plethysm coefficients in symmetric powers of symmetric powers (plethysm coefficients in the sense of Stanley's Problem 9) and their stable limits. We show that all Kronecker coefficients are such stable plethysm coefficients. The proof combines Nwabuisi's recent result that all Kronecker coefficients are cubic plethysm coefficients with the fixed-degree version of our new result that all plethysm coefficients are stable plethysm coefficients. Our result implies that if one finds a sign-free combinatorial interpretation of the stable plethysm coefficients, then one also gets a sign-free combinatorial interpretation of the Kronecker coefficients. It also readily follows that deciding the positivity of stable plethysm coefficients is NP-hard, and computing them is GapP-complete.",
@@ -187,6 +229,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00782",
+"title": "An Explicit Planar Quartic Polynomial Vector Field with 29 Certified Limit Cycles (H(4) >= 29)",
+"abstract": "We exhibit an explicit, exact dyadic-rational planar quartic polynomial vector field (x' = P(x,y), y' = Q(x,y)) with deg P = deg Q = 4 supporting 29 strictly hyperbolic, minimal-period, pairwise-disjoint finite-amplitude limit cycles arranged in the four-focus configuration E<7, 11, 4, 7> = 29: seven nested alternating limit cycles around an attracting focus E1+ approx (0, +1), seven around a repelling focus E1- approx (0, -1), eleven around a repelling focus C1 approx (+0.3422, 0), and four around a repelling focus C2 approx (-1.6972, 0). This establishes the explicit constructive lower bound H(4) >= 29 for Hilbert's 16th problem, surpassing the standing asymptotic world record H(4) >= 28 (Prohens and Torregrosa, Nonlinearity 2019). Every claim is independently verified across three separate verification engines in public CI (63/63 green jobs): (1) Julia 1.11 + Arblib.jl / FLINT-Arb C rigorous ball arithmetic (512-640 bits, 29/29 cycles + 406/406 disjoint pairs); (2) standalone pure-Python mpmath.iv outward-rounded interval arithmetic (72-165 digits, strict point-endpoint comparisons, 29/29 cycles + 406/406 disjoint pairs, max q = 4.60e-3); and (3) pure-kernel Lean 4.36.0 formalization (4/4 theorems strictly on [propext, Classical.choice, Quot.sound], exact 30/30 Lean-to-JSON dyadic match).",
+"authors": [
+"Ivan Besevic"
+],
+"categories": [
+"math.DS",
+"math.LO",
+"math.NA"
+],
+"link": "https://hexagonmath.org/abs/2612.00782v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00782v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00724",
 "title": "Best approximations by matrix continued fractions",
 "abstract": "Let $V$ be a real linear space of square matrices, defined over $\\mathbb{Q}$, such that every nonzero element of $V$ is invertible and has its inverse in $V$. The determinant defines a norm on $V$, in which we choose nearest integral matrices as partial quotients. Using a height defined by the denominator lattice of a rational matrix, we prove that all convergents are defined and are best approximations of the first kind if and only if they are all defined and are best approximations of the second kind. Precisely seven quadratic lattice types occur, of dimension at most four. For this classification it suffices to require that the convergent formed from the first two partial quotients of each nonintegral rational matrix be defined and be a best approximation of the first kind. In all seven cases rational expansions are finite and infinite expansions converge. The classification includes the Gaussian and Eisenstein algorithms and yields best approximation theorems in dimensions three and four. We also obtain a Legendre-type criterion and bounds for the degree of the field generated by the entries of a matrix with an eventually periodic expansion.",
@@ -201,6 +266,27 @@
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-07",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00774",
+"title": "Building binary heaps with fewer comparisons on average",
+"abstract": "McDiarmid and Reed conjectured that their algorithm minimizes the expected number of comparisons needed to build a binary heap. On a uniform permutation of distinct keys we reduce the limiting mean from $1.5212879032\\ldots$ to $1.5196098790\\ldots$ comparisons per key. We test the incoming key against one leaf before deciding whether to compare the two leaves. An insertion high on the search path can then leave two leaves unordered. We charge the lost information at the first later visit to that pair. Changing only merges of 63 keys already saves at least $1/2604$ comparisons per key in the limit. A recurrence for the first visit gives the sharper constant and determines the optimal schedule among policies choosing between the two merge rules.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.00774v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00774v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
 "ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
@@ -335,6 +421,28 @@
 "announce": "new",
 "date": "2026-12-08",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00777",
+"title": "Convolution Roots and Excess Sign Changes of the Quicksort Density",
+"abstract": "The limiting law of the centered Quicksort comparison count divided by the input size has no convolution root of any integer order greater than one. If $s_n$ counts sign changes of the $n$th derivative of its density, then $s_{11}\\ge13$ and $s_n-n\\to\\infty$. We give explicit integer witnesses and rational error bounds for the two finite tests. Divergence follows separately from a classification. Among positive real analytic Schwartz densities with all exponential moments, precisely the polynomial multiples of Gaussian densities have bounded excess. The eventual excess then equals the degree of the polynomial.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"math.PR",
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.00777v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00777v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -579,6 +687,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00778",
+"title": "Minimum moves and rare low-cost heaps in heapsort",
+"abstract": "How little work can heapsort do after the heap has been built? Count one move for each edge from the root to the final position of the displaced key in a deletion. We show that the minimum total on $n$ distinct keys is $\\tfrac12 n\\lg n+\\tfrac12 n\\lg\\lg n+O(n\\lg\\lg\\lg n)$, with binary logarithms. The lower bound has only linear error. This determines the second term for both the best comparison count of ordinary heapsort and the worst comparison count of bottom-up heapsort with linear upward search. For a uniformly random heap, the probability of at most $(1-\\varepsilon)n\\lg n$ moves is $2^{-2\\varepsilon n\\lg n+O_\\varepsilon(n\\lg\\lg n)}$ for each fixed $0<\\varepsilon<1/2$. We obtain the factor two by counting restrictions on the locations of deep moves forced by nearby shallow moves.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.00778v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00778v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00736",
 "title": "Music in Numbers: The Complete Mathematical and Scientific Biography of Srinivasa Ramanujan (1887–1920), Edition 2",
 "abstract": "We present the reconciled Edition 2 of Music in Numbers: The Complete Mathematical and Scientific Biography of Srinivasa Ramanujan (1887–1920), spanning all thirty-seven published papers (P01–P37) bracketed by the Kumbakonam notebooks and 1913 Hardy letters (P00) and the 12 January 1920 Deathbed Letter and Lost Notebook (P38)—thirty-nine audited capsules in total. Following an audit-forward editorial discipline, we separate primary historical discoveries from post-1920 mathematical lifts, preserve and quarantine all five historical errata (ERR-RAM-01–ERR-RAM-05) alongside frontier Euler sum-of-powers counterexamples, and seal five classical unsolved problems—the Riemann Hypothesis, irrationality of Catalan's constant G, Lehmer's conjecture on tau(n), irrationality of gamma, and open mock-theta/black-hole entropy conjectures—inside a hermetic open boundary. Every core arithmetic identity and historical erratum is independently re-derived and machine-checked inside Morpheus across Python 3.12, zero-crate Rust Edition 2024, freestanding C++20, zero-Mathlib Lean 4.36.0 (15 theorems, zero sorryAx, zero Lean.ofReduceBool), and the native Morpheus .mph LCF kernel (16 certificates), while preserving the verbatim Edition 2 cleanroom intake and transparently distinguishing Morpheus-verified theorems from upstream Edition 2 systems and acoustic benchmarks.",
@@ -641,6 +770,27 @@
 "announce": "new",
 "date": "2026-12-08",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00779",
+"title": "Nonattainment of the Optimal Two-Chain Shellsort Coefficient",
+"abstract": "Pang Wei expressed the optimal leading coefficient for Shellsort on a uniform interleaving of two sorted chains as an infimum over finite blocks of odd gaps. We prove that every such block admits a strict improvement. Repetition preserves the coefficient and amplifies the difference between the endpoint cost and the mean cost. Depending on the sign of this difference, removing or adding the two outermost residues lowers the coefficient. We also give a four-gap block with coefficient approximately $0.47412879$ for natural logarithms.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.00779v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00779v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -821,6 +971,49 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00746v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00746v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00780",
+"title": "Sharp Coefficients for Shellsort with Exceptional Gaps",
+"abstract": "For Shellsort with an eventually periodic set of permitted gaps, suppose the period and the allowed residues have greatest common divisor $d>1$. Only finitely many permitted gaps fail to be multiples of $d$. Yu gave an attainable leading coefficient for each choice of these exceptional gaps. We prove a matching lower bound for every table making that choice, even when the exceptions occur among the other passes and the preceding chains are far from sorted. The proof uses stochastic ordering of the output at successive positions of a chain. A separate comparison count shows that the remainder after the leading term of order $n^{3/2}$ has order $n\\log n$.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.00780v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00780v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00776",
+"title": "Sharp Left-Tail Bounds for the Limiting Quicksort Distribution",
+"abstract": "Let $F$ and $f$ be the distribution function and density of the limiting Quicksort comparison count after centering and division by the input size. We prove that $\\log(-\\log F(-x))=x/b+O(1)$, where $b=2-1/\\log 2$. The same bound holds for $f(-x)$ and the tail suprema of all fixed derivatives, resolving a question of Fill and Hung. The proof assigns a different tolerance to each nearly balanced split. Stopping the recursion when the weights become small gives eventual positivity of every fixed density derivative on the left. We also identify a common continuous periodic correction on the double logarithmic scale and obtain pointwise ratios between successive derivatives. Whether the correction is constant remains open.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"math.PR",
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.00776v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00776v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-08",
@@ -1020,6 +1213,27 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00731v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00731v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00781",
+"title": "The Optimal Average Cost of Three-Pass Shellsort",
+"abstract": "We minimize the expected number of key comparisons in three-pass Shellsort over decreasing gap tables on a uniform random permutation. The minimum is $(K_*+o(1))n^{3/2}$, where a one-variable variational formula gives $K_*$ and numerical integration suggests $K_*\\approx0.60827$. Every optimal table eventually has coprime gaps of orders $n^{1/2}$ and $n^{1/4}$. We also prove the $O(g^3h^{3/2})$ remainder conjectured by Janson and Knuth for the mean inversion count after two coprime passes. At the optimal scales the error can be of leading order. We evaluate the resulting correction through the conditional variance of a sum of independent indicators.",
+"authors": [
+"Christopher D. Long"
+],
+"categories": [
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.00781v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00781v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-08",
