@@ -1,6 +1,6 @@
 {
 "day": "2026-12-08",
-"updated": "2026-12-08T05:04:44+00:00",
+"updated": "2026-12-08T06:04:25+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -55,6 +55,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00761",
+"title": "A 2-Adic Push-Up Linear-Programming Dual and an Improved Upper Bound for Erdos's Least-Common-Multiple Problem",
+"abstract": "Let rho(n) be the maximum of sum_{a in A} 1/a over subsets A of {1, ..., n} with lcm(a, b) > n for all distinct a, b in A (Erdos Problem #542). Schinzel and Szekeres (1959) proved that rho(n) <= 31/30 for all n, with equality at n = 5, and that liminf rho(n) >= 1. Chen (1996) proved rho(n) < 4699/4620 for all n > 172,509 and limsup rho(n) <= 1.0170166. For an admissible A, the sets of positive multiples of its elements are pairwise disjoint throughout [1,n]. We construct a linear-programming dual supported on (floor(n/2), n] whose weights depend on both relative size and capped 2-adic valuation on an 8 x 24 grid. Period-128 Abel summation, an O(B) integer verifier for 437 <= floor(n/a) < 1906, and adaptive bisection for small quotients give rho(n) < 1007883/1000000 + 15/n + 320/n^2 for n >= 48. Thus rho(n) < 1.016 for n >= 2,000, rho(n) < 1.008 for n >= 150,000, and rho(n) < 1.0079 for n >= 1,000,000. Since 1.016 < 4699/4620, Chen's finite-n inequality holds starting at 2,000 instead of 172,510, a threshold ratio of about 86. The formula gives limsup rho(n) <= 1.007883, reducing the excess in Chen's limsup bound by a factor greater than 2.15. The three numerical threshold bounds and the resulting eventual bound rho(n) < 1.0079 are kernel-verified in Lean 4.33.1.",
+"authors": [
+"Sai Smaran S B"
+],
+"categories": [
+"math.NT",
+"math.CO",
+"math.OC"
+],
+"link": "https://hexagonmath.org/abs/2612.00761v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00761v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00758",
 "title": "A lower bound beyond the single-coordinate ceiling for the union-closed sets conjecture",
 "abstract": "We prove that every union-closed family of at least two finite sets has an element contained in at least $0.38318$ of its members. The constant exceeds $1-h(1/\\sqrt2)/\\sqrt2\\approx0.383099$, where $h$ is the binary entropy function; Moffat showed this value to be the limit of every single-coordinate entropy certificate whose coupling classes contain product laws. (Larger constants have since been announced in unrefereed preprints; the proof here does not depend on them.) The argument combines Gilmer's entropy method with a weighted conditional-entropy inequality applied to the conditional fibres of the family, a threshold-greedy choice of high-entropy coordinates, and a linear system indexed by the number $N$ of such coordinates, which we show is infeasible for every $N$ by explicit dual certificates. The proof reduces to finitely many explicit inequalities, which are verified by interval arithmetic. The whole argument has in addition been checked in the Lean proof assistant.",
@@ -68,6 +91,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00758v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00758v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00767",
+"title": "All Kronecker coefficients are stable plethysm coefficients",
+"abstract": "We study plethysm coefficients in symmetric powers of symmetric powers (plethysm coefficients in the sense of Stanley's Problem 9) and their stable limits. We show that all Kronecker coefficients are such stable plethysm coefficients. The proof combines Nwabuisi's recent result that all Kronecker coefficients are cubic plethysm coefficients with the fixed-degree version of our new result that all plethysm coefficients are stable plethysm coefficients. Our result implies that if one finds a sign-free combinatorial interpretation of the stable plethysm coefficients, then one also gets a sign-free combinatorial interpretation of the Kronecker coefficients. It also readily follows that deciding the positivity of stable plethysm coefficients is NP-hard, and computing them is GapP-complete.",
+"authors": [
+"Christian Ikenmeyer"
+],
+"categories": [
+"math.RT",
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00767v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00767v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-08",
@@ -136,6 +181,27 @@
 "announce": "new",
 "date": "2026-12-07",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00765",
+"title": "Capacity of the bands of line counts of point sets with a long line",
+"abstract": "We study the possible numbers of lines determined by a finite set of real points with a distinguished line containing exactly $m$ points and $j\\ge3$ points outside it. Building on results of Kelly–Moser and Salamon–Erdős, we prove that every admissible line-count value in the corresponding band is attained whenever $m\\ge2j-3$, improving the previous sufficient condition $m\\ge\\binom{j}{2}$. We also prove that the lowest value in the band occurs if and only if $m\\ge j$. For $j\\le5$, we determine the exact threshold for attaining the full band to be $m=j$; for $j=6$, we narrow it to either $6$ or $7$. The constructions use regular polygons and projective transformations, while finite searches and numerical checks support the small-case results.",
+"authors": [
+"Mark Kim"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00765v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00765v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "human",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -449,6 +515,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00764",
+"title": "Locally symmetric fake quadric fourfolds",
+"abstract": "We construct the first locally symmetric fake quadric fourfolds, three pairwise nonbiholomorphic compact quotients of the bounded symmetric domain of $\\mathrm{SU}(2,2)$. Each has Euler characteristic six, the least possible for a smooth compact quotient of the domain. The construction uses two unitary involutions on one division algebra over $\\mathbb{Q}(\\sqrt{-7})$. Their integral cohomology rings modulo torsion are isomorphic to that of the smooth quadric $Q^4$. Two of the fourfolds share a connected étale double cover. Each of these two fourfolds contains five totally geodesic fake quadric surfaces meeting pairwise transversely at the same two points. A single arrangement on the cover maps isomorphically onto the two arrangements, giving a common étale neighborhood and isomorphic formal completions. The third fourfold contains two such surfaces meeting transversely at two points. We compute the automorphism groups, construct models over $\\mathbb{Q}$ with good reduction at $5$, and determine the Galois action on the primitive middle class.",
+"authors": [
+"Nuno Filipe Cardoso"
+],
+"categories": [
+"math.AG",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00764v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00764v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00736",
 "title": "Music in Numbers: The Complete Mathematical and Scientific Biography of Srinivasa Ramanujan (1887–1920), Edition 2",
 "abstract": "We present the reconciled Edition 2 of Music in Numbers: The Complete Mathematical and Scientific Biography of Srinivasa Ramanujan (1887–1920), spanning all thirty-seven published papers (P01–P37) bracketed by the Kumbakonam notebooks and 1913 Hardy letters (P00) and the 12 January 1920 Deathbed Letter and Lost Notebook (P38)—thirty-nine audited capsules in total. Following an audit-forward editorial discipline, we separate primary historical discoveries from post-1920 mathematical lifts, preserve and quarantine all five historical errata (ERR-RAM-01–ERR-RAM-05) alongside frontier Euler sum-of-powers counterexamples, and seal five classical unsolved problems—the Riemann Hypothesis, irrationality of Catalan's constant G, Lehmer's conjecture on tau(n), irrationality of gamma, and open mock-theta/black-hole entropy conjectures—inside a hermetic open boundary. Every core arithmetic identity and historical erratum is independently re-derived and machine-checked inside Morpheus across Python 3.12, zero-crate Rust Edition 2024, freestanding C++20, zero-Mathlib Lean 4.36.0 (15 theorems, zero sorryAx, zero Lean.ofReduceBool), and the native Morpheus .mph LCF kernel (16 certificates), while preserving the verbatim Edition 2 cleanroom intake and transparently distinguishing Morpheus-verified theorems from upstream Edition 2 systems and acoustic benchmarks.",
@@ -698,6 +786,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00762",
+"title": "Sign alternation and ratio limits of Kimberling's reciprocal floor series",
+"abstract": "Let $c_n(r)$ be the coefficients of the reciprocal of the generating function of $\\lfloor(n+1)r\\rfloor$. For $r=M+\\alpha$ with integer part $M$, the fractional parts that give strict sign alternation for infinitely many $M$ are exactly $1/4$ and $1-1/(2k)$, $k\\ge1$. The closures of the admissible sets approach these points and their accumulation point $1$ at sharp Hausdorff order $M^{-1}$. For $5/2\\le r<8/3$ we give the complete interval classification, which has infinitely many components. For every rational $r\\ge1$ we give a terminating sign test using a factorization property of the periodic jump polynomial. Finite sign certificates also suffice for irrational slopes with infinitely many lower approximants of error less than the inverse sixth power of their denominator. For every real $r\\ge1$ we characterize convergence of successive coefficient ratios by the nearest zeros of the original series. A continued-fraction argument excludes a ratio limit in the absence of an interior zero. The criterion is decidable by real algebraic root isolation at rational slopes. At $r=M+1/q$ an even $q$ gives a negative algebraic limit, whereas an odd $q\\ge3$ gives every real number as a subsequential limit.",
+"authors": [
+"WENTAO TAN"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00762v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00762v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00748",
 "title": "Sublinear Long-Context Prefill via Hyperbolic Non-Positional Block Indexing and Three-Way Coupled Gated Residual Absorption",
 "abstract": "Even with 2- to 4-bit compressed weights and Key-Value (KV) caches, dense attention at $64\\text{K}$-$256\\text{K}$ tokens remains bounded by $O(T^2)$ prefill work and $O(T)$ per-step memory traffic. On a $32\\text{ GB}$ Apple M1 Max workstation ($3$-run average), dense 2-bit execution of a 27B hybrid model with an uncompressed FP16 KV cache drops in memory from $123\\text{ tok/s}$ tail prefill and $19.5\\text{ tok/s}$ decode at $4\\text{K}$ to $36\\text{ tok/s}$ tail prefill and $5.2\\text{ tok/s}$ decode at $128\\text{K}$, and exceeds $32\\text{ GB}$ physical RAM by $256\\text{K}$. Meanwhile, page-level sparse KV indices using coordinate-wise L1 bounding boxes (min/max) or 3-pole triads inflate distractor block norms, lowering active retrieval-head recall on live 27B 2-hop retrieval ($8\\text{K}$ with $25$ distractors) to $65.4\\%$ ($34/52$ heads) and $46.2\\%$ ($24/52$ heads). We study three coupled mechanisms requiring zero reconversion of existing 4-bit spherical containers at runtime: (1) a Hyperbolic Einstein-Klein Block Index ($m_H$) in the position-invariant NoPE subspace ($d_{\\text{NoPE}}=192$, sub-horizon radius $\\eta = 24/25 = 0.96$, exact Lorentz boost $\\gamma_{\\max}=25/7$), satisfying strict convex-hull containment ($\\|m_H\\|_2 \\le \\max_t \\|k_t\\|_2$, $0/200$ distractor inflations vs. $200/200$ for L1 boxes) and reaching $52/52$ ($100.0\\%$) active head recall ($\\text{KLD}=0.000695$) at $384\\text{ B/block}$; (2) Sublinear $O(T_p \\cdot B)$ Chunked Prefill with the Modular Tail Guard $T_p - c_1 < 64$ ($0/37{,}377 = 0.0\\%$ tail-window leaks across $T_p \\in [64, 37{,}440]$ vs. $9{,}198/37{,}377 = 24.61\\%$ for naive $c_1 = T_p$) and shared $O(B)$ MTP draft routing, sustaining $107$-$110\\text{ tok/s}$ prefill ($16.5$-$20.9\\text{ tok/s}$ decode, $19.8\\text{ GB}$ RAM) in Python/MLX and $93.1$-$107.6\\text{ tok/s}$ prefill ($15.7$-$25.2\\text{ tok/s}$ median, $22.4\\text{ tok/s}$ at $128\\text{K}$, $3\\times$ average, $20.41\\text{ GiB}$ Metal, $0\\text{ B}$ net swap) in Pure Julia + Metal up to $256\\text{K}$; and (3) Three-Way Coupled Gated Residual Absorption ($\\Delta W_{\\text{down}}$) with signed Walsh-3 Parity ($\\chi_{111}$), lowering 32-layer OOD KLD by $19.4\\%$ at $0$ extra bytes ($28.7\\%$ total and $35.9\\%$ cross-lingual OOD KLD with $\\chi_{111}$-guided $+10\\%$ 8-bit allocation) and 27B L56 peak OOD error by $24.7\\%$. Finally, on adversarial 5-needle + overwrite + distractor retrieval at $65\\text{K}$ and $229\\text{K}$, upgrading group-shared 1-pole $\\text{Top-}16$ ($4/5$) to 2-Pole 32-Token $m_H$ with Fair Round-Robin $\\text{Top-}64$ (CAT(0) v2) achieves $5/5$ ($100\\%$) accuracy at both $65\\text{K}$ and $229\\text{K}$, whereas L1 min/max bounding boxes under the identical $\\text{Top-}64$ budget score $0/5$.",
@@ -754,6 +863,27 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00741v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00741v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "human",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00766",
+"title": "The Hailstone Effect of Mersenne Numbers",
+"abstract": "Under the 3x+1 iteration, we find that Mersenne numbers of the form 2^n−1 quickly enter a hailstone descent channel after algebraic manipulation.",
+"authors": [
+"zoushanzhong zou"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00766v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00766v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-08",
@@ -823,6 +953,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00754v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00754v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00763",
+"title": "Unitary group integrals via Gaussian conditioning",
+"abstract": "We show that the polynomial integrals over the first $p$ rows of $U_N$ can be written as integrals over the Lagrange multipliers of the orthogonality conditions, the columns contributing independently, via Wick moments, for a covariance which is not Hermitian in general. At $p=2$ this gives a one-variable formula, and the $2\\times2$ integrals as balanced hypergeometric series. We then study the integrals of $\\prod_{ij}|u_{ij}|^{2k}$ with $k\\to\\infty$, whose maximum points are the partial complex Hadamard matrices. For $p$ rows, with $N$ big, the asymptotics are governed by the random walk of the phases, the constant being an explicit multiple of the density at $0$ of this walk. In the square case the power of $k$ defines an analytic dimension of the complex Hadamard manifold, lying between its dimension and its defect, which depends on the arithmetic of $N$, and which detects the real Hadamard matrices, and the conference matrices. We compare it with an algebraic counterpart, coming from the deformation theory of the complex Hadamard matrices.",
+"authors": [
+"Teo Banica"
+],
+"categories": [
+"math.PR",
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00763v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00763v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-08",
