@@ -1,6 +1,6 @@
 {
 "day": "2026-12-08",
-"updated": "2026-12-08T17:09:19+00:00",
+"updated": "2026-12-08T19:29:22+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -957,6 +957,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00824",
+"title": "A Complete Integer Polynomial Parametrization of the Four-Cube Equation",
+"abstract": "We give a single explicit polynomial parametrization with integer coefficients and eleven unrestricted integer parameters. It returns four coordinates at once. Keeping the first coordinate fixed and using the three cyclic orders of the last three coordinates gives every ordered integer solution of the four-cube equation. Evaluation requires neither divisibility tests nor division by a common factor. Given any ordered solution, the proof recovers a parameter tuple and an output order that reproduce it coordinate by coordinate. If each output order is fixed in advance, at least three polynomial maps are necessary for complete coverage. This gives an affirmative answer to Example 11 in Vaserstein (2010).",
+"authors": [
+"Wang Mite"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00824v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00824v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00786",
 "title": "A Conditional Proof of Beal's Conjecture, with Geometric and Arithmetic Reductions",
 "abstract": "We prove Beal's conjecture under the explicit hypothesis $c\\le3300\\operatorname{rad}(abc)^{9/7}$ for coprime positive integers $a+b=c$. The proof combines published signature exclusions with an exact reduction to 2548 signatures and a complete finite search of 1464290732 base pairs. More precisely, any primitive Beal counterexample must strictly violate this radical bound. We then develop geometric and arithmetic reductions aimed at removing the hypothesis. For the actual primitive factor of a four-point cyclic Jacobian we prove $h_F(A)/\\dim A\\ge H/48-4\\log(4N)$, uniformly in the reduced exponents. Published logarithmic estimates yield effective finiteness in explicit ranges of the varying prime support, and a joint multiplicity argument gives the radical constant $\\Gamma=0.558068\\ldots$. Six marked CM elliptic curves admit a common untwisting extension of degree dividing $144$ over $\\mathbb Q(\\zeta_{12})$; their first-level class-group obstructions control the full valuation mass outside a precisely defined exceptional set. Mixed Hodge signatures impose growing coefficient-field requirements on a possible descent. Each result is placed in a route from a hypothetical Beal counterexample to a height bound or contradiction. We state the remaining upper-height, exceptional-support and finite exclusion obligations explicitly. The displayed radical hypothesis remains unproved, so the unconditional Beal problem remains open in this work.",
@@ -1522,6 +1543,34 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00828",
+"title": "An Icremental Square-Based Algorithm for Integer Prime Factorisation",
+"abstract": "This paper presents a mathematical reconstruction of an integer factorisation algorithm originally developed and implemented in C++ by Palle Mathiasen on 4 May 1997. The algorithm uses an incremental search based on the difference-of-squares identity: n = r² − z² = (r − z)(r + z) The paper reconstructs the mathematical reasoning behind the original implementation, including its incremental square calculation, factor recovery, search bound and recursive decomposition. The original C++ source code is reproduced in the appendix. The mathematical exposition was reconstructed with AI assistance by analysing the original source code. This work is presented as a preliminary mathematical study. Its relationship to established factorisation methods, numerical limitations and computational performance require further independent examination.",
+"authors": [
+"Palle Mathiasen"
+],
+"categories": [
+"math.NT",
+"math.GM",
+"math.IT",
+"cs.AI",
+"cs.DM",
+"cs.GT",
+"cs.IT",
+"cs.MS"
+],
+"link": "https://hexagonmath.org/abs/2612.00828v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00828v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2505.17401",
 "title": "An involution for Hecke algebras",
 "abstract": "We study induction-restriction duality for affine Hecke algebras and for the endomorphism algebras of finite Harish-Chandra series. Following Kato, we prove the affine involution formula for nonzero unequal parameters by computing the homology of the induction-restriction complex. For a Harish-Chandra series of a finite reductive group, we give a direct geometric realization of Howlett-Lehrer's character duality formula by an involution of its endomorphism algebra. We construct an explicit relative face complex and compute the action on its top homology, including the contribution of the complement of the reflection subgroup. We give detailed examples for $\\mathrm{SL}_4(q)$ and $\\mathrm{Sp}_4(q)$. For reductive $p$-adic groups, we compare parabolic induction and Jacquet restriction with change of scalars along the embeddings attached to opposite parabolics. In the split Iwahori-spherical block, this comparison recovers the known identification of Aubert-Zelevinsky duality with the affine involution and the preservation of unitarity up to sign.",
@@ -1586,6 +1635,28 @@
 "announce": "replace",
 "date": "2026-12-08",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00830",
+"title": "Arity-Four Leibniz Monoidal Categories: Models, Coherence, and Degree-Three Quotient Computations",
+"abstract": "We study arity-four Jacobiator-truncated Leibniz monoidal categories, a subtraction-free vertical categorification of Leibniz monoids. It occurs in three types, Type I, Type II, and Type III, corresponding respectively to the three equivalent formulations: the positive Loday--Leibniz identity, the adjoint commutator identity, and the factorization of the adjoint map through derivations. They impose progressively stronger arity-four coherence on the Jacobiator. We make four contributions. First, a strict Type I counterexample shows that arity-four Jacobiator coherence does not imply all-arity coherence; the obstruction already appears between arities four and five. Second, applying the standard 2-term Leibniz L-infinity coherence theorem, we prove that a skeletal linear Type III model with normalized k-multilinear 3-cochain omega satisfying $d^3$ omega $=0$ is fully coherent in every arity: it is a 2-term Leibniz L-infinity algebra with only $l_3$ as higher operation, and $d^3$ omega $=0$ as the only higher coherence condition. Third, strictification to a semistrict model with identity symmetry is impossible in general; the underlying symmetric monoidal category strictifies to a permutative category with possibly nontrivial symmetry, while strictification of the bracket distributors and Jacobiator remains open. Fourth, for fixed skeletal data $(M,A,r,l)$ we compute the positive quotient $Q^3_{pos}=Z^3_{pos}/B^3_{pos}$, identify $P$ with the Loday--Pirashvili differential $d^3$ as a formula, and compare its tri-additive subquotient with $HL^3$. Explicit nonzero-bracket and mixed bracket--operator computations give dim $Q^3_{pos}=240$ and 85, against dim $H^3_{add}=1$. The general nonlinear Type III case, the non-normalized groupoid, and the non-skeletal case remain open.",
+"authors": [
+"Yuri Ximenes Lecca",
+"Willian Goulart Gomes Velasco"
+],
+"categories": [
+"math.CT"
+],
+"link": "https://hexagonmath.org/abs/2612.00830v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00830v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "human",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1876,6 +1947,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00729v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00729v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00826",
+"title": "Carl Friedrich Gauss, Collected Works (Werke), Volume III (1866): Analysis, original Latin and German text with English and modern German translations",
+"abstract": "Volume III of Carl Friedrich Gauss's collected works (Werke, Göttingen, 1866, edited by Ernst Schering): Gauss's writings on analysis: the doctoral dissertation and his later proofs of the fundamental theorem of algebra, the Disquisitiones generales circa seriem infinitam and its continuation, the papers on approximate integration, on the attraction of a planetary orbit and on algebraic equations, and the manuscript papers on interpolation, the arithmetic-geometric mean and the lemniscatic and elliptic functions, with the editor's remarks. The deposit gives the volume three times, as three parts of one document: the original Latin and German text, transcribed from the Göttingen digitization (GDZ PPN235999628); an English translation; and a modern German translation. Each part keeps its own title pages and page numbers, and marks in the source record where each page of the scan begins. The transcription was made by OpenAI Codex, GPT-6 Astra (6.0) at reasoning effort max, the translations by OpenAI Codex, GPT-6.1 Sol at reasoning effort max; they were spot-checked against the scan, without a complete second pass. Gauss's text and the editorial matter are in the public domain; the AI-produced transcription, translations and typesetting are dedicated to the public domain under CC0 1.0.",
+"authors": [
+"Floris Alderliefste"
+],
+"categories": [
+"math.HO",
+"math.CA"
+],
+"link": "https://hexagonmath.org/abs/2612.00826v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00826v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-08",
@@ -2647,6 +2740,30 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00833",
+"title": "Explicit Polynomial Bounds for Linear Programming and Maximum-Norm Fixed Points",
+"abstract": "Strongly polynomial linear programming and polynomial-time computation of fixed points of maximum-norm contractions connect numerical optimization to several longstanding questions in game solving. OpenAI's November 2026 framework establishes both results without specifying the degrees of the resulting polynomials. For linear programming, a direct accounting of the price search with OpenAI's parameters gives a polynomial upper bound of degree in the hundreds. By refining the search and its implementation, we obtain a bound of $O((m+1)^{60.71}+(m+n+2)^9)$ charged operations for $m$ inequalities and $n$ variables, with exact optimality, unboundedness, or infeasibility certificates and polynomial rational heights. For a maximum-norm contraction in dimension $d$, with gap at least $2^{-b}$ and requested location error $2^{-k}$, let $L=2+b+k+\\lceil\\log_2(d+2)\\rceil$. We obtain external bit work $O(\\min\\{d^{29.67}L^{27.88},\\ L(d+L)^{39.967}\\})$, including oracle communication. The map's evaluation work is additional. For polylogarithmic $L$, the dimension exponent is $29.67$ up to logarithmic factors. For $L=\\Theta(d)$, the total degree is $40.967$. The common construction uses relative integer guesses, small finite markets, and recursion schedules that place larger expert descriptions at shallower depths. For linear programming, anisotropic sign compression and exact certificate recovery close the strongly polynomial accounting. For fixed points, state-dependent bounds on the weight transferred at a pivot determine how much price history to retain. Sharing trials across arities improves the total degree, while restarting between selected runs improves the dimension exponent. We also explain the polynomial consequences for simple stochastic, mean-payoff, and parity games, and the related problems identified by Soleymani and Farina.",
+"authors": [
+"Mohammad Hajiaghayi",
+"Danny Mittal"
+],
+"categories": [
+"math.OC",
+"cs.DS",
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.00833v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00833v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.10601",
 "title": "Extended stable categories: an application to indecomposable-finiteness of extended module categories of selfinjective algebras",
 "abstract": "We study extended stable categories of Frobenius abelian categories, which generalize the ordinary stable category, and apply them to the representation theory of selfinjective algebras. We realize them as stable quotients of extended module categories with relative Frobenius extriangulated structures, and show that their triangle equivalence classes depend only on the number of degrees in which cohomology is allowed to be nonzero. We establish a semiorthogonal decomposition of them into copies of the ordinary stable category and lift tilting objects of ordinary stable categories to ones of extended stable categories. In particular, we obtain an extended version of Happel's equivalence for repetitive algebras. We also develop extriangulated covering methods that preserve Auslander--Reiten components and apply them to push-down functors. As an application, for each integer $m\\geq2$, we classify the finite-dimensional selfinjective algebras over an algebraically closed field whose $m$-extended module categories have finitely many isoclasses of indecomposable objects.",
@@ -2953,6 +3070,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00832",
+"title": "Graph Puzzles IV.2-preview: Four perfect matchings for snarks with a $2$-circuit $2$-factor",
+"abstract": "Let $G$ be a snark distinct from the Petersen graph, and let $M$ be a perfect matching such that $G-M$ consists of two circuits. We prove that $M$ belongs to a cover of $E(G)$ by four perfect matchings. Consequently, $G$ has perfect matching index four. The proof combines the Campos-Lucchesi theorem on separating cuts with the Karabas-Macajova theorem on Hamiltonian cubic $3$-poles. We show that the cut between the two factor circuits is separating, use a perfect matching meeting this cut in three edges to reduce the graph, and extend a cover of the reduced graph along odd paths. The result applies, in particular, to every permutation snark distinct from the Petersen graph.",
+"authors": [
+"Nikolay Ulyanov"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.00832v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00832v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00727",
 "title": "Graph Puzzles IV.3-preview: Unrealisable colour sets of cubic 6-poles and non-removable hexagons in snarks",
 "abstract": "In their study of $6$-decompositions of snarks, Karab\\'a\\v{s}, M\\'a\\v{c}ajov\\'a and Nedela (2013) determined the unique minimal set-complete family of $38$ Kempe-closed colour sets of degree $6$, leaving the realisability of $29$ sets $\\cE_0,\\ldots,\\cE_{28}$ open. Counting $3$-edge-colourings under Kempe switches, we prove that every ordered cubic $6$-pole whose colour set is contained in $\\cE_{13}$, $\\cE_{14}$, $\\cE_{15}$, $\\cE_{16}$, or $\\cE_{28}$ is uncolourable. Thus these five Kempe-closed colour sets and all of their nonempty subsets are unrealisable, answering Problems~1 and~2 of that paper. As a consequence, if $C$ is a $6$-cycle in a snark $G$ such that $G-V(C)$ is $3$-edge-colourable, then $G$ has colouring defect $3$ and $C$ is a core hexagon (formed by the three uncovered and three doubly covered edges of some three perfect matchings of $G$). This answers Problem~7.9 of Karab\\'a\\v{s}, M\\'a\\v{c}ajov\\'a, Nedela and \\v{S}koviera (2024) in the negative and shows that a critical snark has colouring defect $3$ if and only if it contains a $6$-cycle. Finally, we analyse the $29$ unresolved sets with respect to colour-disjoint complements: besides the five unrealisable sets, seventeen are disjoint from a permutation of one of the nine known realisable sets in the family, the set-complement of $\\cE_{25}$ is a permutation of $\\cE_{15}$ (so no $3$-edge-colourable $6$-pole has colour set disjoint from $\\cE_{25}$), and the remaining six form three complementary pairs $(\\cE_9,\\cE_{23})$, $(\\cE_{10},\\cE_{22})$, and $(\\cE_{12},\\cE_{21})$ up to permuting the six free ends, where any $3$-edge-colourable $6$-pole whose colour set is disjoint from one member must realise the corresponding permutation of the other.",
@@ -3213,6 +3351,29 @@
 "announce": "new",
 "date": "2026-12-08",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00827",
+"title": "Letac’s dice conjecture holds if either die has totally real probabilities",
+"abstract": "Letac conjectured that if two independent dice with integer labels give each attainable sum the same probability, then both dice must be fair. We prove the conjecture when every label probability on either die is an algebraic number all of whose conjugates are real. Thus any counterexample requires a probability with a nonreal conjugate on each die. This rules out the golden-ratio weights left open in Theorem 2 of Hexagon 2612.00755v1. We also prove that any counterexample must have more distinct label differences than label sums, with no restriction on how many pairs give the same sum.",
+"authors": [
+"twinheterodox"
+],
+"categories": [
+"math.PR",
+"math.CO",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00827v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00827v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3825,6 +3986,29 @@
 "announce": "replace",
 "date": "2026-12-08",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00831",
+"title": "Ntalampekos's (2026) topological Schottky problem has a negative answer",
+"abstract": "We answer Ntalampekos's (2026) topological Schottky problem in the negative. Three elementary necessary conditions—pairwise closures meet in at most one point, no three closures share a point, and diameters shrink to zero—do not suffice for a sphere homeomorphism to map the complement of disjoint Jordan regions onto a Schottky set (the complement of pairwise disjoint open round disks on the sphere). Counterexamples already occur for infinite null families whose contact components are finite paths of degree at most two (governed by an exact harmonic-series threshold), as well as for infinite binary trees and topological gaskets. We establish universal discrete-modulus obstructions on countably accumulating graphs, characterize finitely-ended planar triangulations and Apollonian gaskets via vertex extremal length, prove a sharp topological divide between countable and Cantor accumulation sets, and extend Whyburn's (1958) theorem to vanishing-diameter finite touching clusters and infinite contact stars. A complete topological characterization of Schottky sets remains open.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.CV",
+"math.GN",
+"math.MG"
+],
+"link": "https://hexagonmath.org/abs/2612.00831v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00831v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -4637,6 +4821,29 @@
 "announce": "replace",
 "date": "2026-12-08",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00825",
+"title": "Rational-distance sets lie in hypersurfaces of bounded degree",
+"abstract": "For every integer $n\\ge2$, a subset of $\\mathbb R^n$ with rational pairwise Euclidean distances is contained in the zero set of a nonzero polynomial of degree at most $2^{2n}\\operatorname{ack}(23,3n+1)$. In particular, such a set cannot be dense in Euclidean space. We obtain this explicit consequence of the announced uniform Bombieri--Lang statement by compactifying the distance cover of $2n$ anchors over a smooth quadric and checking its singularities, including those at infinity. In the plane, the announced uniform curve-count statement gives an explicit cardinality bound under the general-position convention of Ascher, Braune, and Turchet. The geometric proof treats all dimensions uniformly, including the planar case.",
+"authors": [
+"Floris Alderliefste"
+],
+"categories": [
+"math.NT",
+"math.AG",
+"math.MG"
+],
+"link": "https://hexagonmath.org/abs/2612.00825v2",
+"pdf": "https://hexagonmath.org/pdf/2612.00825v2",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -6171,6 +6378,50 @@
 "announce": "replace-cross",
 "date": "2026-12-08",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00823",
+"title": "Twenty-eight limit cycles of an explicit planar cubic vector field",
+"abstract": "We exhibit a planar cubic vector field with rational coefficients and at least 28 limit cycles. Ten of the cycles wind clockwise about the origin, twelve wind counterclockwise and six have winding number zero. For each cycle we specify a component of a quartic level set and bound the Euclidean Hausdorff distance to it. The bounds are $10^{-9}$ for the rotations and $4 \\cdot 10^{-5}$ for the other six cycles. A radial perturbation of a Hamiltonian system gives an exact formula for the energy change along a trajectory. We use it to transfer 56 strict integral inequalities to a return map of the specified field. The proof of the count, isolation and distance bounds is formalized in Lean.",
+"authors": [
+"Alex Gerko"
+],
+"categories": [
+"math.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.00823v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00823v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00829",
+"title": "Two-dimensional locally causal dynamical triangulations on a causal diamond: transversal structures, space–time duality and Liouville quantum gravity",
+"abstract": "Locally causal dynamical triangulations (LCDT), introduced by Jordan and Loll and studied in two dimensions by Loll and Ruijl, relax causal dynamical triangulations (CDT): the light-cone structure is imposed only locally, and there is no global time foliation. On a causal diamond, LCDT configurations are the triangulated transversal structures of combinatorics, a link noted by Narmanli. By Euler's formula, which on the diamond replaces the incidence relations of Loll and Ruijl, at fixed number of vertices the action reduces, for every asymmetry parameter $1/4<\\alpha<4$, to a fugacity $\\mu$ per face of the timelike skeleton. The exchange of space and time, which in Lorentzian signature is Jia's symmetry $g\\mapsto -g$, becomes on the diamond an exact duality $(\\alpha,\\lambda)\\leftrightarrow(1/\\alpha,\\alpha\\lambda)$, realised by the quarter-turn of transversal structures. Through the walk encoding of Kenyon, Miller, Sheffield and Wilson, as specialised to transversal structures by Fusy, Narmanli and Schaeffer, we obtain the mating-of-trees correlation $\\rho(\\alpha)$, hence a Liouville parameter $\\gamma(\\alpha)$, in exact parametric form. Along the critical line, $\\gamma^2$ is maximal at the self-dual point $\\alpha=1$, where it equals $(4/\\pi)\\arccos(7/8)\\approx0.643$, the value implied by the asymptotics of Fusy, Narmanli and Schaeffer; it tends to 0 at the two ends, where the model degenerates. Known theorems then imply, for every $\\mu>0$ and hence along the critical line, that the timelike skeleton converges in the peanosphere sense, and that the infinite-volume model defined by the bi-infinite walk has ball-volume exponent $d_\\gamma>2$, so that it is not in the universality class of CDT. In an exploratory numerical study, exact sampling (up to a tested truncation) of maps with up to $1.3\\times10^5$ vertices gives distance exponents 2.62, 2.50 and 2.40 (graph distance) at $\\mu=1$, $20$ and $100$, with ranges 2.55--2.70, 2.48--2.57 and 2.39--2.46 over 60 analysis variants; their identification with $d_\\gamma$ is conjectural. They decrease with $\\mu$, in the direction predicted by $\\gamma(\\mu)$: a paired estimator puts each step, from $\\mu=1$ to $20$ and from $20$ to $100$, at least 12 statistical standard errors from zero, for graph and dual distances. But they vary less with $\\mu$ than the values of $d_\\gamma$ measured by Barkley and Budd imply, by 3.4 (graph distance) and 7.7 (dual distance) statistical standard errors from $\\mu=1$ to $100$, which points to finite-size effects that these sizes do not control.",
+"authors": [
+"Benoit Vignali"
+],
+"categories": [
+"math.CO",
+"math.PR",
+"math-ph"
+],
+"link": "https://hexagonmath.org/abs/2612.00829v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00829v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
