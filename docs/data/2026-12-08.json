@@ -1,6 +1,6 @@
 {
 "day": "2026-12-08",
-"updated": "2026-12-08T06:04:25+00:00",
+"updated": "2026-12-08T07:05:48+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -95,6 +95,27 @@
 "announce": "new",
 "date": "2026-12-08",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00768",
+"title": "A lower bound on Type II search depth in the Erdős–Straus equation",
+"abstract": "Assume the generalized Riemann hypothesis for Dirichlet $L$-functions. For each fixed $0<\\delta\\le1$, there is a constant $C_\\delta>0$ such that for every sufficiently large integer $X$, at least $X\\exp(-C_\\delta\\log X/(\\log\\log X)^{\\delta/2})$ primes in $(X/2,X]$ are $1\\bmod 840$ and have no Type II witness modulus at or below the threshold $(\\log p)^2(\\log\\log p)^{1-\\delta}$. The modulus here is the divisor in Dahan's two-parameter criterion, not the shift of the first denominator. We retain the small cofactor in projecting possible witnesses, bound the total density of the projected classes, and count surviving primes by a truncated Bonferroni sieve. Normalized quadratic-character averaging imposes the intermediate-prime conditions without multiplying the analytic error by the number of character terms. The counting theorem is formalized in Lean 4 with Dirichlet GRH as its explicit hypothesis.",
+"authors": [
+"Teruaki Murakami"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00768v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00768v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -473,6 +494,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00771",
+"title": "Intrinsic Geometric Wave Mechanics of the Hydrogen Atom: A Spectral Theory of Atomic Structure and Hydrogen Spectra",
+"abstract": "We develop a formulation of the hydrogen atom within the framework of intrinsic geometric wave mechanics, in which the fundamental dynamical object is the intrinsic space--time wave equation defined on the complex Hilbert geometry induced by the Hilbert transform. In this approach, the Hilbert transform is incorporated directly into the metric and inner product of the underlying Hilbert space, producing an intrinsic geometric structure in which differentiation, spectral decomposition, and regularity are governed by a unified analytic framework. The hydrogen atom is modeled as a normalized solution of the weak space--time wave equation on the compact space--time manifold \\[ \\Omega=(0,1)^3\\times(0,1), \\] with the proton represented by a finite spherically symmetric charge distribution rather than by a point singularity. The resulting scalar potential remains finite at the proton center, allowing the existence, uniqueness, and regularity theory of the intrinsic space--time wave equation to be applied directly. Using the intrinsic Fourier representation of the wave equation, we derive the corresponding spectral matrix equations and establish the existence of a discrete hydrogen spectrum. We prove that the principal hydrogen energy levels satisfy the asymptotic law \\[ E_n = -\\frac{\\gamma\\beta^2}{2n^2}, \\] yielding an intrinsic Balmer--Rydberg formula and reproducing the Lyman, Balmer, Paschen, Brackett, and Pfund spectral series. Furthermore, we show that the finite spatial extent of the proton induces intrinsic fine-structure corrections satisfying \\[ \\Delta E_{n\\ell} = O(n^{-3}), \\] while preserving the principal hydrogen spectrum. A convergent numerical scheme based on the intrinsic Fourier matrix formulation of the space--time wave equation is developed and compared with experimental hydrogen spectroscopy. The present formulation interprets the hydrogen atom as a resonant space--time structure arising from the intrinsic geometry of the space--time wave equation, providing a mathematically self-contained description of hydrogen spectroscopy based entirely on intrinsic geometric wave mechanics.",
+"authors": [
+"Rajesh Dachiraju"
+],
+"categories": [
+"math-ph"
+],
+"link": "https://hexagonmath.org/abs/2612.00771v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00771v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "human",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00735",
 "title": "Jacobsthal's function and domination in unitary Cayley graphs",
 "abstract": "For every pair of positive integers j, T there is an integer n with at least T distinct prime factors for which Jacobsthal’s function exceeds the total domination number of the unitary Cayley graph by at least j. This proves a conjecture of Vemuri. Every sufficiently large primorial works, and along the primorials the ratio of the two quantities tends to infinity. We prove that both the ordinary and the total domination numbers are asymptotic to ω(n)n/φ(n), uniformly as ω(n) → ∞. More generally, the least length of a simple cycle giving each vertex at least r distinct neighbours on the cycle is asymptotic to (ω(n) + r)n/φ(n) throughout 1 ≤ r ≤ φ(n).",
@@ -620,6 +662,31 @@
 "announce": "new",
 "date": "2026-12-07",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00769",
+"title": "One AND Short of a Memory: Machine-Checked Symplectic Obstruction and Hardware-Dependent Costs of Nonlinear Recovery Across Two 156-Qubit Superconducting Processors",
+"abstract": "Protecting a quantum memory requires extracting noise entropy without corrupting an unknown encoded logical state. Combining an algebraic symplectic obstruction theorem (whose general-n algebraic core is machine-checked in Lean 4.16.0, with the bridge to physical Clifford-plus-reset circuits established as a paper proof in Lemma 1) with sixteen live IBM Runtime experiments across fifteen experimental blocks on two independent 156-qubit IBM Heron r2 superconducting processors (ibm_fez and ibm_marrakesh; 403 s total QPU time, 0% postselection, 0% readout mitigation), we clarify why linear Clifford-plus-reset recovery cannot protect even a single Pauli error axis on a logical qubit (k >= 1) and demonstrate a statistically resolved two-chip reversal in the hardware cost of the minimal nonlinear AND. Algebraically, any isotropic stabilizer code S <= S^perp <= F_2^{2n} admitting a linear correctable subgroup G (G cap S^perp <= S) that contains a Lagrangian Pauli subspace L (L^perp = L) necessarily satisfies S^perp = S (k = 0); both CliffordResetNoGo.lean (8 theorems) and CausalReplacementF2.lean (8 theorems) verify constructively with zero sorry and zero Classical.choice, alongside QuantumNoiseMirrorTheorems.lean (13 declarations, 6 using standard Classical.choice). On zero-SWAP four-qubit chains, symmetrically comparing identical interleaved circuits without redundant resets (Jobs #11-#13) reveals opposite winners in exact Bell-projector fidelity F_{B,0}: on ibm_fez (layout [123,136,143,144]), coherent Toffoli decoding (Q_toffoli, 0.8070 +/- 0.0047) beats feedforward-free software Pauli-frame tracking (C_frame_zero_if, 0.7691 +/- 0.0050, -5.54 sigma) and conditional-reset frame tracking (C_frame_tracked, 0.6770 +/- 0.0056, -17.77 sigma); on quieter ibm_marrakesh (layout [2,3,4,5]), C_frame_zero_if (0.8408 +/- 0.0043, +4.07 sigma) and C_frame_tracked (0.8297 +/- 0.0044, +2.27 sigma) both surpass Q_toffoli (0.8152 +/- 0.0046), yielding cross-chip difference-in-differences of +6.83 sigma (95% CI [+4.52, +8.16] pp) and +14.89 sigma. Follow-up barrier experiments with self-attested gates frozen prior to execution (Jobs #14-#15) establish honest hardware boundaries including falsified echoed break-even up to p_Z = 0.22 (DEAD-49), uncalibrated native ~45 kHz coherent-error correction on ibm_fez q143 (+18.6 sigma separation vs. passive codespace occupancy), and Quadrature Two-Mirror sensing resolving odd-channel doublet blindness (DEAD-48, -25.0 sigma).",
+"authors": [
+"Robert Kadlec"
+],
+"categories": [
+"quant-ph",
+"math.LO",
+"math.QA",
+"cs.IT",
+"math-ph"
+],
+"link": "https://hexagonmath.org/abs/2612.00769v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00769v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -888,6 +955,51 @@
 "announce": "new",
 "date": "2026-12-08",
 "ai_mode": "human",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00772",
+"title": "The Heavy Sack Theorem: the integral Hodge conjecture for the Fermat fourfolds of degree 6, 8, 9, 10, 12, 14, 15, 20 and 5ℓ for every prime ℓ ≥ 7, of degree 44 away from the prime 11, and the free primes in every even dimension",
+"abstract": "Let $X^4_m=\\{z_0^m+\\dots+z_5^m=0\\}\\subset\\mathbb{P}^5$ be the Fermat fourfold of degree $m$. The integral Hodge conjecture asks whether every class in $H^{2,2}(X^4_m)\\cap H^4(X^4_m,\\mathbb{Z})$ is a $\\mathbb{Z}$-linear combination of classes of algebraic surfaces. It was known for $m\\le5$ (for cubic fourfolds by Voisin, and for $m=4,5$ by Aljovin, Movasati and Villaflor with linear cycles), and for $m=6$ it was known with coefficients in $\\mathbb{Z}[1/6]$ (Braun, Fortin, López García and Villaflor, who write that the integral case is open). We prove the integral Hodge conjecture for $X^4_m$, $m=6,8,9,10,12,14,15,20$, for $X^4_{5\\ell}$ for every prime $\\ell\\ge7$, and for $X^4_{44}$ with coefficients in $\\mathbb{Z}[1/11]$. The proof is computer-assisted at the primes dividing $m$, and pencil elsewhere. The algebraic surfaces are images of products of curves of the Fermat surface $X^2_m$ under Shioda's inductive structure, where every integral Hodge class is algebraic by Lefschetz's $(1,1)$ theorem; for $m=12$ we also use half-pushes, halves of such images that are integral algebraic cycles. Three results are proved by pencil for every $m$ and used on the way: the integral transfer formula of Shioda's map $X^r\\times X^s\\dashrightarrow X^{r+s}$ in the Pham basis, whose fee is $1/(1-\\zeta^t)$ in every even dimension (Theorem B); the lemma that makes $1/d$-pushes integral and algebraic (Theorem C); and the descent through a pair of slots, an algebraic correspondence with an integer kernel (Theorem D). On the sextic surface we find $\\mathrm{NS}(X^2_6)/\\langle\\text{lines, Aoki–Shioda curves}\\rangle\\cong(\\mathbb{Z}/3)^{18}$ (Theorem E). In every even dimension $n$ and every degree $m$ we prove (Theorem F) that if every Hodge character is reached from the surface by Shioda's glue splits, permutations and the descent through a pair, then $\\mathrm{Hdg}/\\mathrm{Alg}(X^n_m)$ is a finite group whose order has only prime factors dividing $m$; a lattice criterion, run with two independent engines, shows that this holds in every even dimension for every $m\\le64$ except $25,33,35,39,40,44,45,49,50,51,52,55,56,57,63$, in dimension $4$ for $m=44,52$, and in dimension $\\le6$ for $m=51,57$. For the lattice of linear cycles the statement is due to Degtyarev and Shimada; it is new where linear cycles do not span the Hodge classes. So $\\mathrm{Hdg}/\\mathrm{Alg}(X^4_{44})$ is a $\\{2,11\\}$-group. Where products leave open pieces at the primes dividing $m$ we use explicit surfaces that are not products: tropes built on Kummer's quartic identity and, at $5$ for $m=20$, a surface built on Newton's identity (Theorems G and H). So $\\mathrm{Hdg}/\\mathrm{Alg}(X^4_{44})$ is a finite $11$-group. At the primes dividing $15$, $35$ and $5\\ell$ we use Aoki's cycles and, at the prime $\\ell$ of $X^4_{5\\ell}$, $\\ell\\ge7$, a new cycle: the pull-back of a divisor on a quotient of the Fermat surface $X^2_{5\\ell}$ (Theorems 35 and 5$\\ell$). The primes that do not divide $m$ are treated for every degree, without the hypothesis of Theorem F, in The Piggy Bank Theorem (hexagon:2612.00291). This work has not been refereed by a human expert.",
+"authors": [
+"Rafael Amichis Luengo"
+],
+"categories": [
+"math.AG",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00772v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00772v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00770",
+"title": "The Miranda–Paolini–Stepanov (2006) Horseshoe Conjecture Is True",
+"abstract": "Given a compact target set $M \\subset \\mathbb{R}^2$ and a covering radius $r > 0$, a maximal distance minimizer (MDM) is a compact connected set $\\Sigma \\subset \\mathbb{R}^2$ of minimal one-dimensional Hausdorff measure $\\mathcal{H}^1(\\Sigma)$ whose closed $r$-neighborhood covers $M$. In 2006, Miranda, Paolini, and Stepanov conjectured that for every circle $M = \\partial B_R(0)$ and every $0 < r < R$, every maximal distance minimizer is a horseshoe---the union of a circular arc of the concentric inner circle $\\partial B_{R-r}(0)$ and two tangent line segments at its endpoints. In 2018, Cherkashin and Teplitskaya proved the conjecture for $R > 4.98 r$, leaving the range $r < R \\le 4.98 r$ open twenty years after the original conjecture. We prove that the Miranda--Paolini--Stepanov horseshoe conjecture is true. Our argument establishes both global optimality and uniqueness up to rotation about the origin; it is completely elementary, self-contained, and computer-free, requiring neither external MDM regularity theorems nor turning-angle machinery. Instead, it combines global unit-norm involute calibrations, a quantitative concave-potential lower bound for circle-inscribed Euclidean Steiner trees, an $R$-independent end-component reduction, and a finite Steiner forest decomposition via the coarea formula. Taking the degenerate limit $R \\to r^+$ yields an independent elementary proof of the classical Faber--Mycielski--Pedersen bound $\\mathcal{H}^1(\\Gamma) \\ge \\pi + 2$ for every compact connected opaque set $\\Gamma$ of the unit disk.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.MG",
+"math.AP",
+"math.OC"
+],
+"link": "https://hexagonmath.org/abs/2612.00770v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00770v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-08",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
