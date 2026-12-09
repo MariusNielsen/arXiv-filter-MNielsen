@@ -1,6 +1,6 @@
 {
 "day": "2026-12-09",
-"updated": "2026-12-09T06:04:27+00:00",
+"updated": "2026-12-09T07:04:19+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -231,6 +231,30 @@
 "announce": "new",
 "date": "2026-12-09",
 "ai_mode": "",
+"other_links": {},
+"tier": 4,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00904",
+"title": "Inverse stability of Gromov-Wasserstein for measured merge trees: exact moduli from descendant mass",
+"abstract": "We derive sharp inverse stability estimates for least-common-ancestor height kernels of measured merge trees without requiring atoms at leaves. For compact rooted real trees with upper rays and arbitrary Borel probability measures, descendant-subtree masses after length erasure replace the minimum leaf mass in finite-tree bounds. A sharp erasure estimate and a distributional bound for kernel discrepancies yield the exact inverse modulus for every prescribed positive lower mass profile on a scale interval. Measured rays attain this modulus at every finite value. Power-law profiles give optimal Hölder exponents and constants in a specified small-distortion regime, with an exact continuation beyond the profile's scale cutoff. Sharpness persists for suitable two-leaf trees of uniformly Lipschitz functions on a fixed interval. Optimal couplings exist as extended-value minimizers for power and essential-supremum distortions and for nonnegative lower-semicontinuous losses. For Lipschitz functions on compact geodesic probability spaces, lower bounds on the masses of metric balls provide descendant-mass profiles without tameness or finite branching.",
+"authors": [
+"Santiago Pineda Montoya"
+],
+"categories": [
+"math.AT",
+"math.MG",
+"math.OC",
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.00904v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00904v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-09",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 4,
 "reasons": [],
@@ -1679,6 +1703,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00901",
+"title": "L\\\"owner determinants with moving poles\\\\and irrationality measures",
+"abstract": "Let $\\mu$ denote the irrationality exponent and $\\psi'$ the trigamma function. We prove that $1$, $\\pi^2$ and $\\psi'(a/5)$ are linearly independent over $\\mathbb Q$ for $a=1,2,3,4$. In particular the four numbers $\\psi'(a/5)$ are irrational. We also prove that $24G\\pm13\\pi^2/6$ is irrational, where $G$ is Catalan's constant. Calegari, Dimitrov and Tang proved that $L(2,\\chi_{-3})$ is irrational. We obtain $\\mu(L(2,\\chi_{-3}))\\le12.839$, $\\mu(L(2,\\chi_{-3})\\pm\\pi^2/9)\\le8.649$ and $\\mu(uL(2,\\chi_{-3})+v\\pi^2)\\le16.720$ for all rationals $u,v$ not both zero. We prove $\\mu(G\\pm5\\pi^2/48)\\le18.856$, $\\mu(\\psi'(a/5)-\\pi^2/6)\\le15.607$ for $1\\le a\\le4$, and $\\mu(\\psi'(a/7)-\\pi^2/6)\\le43.937$ for $1\\le a\\le6$. For $\\zeta(3)$ we prove $\\mu(u\\zeta(3)+v\\pi^2)\\le149.965$ for all such $u,v$. The approximations are determinants of L\\\"owner matrices of digamma functions whose poles move with the size of the matrix. We bound their denominators by a closed formula. We bound their size by a logarithmic energy problem, which we solve with an algebraic curve. The bounds are formalized in Lean~4.",
+"authors": [
+"Sean Litsey"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00901v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00901v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-09",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.12686",
 "title": "Laplacian Moment Features for Graph Neural Networks with Applications to Telecommunications Fraud Detection",
 "abstract": "Graph neural networks (GNNs) have achieved strong performance on graph-structured data, but standard message-passing architectures can struggle to distinguish structures with similar local neighborhoods. We introduce finite-power Laplacian moments derived from the Hodge Laplacian as multiscale, higher-order structural features for augmenting GNN representations. Unlike Betti numbers, which describe global topology, finite-power Laplacian moments retain information from low-eigenvalue spectral components and can therefore capture structural characteristics at intermediate scales. As the power increases, they converge to normalized Betti numbers, linking finite-scale spectral information with global topological invariants. From a diffusion-like perspective, the simplicial order determines the structural dimension being observed, while the power controls the observation scale. We compute these features on node-centered ego-graphs and concatenate them with conventional node features before GNN training. Experiments on stochastic block models show that Laplacian moments capture mesoscale community structure. Synthetic experiments using motifs that are indistinguishable by the one-dimensional Weisfeiler-Leman test demonstrate that the proposed features provide structural information that standard message passing cannot readily capture. On a telecommunications fraud-detection benchmark, adding Laplacian moments consistently improves GNN performance across multiple evaluation metrics. These results demonstrate that finite-power Laplacian moments are practical spectral-topological features for graph-based learning and motivate their future use in quantum-assisted feature generation for high-order and polynomially increasing scale problems.",
@@ -2287,6 +2332,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00900",
+"title": "Points of rigid type on curves in Shimura varieties of Hodge type",
+"abstract": "Let $S$ be a special subvariety of $\\mathcal{A}_g$, a Shimura variety of Hodge type, and $C\\subset S$ an irreducible curve over $\\overline{\\mathbb{Q}}$ contained in no proper special subvariety. After a finite cover, $S=S_1\\times S_2$, where $C$ moves in $S_1$ and is constant in $S_2$. Transport along $C$ carries the endomorphism algebra of each fiber, tensored with $\\mathbb{C}$, to an algebra of endomorphisms of the homology of a fixed fiber, well defined up to conjugation by the monodromy group $G$. We call its conjugacy class rigid if the commutant of a member meets the commutant of a generic $G$-conjugate only in elements that commute with $G$. We prove that if $\\dim S_1\\ge2$, then for every rigid class only finitely many points of $C$ have that class. These points lie on special subvarieties of codimension at least two, so this is a case of the Zilber–Pink conjecture; when $\\dim S_1=2$ it already follows from a theorem of Richard and Yafaev. The condition $\\dim S_1\\ge2$ cannot be dropped: on a modular curve all CM points have one rigid class. For $S=\\mathcal{A}_g$ the theorem contains our earlier finiteness theorem for points with extra endomorphisms on curves in $\\mathcal{A}_g$. The proof bounds heights by $G$-functions and is not effective.",
+"authors": [
+"Manvir Jaswal"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00900v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00900v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-09",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.13538",
 "title": "Polar Cylinders of Conic Bundle Type on Smooth Del Pezzo Surfaces of Degree Two",
 "abstract": "We study polar cylinders for polarizations of conic bundle type and length zero on smooth del Pezzo surfaces of degree two. By resolving the base points of the pencils induced by cylinder projections, we compare the resulting fibrations with the fixed conic bundle. We show that the conic bundle pencil is the only base-point-free pencil that can arise. It occurs precisely when the coefficient of the fiber class in the normalized polarization exceeds three, and for each such polarization we construct a polar cylinder isomorphic to the affine plane. When the fiber coefficient exceeds one, our constructions from tacnodal or oscnodal pairs of sections yield pencils with ample general members as well as pencils with non-ample general members. When the coefficient is positive and at most one, we prove that a polar cylinder whose pencil has a non-ample general member exists if and only if the conic bundle admits a tacnodal pair. We establish the same criterion for cylinders whose pencils have an ample general member of fiber degree at most six.",
@@ -2804,6 +2870,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.00903",
+"title": "Tame theta elements and the Tate–Shafarevich group of congruent number curves of rank two",
+"abstract": "Let $E_n\\colon y^2=x^3-n^2x$ be the congruent number curve of a squarefree $n>2$ with $E_n(\\mathbb{Q})$ of rank two, and $p\\ge5$ a prime not dividing $2n$. We find one $C_{n,p}\\in\\mathbb{F}_p$ such that, at every auxiliary prime $q$ of a suitable kind, the quadratic coefficient of the tame theta element of conductor $q$ is $-C_{n,p}\\,\\#E_n(\\mathbb{F}_q)$ times the square of the tame pairing at $q$ of $[i]P_1$ and $P_2$, for a basis $P_1,P_2$ of $E_n(\\mathbb{Q})$ modulo torsion. With no hypothesis on the Tate–Shafarevich group, $C_{n,p}=0$ if and only if $\\text{Ш}(E_n/\\mathbb{Q})[p]\\ne0$; and $4C_{n,p}$ for odd $n$, $2C_{n,p}$ for even $n$, is a square. At $p\\equiv3\\bmod4$ one critical Hecke $L$-value bounds $\\dim_{\\mathbb{F}_p}\\text{Ш}(E_n/\\mathbb{Q})[p]$. Apart from the square class, these results hold for every curve $y^2=x^3-Dx$ of rank two with $D$ fourth-power-free, at the primes $p\\ge5$ not dividing $D$ other than $p=5$ when $D\\equiv2\\bmod5$. The first two also hold for every rank-two elliptic curve $E$ over $\\mathbb{Q}$ with complex multiplication by the maximal order of an imaginary quadratic field $K$ of class number one, at the good primes $p\\ge5$ except those that split in $K$ and divide $\\#E(\\mathbb{F}_p)$. For $n=34$, $\\text{Ш}(E_n/\\mathbb{Q})[p^\\infty]=0$ for every prime $p\\le840{,}000$.",
+"authors": [
+"Manvir Jaswal"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.00903v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00903v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-09",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.12309",
 "title": "The ADHM construction as an equivalence of derived categories",
 "abstract": "We define the category of freely framable sheaves on $\\mathbb P^2$, and show that this category is derived equivalent to the category of modules of the ADHM quiver algebra. We also show that this derived equivalence is realised through HRS-tilting with respect to explicit torsion theories in either category.",
@@ -3290,6 +3377,27 @@
 "announce": "cross",
 "date": "2026-12-09",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.00902",
+"title": "Wilson rigidity and Fano fourfolds with minimal middle cohomology",
+"abstract": "We prove that a connected compact Kähler fourfold with $b_4=1$ and $\\kappa<4$ is projective space, answering Wilson’s question in dimension four from the middle Betti number alone. The proof excludes the index-one Fano candidate of anticanonical volume $225$. On a general rational curve of anticanonical degree two, the discriminant of the evaluation map has degree at most three by incidence and ramification estimates. The discriminant is a nonzero effective divisor of even class, which forces degree at least four. Independently, in any Kodaira dimension, a connected compact Kähler fourfold with $b_4=1$ embedded in $\\mathbb{P}^{8}$ is $\\mathbb{P}^{4}$ with hyperplane bundle $\\mathcal{O}(1)$ or $\\mathcal{O}(2)$. We classify the $36$ deformation families of smooth Fano fourfolds with $b_4=b_2$. In Picard number at least two this is equivalent to $h^{2,2}=\\rho$. The integral fourth intersection form and $b_3$ determine the family. The classification gives criteria for rationality, full exceptional collections and generic semisimplicity of big even quantum cohomology.",
+"authors": [
+"Nuno Filipe Cardoso"
+],
+"categories": [
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.00902v1",
+"pdf": "https://hexagonmath.org/pdf/2612.00902v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-09",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
