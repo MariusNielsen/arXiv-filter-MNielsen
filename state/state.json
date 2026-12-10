@@ -6,6 +6,88 @@
   {
    "day": "2026-12-10",
    "paper": {
+    "abstract": "Which arrangements of the labelled ends of a ladder can a tree decomposition realize under prescribed limits on bag size? Van der Zanden's full signature records all such requests that a boundary-retaining torso can satisfy. We determine the first length at which adding a cell rules out no further request. For an open ladder with p tracks the threshold is one cell for p = 1, exactly 2p cells for two through five tracks, and 2p \u2212 1 cells for every p \u2265 6. The lower bound 2p \u2212 1 for p \u2265 2 follows from the stacked-prism bramble of Aidun et al. and van der Zanden's torso and composition results. For the upper bound we show how to transfer a request even when its witness tree branches. Explicit requests explain the extra cell for two through five tracks.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Nuutti Kuosa"
+    ],
+    "categories": [
+     "math.CO"
+    ],
+    "date": "2026-12-10",
+    "link": "https://hexagonmath.org/abs/2612.01073v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.01073v1",
+    "pid": "hexagon:2612.01073",
+    "reasons": [
+     "abstract: prism"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Exact Stabilization of Tree-Decomposition Signatures in Open Ladders",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-10",
+   "paper": {
+    "abstract": "In the spring and summer of 1973 Grothendieck gave three courses at the State University of New York at Buffalo, on topos theory, on algebraic geometry and on group schemes, whose recordings are online. In them he asks some twenty questions he cannot answer, states conjectures, and hands problems to the audience. We list them from the recordings, with the second at which each is asked, and say what the literature has made of each. Most are settled. Several went against what he expected: his characterisation of presheaf topoi, whose two conditions instead characterise the essential subtopoi of presheaf topoi, the non-existence of a right adjoint $f^!$, the colimits of accessible categories, and the descent of immersions that are not quasi-compact. Quasi-coherent sheaves, of which he said it was not known whether they descend along universal effective epimorphisms, pull back fully faithfully along all of them. Perrin proved his main conjecture on group schemes in 1976, and the effectivity of finite equivalence relations had been answered by Venken in 1971, two years before he raised it again at Buffalo. Some answers are ours; the longer proofs are given in companion articles. What still looks open concerns mixed large classes of limits and colimits in his \"problem three\", one question that depends on set theory, and descent along non-quasi-compact universal effective epimorphisms in ZFC.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Michel Hua"
+    ],
+    "categories": [
+     "math.HO",
+     "math.AG",
+     "math.CT",
+     "math.LO"
+    ],
+    "date": "2026-12-10",
+    "link": "https://hexagonmath.org/abs/2612.01107v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.01107v1",
+    "pid": "hexagon:2612.01107",
+    "reasons": [
+     "abstract: topoi"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "The open problems of Grothendieck's 1973 Buffalo lectures, and what became of them",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-10",
+   "paper": {
+    "abstract": "Pruning a merge tree at a threshold $\\varepsilon$ removes, one at a time, the leaves whose terminal edge is shorter than $\\varepsilon$. Pegoraro proved that the coupling $C_\\varepsilon$ induced by the inclusion of the pruned tree has cost at most $\\varepsilon/2$, and conjectured that $C_\\varepsilon$ is a minimizing coupling. The conjecture is proved here in a sharper form. Pruning removes from the degree-zero barcode exactly the bars of length smaller than $\\varepsilon$, and the cost of $C_\\varepsilon$, the minimal cost of a coupling, the constrained interleaving distance, the interleaving distance and the bottleneck distance between a tree and its pruning are all equal to $r/2$, where $r<\\varepsilon$ is the largest removed bar length. The upper bound comes from an explicit interleaving that folds every removed branch onto the path of an older surviving leaf; the lower bound is a counting argument that applies verbatim to arbitrary couplings, interleavings and matchings of barcodes. Three consequences follow. Among the merge trees with at most $k$ leaves, the closest to a given tree in the interleaving distance is a pruning, at distance $\\lambda_k/2$, where $\\lambda_k$ is the $k$-th largest finite bar length. The least number of leaves of a tree within interleaving distance $\\delta$ is one plus the number of bars longer than $2\\delta$. The pruning bound of Pegoraro for two trees improves to $d_I(T,G)\\le\\max\\{d_I(P_\\varepsilon(T),P_{\\varepsilon'}(G)),r/2,r'/2\\}$, with independent thresholds. Heights are not assumed to be injective and all tie-breaking choices are covered; an example shows that vertices with exactly one child have to be excluded.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Santiago Pineda Montoya"
+    ],
+    "categories": [
+     "math.AT",
+     "math.CO",
+     "math.MG",
+     "cs.CG"
+    ],
+    "date": "2026-12-10",
+    "link": "https://hexagonmath.org/abs/2612.01029v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.01029v1",
+    "pid": "hexagon:2612.01029",
+    "reasons": [],
+    "source": "hexagon",
+    "tier": 4,
+    "title": "Exact optimality of pruning for merge trees: a proof of a conjecture of Pegoraro",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-10",
+   "paper": {
     "abstract": "We determine how partial fused Gromov-Wasserstein energies control the interleaving distance between merge trees. For least-common-ancestor height kernels, we prove sharp retained-leaf-mass bounds, including unequal capacities and unequal leaf masses. Arbitrary descendant-mass profiles on compact real-tree cores yield exact deficit-dependent power-energy inverse moduli. Explicit rays minimize energy simultaneously for all admitted monotone losses. The length-profile modulus is sharp for finite atomic samples with coordinate features and is attained by length-dominating measures on compact cores. For normalized functions, the zero-energy distance supremum is one half at or below the critical-node mass threshold; normalized compact-core trees with unique minima never attain it. Above the threshold, shortest-path energies with coordinates separate generic interval merge trees, although an explicit compression family rules out every uniform inverse modulus. Calibrated height features restore inverse estimates with an optimal energy-conversion constant for every positive power. When the feature moment is at least the structural moment and the latter is at least one, we also obtain the exact mixed-moment energy envelope. For arbitrary finite samples, and for Borel plans, zero partial shortest-path energy means transport along a partial isometry of sufficient capacity; rootings of a fixed compact core are classified by the orbits of its isometry group, and plans of small energy admit explicit heavy-support and root-defect certificates. All sharpness and instability claims follow from explicit constructions.",
     "ai_mode": "mixed",
     "announce": "new",
@@ -7513,6 +7595,55 @@
     "watched": []
    },
    {
+    "abstract": "Which arrangements of the labelled ends of a ladder can a tree decomposition realize under prescribed limits on bag size? Van der Zanden's full signature records all such requests that a boundary-retaining torso can satisfy. We determine the first length at which adding a cell rules out no further request. For an open ladder with p tracks the threshold is one cell for p = 1, exactly 2p cells for two through five tracks, and 2p \u2212 1 cells for every p \u2265 6. The lower bound 2p \u2212 1 for p \u2265 2 follows from the stacked-prism bramble of Aidun et al. and van der Zanden's torso and composition results. For the upper bound we show how to transfer a request even when its witness tree branches. Explicit requests explain the extra cell for two through five tracks.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Nuutti Kuosa"
+    ],
+    "categories": [
+     "math.CO"
+    ],
+    "date": "2026-12-10",
+    "link": "https://hexagonmath.org/abs/2612.01073v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.01073v1",
+    "pid": "hexagon:2612.01073",
+    "reasons": [
+     "abstract: prism"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Exact Stabilization of Tree-Decomposition Signatures in Open Ladders",
+    "watched": []
+   },
+   {
+    "abstract": "In the spring and summer of 1973 Grothendieck gave three courses at the State University of New York at Buffalo, on topos theory, on algebraic geometry and on group schemes, whose recordings are online. In them he asks some twenty questions he cannot answer, states conjectures, and hands problems to the audience. We list them from the recordings, with the second at which each is asked, and say what the literature has made of each. Most are settled. Several went against what he expected: his characterisation of presheaf topoi, whose two conditions instead characterise the essential subtopoi of presheaf topoi, the non-existence of a right adjoint $f^!$, the colimits of accessible categories, and the descent of immersions that are not quasi-compact. Quasi-coherent sheaves, of which he said it was not known whether they descend along universal effective epimorphisms, pull back fully faithfully along all of them. Perrin proved his main conjecture on group schemes in 1976, and the effectivity of finite equivalence relations had been answered by Venken in 1971, two years before he raised it again at Buffalo. Some answers are ours; the longer proofs are given in companion articles. What still looks open concerns mixed large classes of limits and colimits in his \"problem three\", one question that depends on set theory, and descent along non-quasi-compact universal effective epimorphisms in ZFC.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Michel Hua"
+    ],
+    "categories": [
+     "math.HO",
+     "math.AG",
+     "math.CT",
+     "math.LO"
+    ],
+    "date": "2026-12-10",
+    "link": "https://hexagonmath.org/abs/2612.01107v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.01107v1",
+    "pid": "hexagon:2612.01107",
+    "reasons": [
+     "abstract: topoi"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "The open problems of Grothendieck's 1973 Buffalo lectures, and what became of them",
+    "watched": []
+   },
+   {
     "abstract": "Topological complexity is a numerical homotopy invariant that measures the instability of motion planning in a space. We obtain a strong lower bound for the topological complexity of lens spaces using Brown-Peterson cohomology. As an application, for a finite group we determine the asymptotic behavior of a sequence of topological complexities of its Milnor constructions.",
     "ai_mode": "",
     "announce": "new",
@@ -7649,6 +7780,30 @@
     "source": "arxiv",
     "tier": 4,
     "title": "Degree-one generation of the cohomology rings of graph configuration spaces",
+    "watched": []
+   },
+   {
+    "abstract": "Pruning a merge tree at a threshold $\\varepsilon$ removes, one at a time, the leaves whose terminal edge is shorter than $\\varepsilon$. Pegoraro proved that the coupling $C_\\varepsilon$ induced by the inclusion of the pruned tree has cost at most $\\varepsilon/2$, and conjectured that $C_\\varepsilon$ is a minimizing coupling. The conjecture is proved here in a sharper form. Pruning removes from the degree-zero barcode exactly the bars of length smaller than $\\varepsilon$, and the cost of $C_\\varepsilon$, the minimal cost of a coupling, the constrained interleaving distance, the interleaving distance and the bottleneck distance between a tree and its pruning are all equal to $r/2$, where $r<\\varepsilon$ is the largest removed bar length. The upper bound comes from an explicit interleaving that folds every removed branch onto the path of an older surviving leaf; the lower bound is a counting argument that applies verbatim to arbitrary couplings, interleavings and matchings of barcodes. Three consequences follow. Among the merge trees with at most $k$ leaves, the closest to a given tree in the interleaving distance is a pruning, at distance $\\lambda_k/2$, where $\\lambda_k$ is the $k$-th largest finite bar length. The least number of leaves of a tree within interleaving distance $\\delta$ is one plus the number of bars longer than $2\\delta$. The pruning bound of Pegoraro for two trees improves to $d_I(T,G)\\le\\max\\{d_I(P_\\varepsilon(T),P_{\\varepsilon'}(G)),r/2,r'/2\\}$, with independent thresholds. Heights are not assumed to be injective and all tie-breaking choices are covered; an example shows that vertices with exactly one child have to be excluded.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Santiago Pineda Montoya"
+    ],
+    "categories": [
+     "math.AT",
+     "math.CO",
+     "math.MG",
+     "cs.CG"
+    ],
+    "date": "2026-12-10",
+    "link": "https://hexagonmath.org/abs/2612.01029v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.01029v1",
+    "pid": "hexagon:2612.01029",
+    "reasons": [],
+    "source": "hexagon",
+    "tier": 4,
+    "title": "Exact optimality of pruning for merge trees: a proof of a conjecture of Pegoraro",
     "watched": []
    },
    {
@@ -14954,6 +15109,86 @@
   "hexagon:2612.01025": "2026-12-10",
   "hexagon:2612.01026": "2026-12-10",
   "hexagon:2612.01027": "2026-12-10",
+  "hexagon:2612.01028": "2026-12-10",
+  "hexagon:2612.01029": "2026-12-10",
+  "hexagon:2612.01030": "2026-12-10",
+  "hexagon:2612.01031": "2026-12-10",
+  "hexagon:2612.01032": "2026-12-10",
+  "hexagon:2612.01033": "2026-12-10",
+  "hexagon:2612.01034": "2026-12-10",
+  "hexagon:2612.01035": "2026-12-10",
+  "hexagon:2612.01036": "2026-12-10",
+  "hexagon:2612.01037": "2026-12-10",
+  "hexagon:2612.01038": "2026-12-10",
+  "hexagon:2612.01039": "2026-12-10",
+  "hexagon:2612.01040": "2026-12-10",
+  "hexagon:2612.01041": "2026-12-10",
+  "hexagon:2612.01042": "2026-12-10",
+  "hexagon:2612.01043": "2026-12-10",
+  "hexagon:2612.01044": "2026-12-10",
+  "hexagon:2612.01045": "2026-12-10",
+  "hexagon:2612.01046": "2026-12-10",
+  "hexagon:2612.01047": "2026-12-10",
+  "hexagon:2612.01048": "2026-12-10",
+  "hexagon:2612.01049": "2026-12-10",
+  "hexagon:2612.01050": "2026-12-10",
+  "hexagon:2612.01051": "2026-12-10",
+  "hexagon:2612.01052": "2026-12-10",
+  "hexagon:2612.01053": "2026-12-10",
+  "hexagon:2612.01054": "2026-12-10",
+  "hexagon:2612.01055": "2026-12-10",
+  "hexagon:2612.01056": "2026-12-10",
+  "hexagon:2612.01057": "2026-12-10",
+  "hexagon:2612.01058": "2026-12-10",
+  "hexagon:2612.01059": "2026-12-10",
+  "hexagon:2612.01060": "2026-12-10",
+  "hexagon:2612.01061": "2026-12-10",
+  "hexagon:2612.01062": "2026-12-10",
+  "hexagon:2612.01063": "2026-12-10",
+  "hexagon:2612.01064": "2026-12-10",
+  "hexagon:2612.01065": "2026-12-10",
+  "hexagon:2612.01066": "2026-12-10",
+  "hexagon:2612.01067": "2026-12-10",
+  "hexagon:2612.01068": "2026-12-10",
+  "hexagon:2612.01069": "2026-12-10",
+  "hexagon:2612.01070": "2026-12-10",
+  "hexagon:2612.01071": "2026-12-10",
+  "hexagon:2612.01072": "2026-12-10",
+  "hexagon:2612.01073": "2026-12-10",
+  "hexagon:2612.01074": "2026-12-10",
+  "hexagon:2612.01075": "2026-12-10",
+  "hexagon:2612.01076": "2026-12-10",
+  "hexagon:2612.01077": "2026-12-10",
+  "hexagon:2612.01078": "2026-12-10",
+  "hexagon:2612.01079": "2026-12-10",
+  "hexagon:2612.01080": "2026-12-10",
+  "hexagon:2612.01081": "2026-12-10",
+  "hexagon:2612.01082": "2026-12-10",
+  "hexagon:2612.01083": "2026-12-10",
+  "hexagon:2612.01084": "2026-12-10",
+  "hexagon:2612.01085": "2026-12-10",
+  "hexagon:2612.01086": "2026-12-10",
+  "hexagon:2612.01087": "2026-12-10",
+  "hexagon:2612.01088": "2026-12-10",
+  "hexagon:2612.01089": "2026-12-10",
+  "hexagon:2612.01090": "2026-12-10",
+  "hexagon:2612.01091": "2026-12-10",
+  "hexagon:2612.01092": "2026-12-10",
+  "hexagon:2612.01093": "2026-12-10",
+  "hexagon:2612.01094": "2026-12-10",
+  "hexagon:2612.01095": "2026-12-10",
+  "hexagon:2612.01096": "2026-12-10",
+  "hexagon:2612.01097": "2026-12-10",
+  "hexagon:2612.01098": "2026-12-10",
+  "hexagon:2612.01099": "2026-12-10",
+  "hexagon:2612.01100": "2026-12-10",
+  "hexagon:2612.01102": "2026-12-10",
+  "hexagon:2612.01104": "2026-12-10",
+  "hexagon:2612.01106": "2026-12-10",
+  "hexagon:2612.01107": "2026-12-10",
+  "hexagon:2612.01118": "2026-12-10",
+  "hexagon:2612.01119": "2026-12-10",
+  "hexagon:2612.01120": "2026-12-10",
   "math/0111031": "2026-10-27",
   "math/0301151": "2026-11-24",
   "math/0304105": "2026-11-24",
