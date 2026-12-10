@@ -1,6 +1,6 @@
 {
 "day": "2026-12-10",
-"updated": "2026-12-10T19:52:09+00:00",
+"updated": "2026-12-10T21:19:34+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -341,6 +341,30 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01101",
+"title": "Real matrix spaces of high minimum rank at fixed corank",
+"abstract": "Let $M(n,c)$ be the largest dimension of a linear space of real $n\\times n$ matrices in which every nonzero matrix has corank less than $c$. Over the complex numbers the corresponding number is $c^2$, the codimension of the variety of matrices of corank at least $c$; let $\\Delta(n,c)$ be the degree of this variety and $\\nu_2$ the $2$-adic valuation. We prove that $M(n,c)\\le c^2+\\nu_2(\\Delta(n,c))$ when $n$ and $c$ are even, with a similar bound for even $c$ and odd $n$; the proof computes the $2$-adic valuation of an index in the complex $K$-theory of a real Grassmannian. It follows that, for fixed $c$, the number $M(n,c)$ is comparable to one plus the largest $2$-adic valuation of the integers between $n-c$ and $n+c$, that its maximum over $n\\le N$ grows like $\\log N$, and that its mean value over $n$ exists. In the other direction we show that, for fixed $c$ and all sufficiently large $n$, the equality $M(n,c)=c^2$ holds exactly when $\\Delta(n,c)$ is odd, that is, when $n\\equiv\\pm c$ modulo twice the least power of two which is at least $c$; this is proved for all $n\\ge c$ if $n$ or $c$ is even. When $\\nu_2(\\Delta(n,c))=1$ we find $M(n,c)=c^2+1$.",
+"authors": [
+"Wenchang Yang",
+"Yi Wang"
+],
+"categories": [
+"math.RA",
+"math.AG",
+"math.AT"
+],
+"link": "https://hexagonmath.org/abs/2612.01101v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01101v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 4,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.14338",
 "title": "Signed fan equivalence and cohomological rigidity for certain generalized Bott manifolds",
 "abstract": "We introduce signed fan equivalence, which identifies the underlying simplicial complexes of two fans and matches their primitive ray generators up to signs by a lattice isomorphism. For generalized Bott manifolds all of whose primitive collections have at least three rays, we prove that an isomorphism of integral cohomology rings implies signed fan equivalence if both manifolds are Fano or, for at least one of them, every nonzero coefficient in its primitive relations is one. This yields cohomological rigidity for this class. We also provide counterexamples showing that signed fan equivalence can fail if the lower bound on the sizes of primitive collections is dropped, or if neither condition on primitive relations is imposed.",
@@ -408,6 +432,30 @@
 "announce": "new",
 "date": "2026-12-09",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 5,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01117",
+"title": "Correlated critics and silent failures: a controlled audit of open-weight language-model agents on an open problem in Milnor K-theory",
+"abstract": "Populations of open-weight language-model agents (8B–235B) attacked an open problem in Milnor K-theory through a three-stage pipeline, run thirteen times and audited claim by claim. The mathematics is null. The pipeline failed silently in seventeen ways; critics unanimously accepted the errors the problem statement invites; tripling the population tripled the claims and nothing else. Verification, not generation, is the scarce resource.",
+"authors": [
+"Frédéric Déglise"
+],
+"categories": [
+"cs.AI",
+"math.AG",
+"math.KT",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01117v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01117v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 5,
 "reasons": [],
@@ -483,6 +531,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01139",
+"title": "A complete classification of modular Nahm sums of rank two",
+"abstract": "We classify modular Nahm sums with a rational symmetric positive-definite two-by-two matrix and rational shifts. Up to coordinate exchange, every modular datum belongs to three explicit rational-point families, is a product of two modular rank-one sums, or is one of thirty-four exceptional triples on twelve matrices. The list consists of Zagier's rank-two examples, the Vlasenko-Zwegers additions and split products; no further data occur. The proof first bounds the joint degree of the distinguished Nahm point by four, using an initial degree bound of twenty-four and exact local exclusions at the prime 7. Explicit height and exponent bounds then give exhaustive arithmetic classifications in degrees one through four. Exact polynomial elimination determines all rational shifts, and published identities of q-series establish modularity of the survivors. The degree bound is sharp, and its proof from the coefficient conditions implied by modularity has been formalized in Lean 4. The finite steps are accompanied by exact certificates, verification programs and independently implemented checks. An eighteen-page companion guide summarizes the results and the structure of the proof.",
+"authors": [
+"Cetin Hakimoglu-Brown"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01139v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01139v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.01044",
 "title": "A computer-assisted proof of the sharp two-sample Dvoretzky–Kiefer–Wolfowitz inequality for unequal sample sizes",
 "abstract": "Let $D_{m,n}$ be the two-sample Kolmogorov--Smirnov distance between the empirical distribution functions of independent samples of sizes $m$ and $n$ from one continuous distribution. Wei and Dudley (2012) proved that the two-sample analogue of Massart's inequality, $\\mathbb{P}(D_{m,n}\\ge d)\\le 2\\exp\\{-2mnd^2/(m+n)\\}$ for all $d\\ge0$, holds for equal sizes $m=n$ exactly when $n\\ge458$; for unequal sizes they showed that it fails for $(m,n)\\in\\{(1,2),(1,3),(2,3)\\}$, verified it by computer for $n\\ge4$ and $1\\le m<n\\le200$, and conjectured that it holds for all other pairs. We give a computer-assisted proof of this conjecture: the inequality holds for every $1\\le m<n$ with $n\\ge4$ and every $d\\ge0$. The parameter domain is unbounded in the smaller sample size, in the ratio $n/m$ and in the threshold, and the true margin is small: along $n=2m$ the largest ratio of the tail probability to the bound rises from $0.973$ at $m=100$ to $0.990$ at $m=1000$. The proof splits the domain into seven disjoint regions. Sizes $m\\le400$ are handled by exact lattice-path counting with directed rounding, extended to every larger $n$ by a thinning transfer ($m\\le80$) and by first-passage budgets in the compactified ratio $n/(m+n)$. For larger sizes, thresholds away from the centre of the distribution are handled by a change of measure along the first passage with two Bernoulli tilts of equal relative entropy, and thresholds near the centre by lower bounds for the probability that the walk stays inside the corridor, built from finitely many harmonic modes. Each region is closed by a stated lemma whose finite part is a deterministic certificate. We describe the argument, the dependencies among its 37 archived component manuscripts, and which checks were re-executed for this paper. The result was obtained with substantial assistance from large language models. Its certificates were replayed in an internal audit, and the assembly check and the rational certificates of the two large-size components were re-executed independently for this paper; the analytic derivations of most components have been checked only within the process that produced them, and the proof has not been externally refereed or formally verified.",
@@ -540,6 +609,27 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00983v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00983v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01127",
+"title": "A conjecture on long cycles in $1$-tough graphs",
+"abstract": "Bauer, Veldman, Morgana and Schmeichel conjectured that if the degree sum of any three independent vertices of a $1$-tough graph of order $n\\ge3$ is at least $s\\ge n$, then the graph contains a cycle of length at least $\\min\\{n,(3n+1)/4+s/6\\}$. We prove the conjecture with $s/6$ replaced by $\\lceil s/3\\rceil/2$. For every pair of integers $n,s$ with $s\\ge n\\ge2\\lceil s/3\\rceil+5$, we give a graph attaining the resulting bound rounded up to an integer. In particular, every $1$-tough graph of order $n\\ge3$ and minimum degree at least $n/3$ contains a cycle of length at least $(11n+3)/12$.",
+"authors": [
+"Bo Ning"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.01127v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01127v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-10",
@@ -856,6 +946,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01114",
+"title": "Abelian varieties have sublogarithmic algebraic rank and bounded-exponent class groups force large regulators",
+"abstract": "Building on the Extended Riemann Hypothesis, Artin holomorphy, the Dedekind quotient and compositum conjectures, and explicit class-group torsion and field-counting bounds recently announced by Alpöge and an anonymous collaborator, we prove four uniform, explicit rigidity theorems for abelian varieties and number fields. First, making classical descent to class groups uniform across all dimensions g ≥ 1, base degrees d ≥ 1, and integers ℓ ≥ 2 (including composite ℓ) without polarization or torsion-filtration hypotheses, we bound |Sel_ℓ(A/K)| and |Sha(A/K)[ℓ]| subpolynomially in |Δ_K| rad(N_A), yielding the purely algebraic rank bound rank A(K) = o_{d,g}(log(|Δ_K| rad(N_A) + 2)) without the Birch and Swinnerton-Dyer conjecture, automorphy, or Hasse–Weil L-functions (and show dimension dependence is unavoidable). Second, for every fixed d, e, ε, we prove that e_K ≤ e implies R_K ≥ c(d,e,ε) |Δ_K|^{1/2 − ε} without normality or CM assumptions. Third, Grassmann character nonnegativity gives explicit two-sided bounds on Dedekind compositum residue ratios, and fourth, we bound non-abelian unramified H-homomorphisms pointwise in |Δ_K|^ε.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.NT",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.01114v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01114v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.13807",
 "title": "Algebraic magnetism: on the poset of pure magnets of some diagonalizable actions",
 "abstract": "Algebraic magnetism attaches to an action of a diagonalizable group scheme D(M)_S on an algebraic space X, and to every submonoid N of M, called a magnet, an attractor X^N. The pure magnets, those smallest among the magnets with a given attractor, form a poset under inclusion. We compute this poset in many cases: flag varieties, Schubert varieties, reductive groups and monoids, symmetric spaces, wonderful varieties, twisted actions over finite fields, Hilbert schemes of points of the plane, cotangent bundles of Grassmannians, toric varieties, Plucker cones, deformation spaces and the Cremona group; for the rook monoid it contains the Bruhat-Chevalley order. Along the way, we study related questions, such as the closure order on the components of an attractor. This leads us to develop general tools for computing the poset: tangent weights at fixed points, closed orbits with their slice weights, and a functorial characterization of attractors.",
@@ -889,6 +1001,29 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.01100v1",
 "pdf": "https://hexagonmath.org/pdf/2612.01100v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01131",
+"title": "All 92 Johnson solids have Hamiltonian unfoldings",
+"abstract": "A Hamiltonian (or zipper) unfolding of a convex polyhedron cuts its surface along a Hamiltonian path of its edges and unfolds it into a single non-overlapping planar polygon, so that the polyhedron could be closed with a single zipper. Demaine, Demaine, Lubiw, Shallit and Shallit showed that all Platonic and Archimedean solids admit such unfoldings. We show, by a computer search with independent verification, that all 92 Johnson solids admit a Hamiltonian unfolding whose boundary is a simple polygon. All cut paths and drawings of the 92 nets are provided.",
+"authors": [
+"Raúl de la Fuente Torralba"
+],
+"categories": [
+"cs.CG",
+"math.CO",
+"math.MG"
+],
+"link": "https://hexagonmath.org/abs/2612.01131v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01131v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-10",
@@ -1339,6 +1474,29 @@
 "announce": "new",
 "date": "2026-12-10",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01129",
+"title": "Cardy's crossing probability is transcendental at every rectangle with rational squared aspect ratio except the square, and the arithmetic of other SLE and annulus crossing probabilities",
+"abstract": "Let $\\pi_h(r)$ be Cardy's crossing probability for critical planar percolation in a rectangle of aspect ratio $r$. We prove that $\\pi_h(r)$ is transcendental for every $r>0$ with $r^2\\in\\mathbb{Q}$ and $r\\ne1$, while $\\pi_h(1)=1/2$. The integral $I_\\eta(1/3,1/3)$ that gives $\\pi_h$ is an elliptic logarithm over a torsion logarithm on the CM curve $y^2=x^3+16$, with $\\eta=\\lambda(ir)$ algebraic, so by Schneider's theorem it is rational, exactly when an explicit point $P(\\eta)$ is torsion, or transcendental. When $r^2\\in\\mathbb{Q}$, $\\theta=\\eta(1-\\eta)$ lies in a ring class field of $\\mathbb{Q}(\\sqrt{-pq})$, which is generalized dihedral over $\\mathbb{Q}$; if $P(\\eta)$ were torsion, $\\theta$ would also generate a ray class field of $\\mathbb{Q}(\\sqrt{-3})$. Comparing the two bounds the torsion order, and a finite exact computation leaves only $r=1$. The hypothesis cannot be weakened to \"$\\eta$ algebraic\", and $\\pi_h(\\sqrt2)+\\pi_h(2)=1/2$ relates two transcendental values. The method applies to other SLE observables. We classify Schramm's left passage probability at real algebraic slopes for every $\\kappa$ of genus at most one; for $\\kappa=6$ it is transcendental at nonzero rational slopes, and for $\\kappa=16/3$ whenever the squared slope is a positive rational, which also makes the SLE$_{16/3}$ boundary hitting probability transcendental at rational points. The covariance of horizontal and vertical crossings in Watts' formula is a difference of archimedean local heights. The annulus crossing probabilities of Sun, Xu and Zhuang, eta quotients of weight zero, behave the other way: algebraic at CM moduli, transcendental at algebraic radius ratios.",
+"authors": [
+"Shawn Krisman"
+],
+"categories": [
+"math.NT",
+"math.MP",
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.01129v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01129v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1874,6 +2032,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01126",
+"title": "Effective Subpolynomial Tamagawa Product Bounds for Higher-Genus Jacobians",
+"abstract": "Building on the 2026 effective arithmetic Bogomolov-Miyaoka-Yau inequality of Alpoge and an anonymous collaborator, we prove an effective Wigert-order bound for the global Tamagawa product of the Jacobian of any smooth projective curve of genus at least two over any number field of bounded degree, uniformly across all bad primes including arbitrary wild reduction. Specifically, the logarithm of the Tamagawa product is bounded by the logarithm of the product of the field discriminant and bad-reduction radical divided by its iterated logarithm, with an explicit leading constant independent of the Bogomolov-Miyaoka-Yau additive constant, yielding the subpolynomial epsilon-bound immediately. Independently of the 2026 inequality, we prove via explicit hyperelliptic curves that this growth rate is sharp up to the multiplicative constant for every genus at least two and every number field, even relative to the Jacobian conductor radical, and establish both local mechanisms: a uniform wild base-change bound for arbitrary abelian varieties over p-adic fields and a Kirchhoff matrix-tree bound.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.NT",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.01126v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01126v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.01096",
 "title": "Effective Uniform Bounds and Sporadic-Point Enumeration for Mazur's (1977) Program B",
 "abstract": "Mazur's (1977) Program B asks to classify adelic Galois representations of elliptic curves over bounded-degree number fields and bound the resulting arithmetic invariants uniformly. Over general number fields, prior explicit non-CM adelic and isogeny bounds diverged with the Faltings height, while degree-uniform bounds remained ineffective and left small-prime levels uncontrolled. Building on three theorems of Alpöge and an anonymous collaborator, we construct a direct Brody-hyperbolicity method on symmetric powers of congruence modular curves yielding computable, field- and discriminant-independent height bounds without explicit Jacobian models. We deduce computable degree-uniform adelic open-image index and small-prime congruence level bounds, a low-gonality/sporadic dichotomy for non-CM curves, and height-free Masser–Wüstholz isogeny and isogeny-class cardinality bounds. We further obtain a universal annihilator and cardinality bound for local–global divisibility across all moduli, a terminating enumeration of unentangled high-gonality sporadic non-CM $j$-invariants, and explicit polynomial-in-level, polylogarithmic-in-degree height bounds on classical modular curves.",
@@ -2367,6 +2547,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01115",
+"title": "Hilbert's irreducibility theorem holds at small primes with prescribed local behavior",
+"abstract": "Hilbert's irreducibility theorem guarantees infinitely many specializations of an irreducible polynomial P(T, X) over a number field that keep its Galois group G, yet explicit bounds for prime specializations with congruences over varying base fields remain sparse. Building on the Extended Riemann Hypothesis recently announced by Alpöge and an anonymous collaborator, we construct a prime element of the base ring realizing G and arbitrary invertible congruences at finitely many good primes, with norm bounded explicitly in height, base discriminant, class number, and modulus. Over the rationals, the least good prime is bounded above by the fourth power of the logarithmic height (up to iterated logarithms) for every non-abelian finite simple group (including A_n, n ≥ 5) and every regular symmetric group except S_6. We also prove explicit integral specializations and polynomial discriminant bounds for regular covers with unramified and admissible totally tamely ramified cyclic data.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.NT",
+"math.GR"
+],
+"link": "https://hexagonmath.org/abs/2612.01115v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01115v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.01032",
 "title": "Illumination of finite boundary sets and convex bodies with prescribed cube corners",
 "abstract": "For every convex body in $\\mathbb{R}^d$ other than a parallelotope, any set of at most \\(2^d+1\\) boundary points can be illuminated by \\(2^d-1\\) directions. Applied to the vertices of a polytope, this improves a bound of Guo, He, Zhang and Wu. We also give sufficient conditions on the bottom corners of a convex body with a cubical line projection for its illumination number to be strictly less than \\(2^d\\). A dimension-dependent bound permits arbitrary placements of the missing corners. A separate estimate permits any nonempty independent set of missing corners, including an entire parity class, and gives a saving that grows with its size. In dimension four, three arbitrary omissions allow fifteen directions, whereas four may require sixteen. Finally, we characterize the sets of vertices of an ambient cube for which every convex body retaining exactly those vertices has illumination number equal to their cardinality.",
@@ -2551,6 +2753,48 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.00981v1",
 "pdf": "https://hexagonmath.org/pdf/2612.00981v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01113",
+"title": "Irrationality and linear independence of Lambert series over squarefree exponents at even bases",
+"abstract": "For an integer $b\\ge2$ let $S(b)=\\sum_{n\\ \\mathrm{squarefree}}1/(b^n-1)$. We prove that $1,S(b),S(b^2),S(b^3),\\dots$ are linearly independent over $\\mathbb{Q}$ for every even $b$. More generally, if $b$ has a prime factor $\\ell\\le s$, the same holds for the sums over $s$-free exponents. When every prime factor of $b$ is at most $s$ (for squarefree exponents: $b$ a power of $2$), this follows from a theorem of Duverney and Tachiya; their corollary states the case $b=q^k$ with $2\\le q\\le s$. The new cases are the bases $b$ with one prime factor $\\le s$ and another $>s$, for instance $b=6,10,12,\\dots$ for squarefree exponents and $b=10,14,15,20,21,\\dots$ (including odd bases) for cubefree exponents. The method is the Chowla–Erdős method in the form of Duverney and Tachiya, with one change. Their hypothesis that $b^m$ divides the coefficients is replaced by divisibility by $\\ell^m$ for a single prime $\\ell\\mid b$, and the integrality step is replaced by an $\\ell$-adic valuation argument. For squarefree exponents and odd $b$ the question remains open, and we explain why the method gives nothing there.",
+"authors": [
+"Shawn Krisman"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01113v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01113v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01125",
+"title": "Irrationality of $\\sum\\tau(n)/n!$ and of factorial series of Hecke eigenvalues",
+"abstract": "Let $f=\\sum a(n)q^n$ be a normalised newform of weight $w\\ge2$ on $\\Gamma_0(N_0)$ with rational integer coefficients. We prove that $\\sum_{n\\ge1}a(n)/n!$ is irrational. In particular $\\sum_{n\\ge1}\\tau(n)/n!$ is irrational, where $\\tau$ is Ramanujan's function, and $\\sum_{n\\ge1}a_E(n)/n!$ is irrational for every elliptic curve $E/\\mathbb{Q}$. For weight $2$ the proof is elementary. For weight $w\\ge4$ we use the dilation grid of Tokengrinder's solution of Erdős Problem 252, which reduces rationality to the vanishing of a fixed integer combination of shifted Hecke eigenvalues along an arithmetic progression. Since the eigenvalues change sign, the positivity argument that finishes the divisor-sum case is not available. We replace it by pairing the surviving combination with its isolated term: the diagonal is a Rankin–Selberg mean in a reduced residue class, and the off-diagonal terms are killed by Holowinsky's sieve bound for shifted convolution sums together with the Sato–Tate law (or Hecke equidistribution for CM forms).",
+"authors": [
+"Shawn Krisman"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01125v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01125v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-10",
@@ -2767,6 +3011,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01137",
+"title": "Maximum Likelihood Degrees and Thresholds of Gaussian and Hüsler–Reiss Graphical Models",
+"abstract": "Hüsler–Reiss (HR) graphical models replace Gaussian covariance and concentration matrices with variogram (squared Euclidean distance) matrices and weighted graph Laplacians. Resolving Conjectures 4.12 and 5.7 of Améndola, Coons, Alexandros Grosdos, and Röttger (arXiv:2603.02191), we prove eMLD(G) <= MLD(G) for every connected simple graph G, prove that contracting a simple edge cannot increase either eMLD or MLD while subdividing an edge cannot decrease either (so eMLD(G) = 1 iff G is chordal, proving the converse of Shelby Cox, Pratik Misra, and Pardis Semnani's Conjecture 2.17, arXiv:2402.06090v3, on homaloidal spanning-tree/Kirchhoff polynomials), extend Nidhi Metya's (arXiv:2610.19669) one-edge chordal completion and degree-two clique blow-up formulas to eMLD(G) = 2|B| - 1 - 1[{u,v} in B], derive closed-form degrees for all complete bipartite graphs K_{3,m} (correcting Caroline Uhler's 2012 printed Gaussian MLD values for K_{3,3} and K_{3,4} from 57 and 131 to 63 and 141) alongside eventual degree-C(r,2) polynomiality for K_{r,m}, and prove eMLT(G) = MLT(G) - 1 and weMLT(G) = wMLT(G) - 1 via EDM framework liftability and stress duality together with the min(N-c, n-1) empirical exceedance-cell rank formula and the minimal K_{5,5} (10-vertex, 25-edge) obstruction to converse generic-completion-rank elimination.",
+"authors": [
+"123456"
+],
+"categories": [
+"math.ST",
+"math.AG",
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.01137v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01137v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.14910",
 "title": "Milnor fillings for non-standard contact structures on lens spaces",
 "abstract": "For each lens space which admits non-standard tight contact structures we show that for at least one such contact structure all minimal symplectic fillings arise as Milnor fibres of non-normal toric surface singularities.",
@@ -2946,6 +3213,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01122",
+"title": "Noncommutative Grothendieck rings of complex fusion categories: rank 7",
+"abstract": "We classify the noncommutative Grothendieck rings of rank-seven complex fusion categories up to based-ring isomorphism. In addition to the two known integral rings of dimensions $24$ and $60$, there is a unique nonintegral ring. Its Frobenius–Perron dimension is $540+240\\sqrt5$. We construct a finite-depth subfactor of index $(7+3\\sqrt5)/2$ whose two even parts have this Grothendieck ring. Every categorification of the ring has a pseudo-unitary Galois conjugate. The Drinfeld center of any pseudo-unitary categorification has the same modular data as the center of the Fibonacci Hecke category of type $A_3$. This center has rank $29$ and twist order $60$. Its modular data are characterized among pseudo-unitary modular categories by the multiset of pairs $(\\operatorname{FPdim} X,\\theta_X)$ over its simple objects $X$.",
+"authors": [
+"Sébastien Palcoux"
+],
+"categories": [
+"math.QA",
+"math.CT",
+"math.OA"
+],
+"link": "https://hexagonmath.org/abs/2612.01122v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01122v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00987",
 "title": "Nonreal roots of local h-polynomials of barycentric subdivisions",
 "abstract": "In 2025, Athanasiadis asked whether the local $h$-polynomial of the barycentric subdivision of every CW-regular subdivision of a simplex is real-rooted. We give a negative answer in the least possible dimension, five, using a subdivision with $97$ cells whose restriction to each proper face is unsubdivided. More generally, for each integer $m\\ge 0$ we construct a subdivision with the same proper face restrictions and local $h$-polynomial $(21+2m)x(1+x)^4+111x^2(1+x)^2+93x^3$ after barycentric subdivision. All five roots are real for $m\\le 6$, and zero is the unique real root for $m\\ge 7$. The construction inserts disks with a common boundary inside a simplex. Counting chains in the resulting face poset gives the polynomial, and the substitution $x/(1+x)^2$ reduces the root count to a quadratic. In dimensions at most four, real-rootedness follows by factoring the local polynomial using its nonnegative $\\gamma$-coefficients.",
@@ -3048,6 +3338,27 @@
 "announce": "new",
 "date": "2026-12-10",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01140",
+"title": "On a question of Swan, after Popescu",
+"abstract": "Let $(A,\\mathfrak m)$ be a noetherian regular local ring. There exist a directed set $I$ and a system of regular local rings $(A_i)_{i\\in I}$ with an isomorphism $\\varinjlim_{i\\in I}A_i\\xrightarrow{\\sim} A.$ Each $A_i$ is essentially of finite type over $\\mathbf Z$. The maps $A_i\\to A_j$ for $i\\leq j$ and the induced maps $A_i\\to A$ are local. We follow Popescu's argument for complete rings. If $A$ is countable and ramified, we use the cotangent complex to construct an unramified regular local ring $C$ with a regular parameter $t$ such that $C/tC\\simeq A$.",
+"authors": [
+"Niels Feld"
+],
+"categories": [
+"math.AC"
+],
+"link": "https://hexagonmath.org/abs/2612.01140v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01140v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3965,6 +4276,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01130",
+"title": "Ten Certified Limit Cycles in a Globally Dissipative Strictly Reversible Trimolecular Mass-Action Chemical Reaction Network: R(3) >= 10, W(3) >= 10, M(3) >= 10, and S(3) >= 10",
+"abstract": "We construct and triple-certify an explicit two-species, single-linkage-class, strictly reversible mass-action Chemical Reaction Network (CRN) consisting of 15 bidirectional elementary reaction pairs (30 directed reactions) on the 10 planar trimolecular complexes, in which every reaction pair has reactant and product molecularity at most 3, single-unit stoichiometry (|Delta X|, |Delta Y| <= 1), and exact strictly positive rational forward and reverse rate constants spanning a compact macroscopic dynamic range of DR = 126.64x (with zero tiny-rate perturbation). Global dissipativity is proved via an exact three-square LDL^T Sum-of-Squares (SOS) certificate for the pure Euclidean Lyapunov energy V(X,Y) = (X^2 + Y^2)/2 yielding the compact trapping disk X^2 + Y^2 <= 55^2. Strictly inside the positive concentration orthant (X >= 1.5877, Y >= 1.0667), the network exhibits ten strictly hyperbolic, minimal-period, pairwise-disjoint limit cycles: six nested around the attracting focus F_1 = (103/64, 245/128) and four nested around the repelling focus F_2 = (271/128, 39/32). This establishes simultaneously R(3) >= 10, W(3) >= 10, M(3) >= 10, and S(3) >= 10, surpassing the standing weakly reversible bound W(3) >= 3 of Craciun and Erban (J. Math. Biol., 2025) by 3.33x while upgrading weak reversibility to true strict reversibility, and improving upon our prior irreversible record M(3) >= 9, S(3) >= 9 in cycle count, reversibility, rate compactness, and trapping radius. We also prove a general 15-pair strictly reversible interior-spanning basis theorem. All algebraic, reversibility, single-linkage-class, Lyapunov SOS, basis-spanning, and Krawczyk-Banach bridge theorems are formally verified in pure-kernel Lean 4.36.0 (strictly on standard axioms), while all ten limit cycles, strict orthant positivity, hyperbolicity, minimal period, and all 45/45 pairwise 2D tube disjointness proofs are independently certified in both Julia 1.11 (Arblib.jl / FLINT-Arb) and pure Python (mpmath.iv).",
+"authors": [
+"Ivan Besevic"
+],
+"categories": [
+"math.DS",
+"math.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.01130v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01130v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.01065",
 "title": "The Barth--Ionescu conjecture on complete intersections",
 "abstract": "We present a proof of the Barth--Ionescu conjecture, which asserts that every smooth irreducible nondegenerate complex projective variety of dimension $n$ and degree $d\\le n-1$ is a complete intersection, except for the Pl\\\"ucker Grassmannian $\\operatorname{Gr}(2,5)$. Our approach combines an arithmetic rigidity theorem that forces the formal normal degrees to be positive integers with a geometric realization theorem that constructs defining equations from numerical complete intersection data under explicit degree-block inequalities. The argument introduces a finite Hilbert-character method and a relative line-contact technique, and requires no computer enumeration.",
@@ -3976,6 +4309,27 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.01065v1",
 "pdf": "https://hexagonmath.org/pdf/2612.01065v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01123",
+"title": "The Block Complexity of Algebraic Numbers Is Effectively Superlinear",
+"abstract": "We prove that the block complexity of the base-b expansion of a real algebraic irrational number of degree d is effectively superlinear. Building on the effective Subspace and Ridout Theorems announced by Alpöge and an anonymous collaborator in December 2026, we show that for every C ≥ 1 the number of distinct blocks of n digits exceeds Cn for every n beyond an explicit bound, and in fact exceeds c(d) n (log n)^(1/6) / (log log n)^(7/6) for every n beyond an explicit threshold independent of b. This answers a question of Konyagin recorded by Bugeaud in 2008. We also give explicit bounds for stammering prefixes and runs of equal digits (settling Bennett and Bugeaud's open problem on the effective exponent v_b^eff for quadratic irrationals), and for palindromic and stammering prefixes of continued fractions when d ≥ 3. Previously these results were known only in ineffective form, apart from weaker explicit bounds.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01123v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01123v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-10",
@@ -4002,6 +4356,29 @@
 "announce": "new",
 "date": "2026-12-10",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01112",
+"title": "The conformal Fisher ladder $d^2/(d+1)$: spherical Cauchy families, $d$-leg tripod extrema, spectral bathtub inequalities, and characterisations of dimension three",
+"abstract": "The rational sequence $\\operatorname{rung}(d) := \\frac{d^2}{d+1}$ ($d = 1, 2, 3, 4, \\dots \\mapsto \\tfrac{1}{2}, \\tfrac{4}{3}, \\tfrac{9}{4}, \\tfrac{16}{5}, \\dots$) arises independently in three distinct mathematical domains: the information geometry of Möbius-invariant spherical Cauchy families on $S^d \\subset E^{d+1}$, extremal harmonic-defect ratios on complete $d$-vertex graphs, and spectral-cutoff variational problems on round spheres and cylinders. We unify these appearances in a standalone pure-mathematics framework and isolate the exact algebraic and analytic mechanisms that single out dimension $d = 3$. First, on the unit sphere $S^d \\subset E^{d+1}$ ($d \\ge 2$), we pair the Möbius Jacobian (spherical Cauchy) Fisher metric $g_F = \\frac{d^2}{d+1}g_{\\mathbb H^{d+1}}$ on the Poincaré ball $B^{d+1}$ (McCullagh 1996; Kato and McCullagh 2020) with the two-sided ambient Dirichlet-to-Neumann half-sum $B_d = \\tfrac{1}{2}(\\Lambda_{\\rm in} + \\Lambda_{\\rm out}) = \\sqrt{-\\Delta_{S^d} + (\\frac{d-1}{2})^2}$. At the origin $b = 0$, the pullback $\\int_{S^d}(\\partial_i u_0)\\,B_d\\,(\\partial_j u_0)\\,d\\mu = 2\\delta_{ij}$ is independent of $d$, yielding $g_F(0)_{ij} = \\frac{2d^2}{d+1}\\int_{S^d}(\\partial_i u_0)B_d(\\partial_j u_0)\\,d\\mu$; on $S^3$, we record the exact intra-shell quadrupole Fisher law $\\tfrac{2}{3}n^2$ and the conformal invariance and diagonal KL concentration of the restricted $4$D harmonic Green kernel $(4\\pi^2|x - y|^2)^{-1}$. Second, extending the three-leg tripod rate of OpenAI Math (2026) to $d \\ge 2$ positive arm lengths $a = (a_1, \\dots, a_d) \\in \\mathbb R_{>0}^d$ with complete-graph pairwise wire length $W(a) = \\sum_{i < j}(a_i + a_j) = (d - 1)\\sum_{i=1}^d a_i$ and harmonic-defect rate $D_*(a) = \\sum_{i=1}^d a_i - (\\sum_{i=1}^d a_i^{-1})^{-1}$, we prove by the arithmetic--harmonic mean inequality that $$\\frac{W(a)}{D_*(a)} \\;\\le\\; \\frac{d^2}{d + 1} \\qquad \\forall\\,a \\in \\mathbb R_{>0}^d,$$ with equality if and only if $a_1 = \\cdots = a_d$ (reproducing the entire conformal Fisher ladder). Among all positive $d > 0$, $d = 3$ is the unique solution of both the half-mean-curvature square law $\\operatorname{rung}(d) = (d/2)^2$ and the consecutive-rung product law $\\operatorname{rung}(d - 1)\\,\\operatorname{rung}(d) = d$ ($\\tfrac{4}{3}\\cdot\\tfrac{9}{4} = 3$). Third, for spectral cutoff traces on $S^d(a)$ weighted by profiles $0 \\le \\varphi \\le 1$ (smooth for the pointwise expansion, measurable for the moment functionals), we derive the two-term Weyl--Seeley moment coefficients $c_0(d), c_2(d)$ and prove via the bathtub principle that the dimensionless ratio $\\mathcal I_d[\\varphi] = c_0(N_d c_2)^{-(d+1)/(d-1)}$ is uniquely minimised in every dimension $d \\ge 2$ by the indicator cutoff $\\varphi = \\mathbf 1_{[0, 1]}$ (satisfying $2M_1/M_0 = 1$ at $d = 3$). Under the sphere-area normalisation $N_d = S_{d-1}$, $\\mathcal I_d[\\mathbf 1_{[0,1]}]$ is provably transcendental for every integer $d \\ge 2$ except $d = 3$ (where it equals $\\tfrac{9}{4} = \\operatorname{rung}(3)$); under $N_d = 4\\pi$, it is transcendental for every even $d$ and rational uniquely at $d = 3$ across all $2 \\le d \\le 25$. On the cylinder $\\mathbb R \\times S^d(a)$, the sharp-cutoff ratio between the half-trace sum and the Weyl mode count simplifies identically to $\\rho_{\\rm spec}(d) = \\sqrt{\\pi}\\,\\Gamma(\\frac{d+1}{2})/\\Gamma(\\frac{d}{2})$, and Cauchy--Schwarz on the Gamma integral proves $\\rho_{\\rm spec}(d) < \\sqrt{\\pi d/2} < d - 1$ for all $d \\ge 4$, showing unconditionally that $\\rho_{\\rm spec}(d)$ coincides with the Euler--Legendre scaling ratio $d - 1$ if and only if $d = 3$. Finally, we pair the two Fisher readings of an $\\ell = 1$ normal displacement of $S^d(a) \\subset E^{d+1}$ and record as an open problem the structural bridge between the $d$-leg tripod rate, asymptotic tensor spectra, and Kubota's mean-width integral in $E^4$.",
+"authors": [
+"Jay Thrussell"
+],
+"categories": [
+"math.DG",
+"math.SP",
+"math.ST"
+],
+"link": "https://hexagonmath.org/abs/2612.01112v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01112v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -4189,6 +4566,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01121",
+"title": "The Half-Conic Theorem: an integral basis of the Néron–Severi lattice of the Fermat sextic surface",
+"abstract": "Let $X\\subset\\mathbb{P}^3$ be the complex Fermat sextic surface $x_0^6+x_1^6+x_2^6+x_3^6=0$. Its Picard number is $86$, and the $108$ lines and $144$ curves of Aoki and Shioda span a sublattice $L$ of rank $86$ and index $3^{18}$ in $\\mathrm{NS}(X)$. We show that $18$ explicit smooth elliptic quartic curves fill this gap: $$\\mathrm{NS}(X)=\\big\\langle\\,108\\text{ lines},\\ 144\\text{ Aoki–Shioda curves},\\ 18\\text{ elliptic quartics}\\,\\big\\rangle_{\\mathbb{Z}}$$ (the Half-Conic Theorem). Each quartic is $\\{x_k^2=Q_1(x_i,x_j),\\ x_l^2=Q_2(x_i,x_j)\\}$ for binary quadratic forms with $Q_1^3+Q_2^3=-(x_i^6+x_j^6)$; such pairs correspond to the pairings of the six roots of $u^6+v^6$ into three pairs with linearly dependent quadratics, and only three pairs $(Q_1,Q_2)$, over $\\mathbb{Q}(\\zeta_{12},\\sqrt[3]{2})$, are needed. Under the squaring map $X\\to\\{y_0^3+y_1^3+y_2^3+y_3^3=0\\}$ each quartic covers a conic of the Fermat cubic surface, and its class is, modulo $L$, the anti-invariant half of the pull-back of that conic. The curves were found as sections of the elliptic K3 surfaces $X/(\\mathbb{Z}/2)^2$ obtained by dividing by two sign changes; with them these K3 surfaces reach their full Néron–Severi lattice, of discriminant $-108$. The proof of integral generation is a determinant identity, $|\\det M|=2^{40}3^{30}=|\\mathrm{disc}\\,\\mathrm{NS}(X)|$, for the lattice $M$ spanned by the $270$ curves; the lattice statements are checked in Lean 4 with Mathlib; the intersection numbers of the lines and Aoki–Shioda curves are computed exactly in characteristic $0$, and those of the quartics as intersection lengths modulo a prime of good reduction, which equal them by specialization.",
+"authors": [
+"Rafael Amichis Luengo"
+],
+"categories": [
+"math.AG",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01121v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01121v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.14024",
 "title": "The Hitchin fibration for twisted Higgs bundles over the projective line",
 "abstract": "We describe the Hitchin fibration for $\\mathcal{O}(t)$-twisted Higgs bundles on the complex projective line in any rank $r$, degree $d$, and twist $t\\geq 0$. For $t>0$, the Hitchin map is projective and flat, with connected Cohen--Macaulay fibres. In rank two and odd degree, we identify the relative Hilbert scheme of $t-1$ points on the spectral curves with the blow-up of the moduli space along a determinantal splitting locus. At $t=3$ the centre is a section, and the blow-up commutes with base change on the Hitchin base. In coprime degree we construct a birational Grassmannian model in all ranks.\n  For positive twist and coprime degree, we identify the irreducible components of the nilpotent cone as closures of repelling strata of stable line-bundle chains. We count them by their kernel degrees and, in rank two, determine their generic multiplicities. From the point count of Mozgovoy and O'Gorman we derive the ordinary Poincar\\'e polynomial and its independence of the coprime degree. At $t=0$ the space is $\\mathbb{A}^r$ if $r\\mid d$ and empty otherwise.\n  Finally, we link the results and perspectives here to closely related problems in algebraic geometry, number theory, and physics. For $n=t+2\\geq 3$ punctures, we compare fixed-residue Hitchin maps with relative character varieties. We identify smooth rank-two hyperpolygon fibres with theta complements for suitable weights. The Hitchin coefficients are scalar modular forms, their fixed-residue variations are cusp forms, and Higgs forms are Dolbeault counterparts of vector-valued modular forms. For simple ramification away from the punctures, we compute period variations along the cusp-form directions by twisted topological recursion. At five punctures with weights $1/4$ and $3/4$, evaluation of weight-two Higgs forms detects the Abel blow-up centre on the smooth strongly parabolic locus.",
@@ -4251,6 +4650,27 @@
 "announce": "new",
 "date": "2026-12-10",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01124",
+"title": "The irrationality exponent of $\\sum_{n\\ge0}1/L_{2^n}$",
+"abstract": "Let $L_n$ be the Lucas numbers. We prove that the irrationality exponent of $\\sum_{n\\ge0}1/L_{2^n}$ is equal to $2$. More generally, for every integer $t$ with $|t|\\ge3$ the number $\\sum_{m\\ge0}1/x_m$, where $x_0=t$ and $x_{m+1}=x_m^2-2$, has irrationality exponent $2$; consequently $\\sum_n 1/V_{k2^n}$ has irrationality exponent $2$ for the companion Lucas sequence $V_n=\\varepsilon^n+\\bar\\varepsilon^n$ of every real quadratic unit $\\varepsilon$. The irrationality of these numbers is classical (André-Jeannin, Duverney); the new statement is the exact value of the exponent. The number $\\sum_n1/L_{2^n}-1$ is the value of the paperfolding Mahler function at the quadratic unit $\\varphi^{-2}$; the key observation is that the substitution $w=z+1/z$ turns it into the value of a Laurent series in $1/w$ with integer coefficients at the integer point $w=3$, to which the Hankel–Padé method of Bugeaud, Han, Wen and Yao adapts. The Hankel determinants of this Laurent series are all odd, because modulo $2$ it becomes a quadratic power series over $\\mathbb{F}_2$ whose continued fraction has all partial quotients of degree one. We also bound the irrationality exponent at rational points $a/s$.",
+"authors": [
+"Shawn Krisman"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01124v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01124v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -4413,6 +4833,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01136",
+"title": "The series $\\sum_{n\\ge1}b^{3n}/(b^{2n}-1)^3$ lies outside $\\mathbb{Q}(b)$ for every Pisot or Salem number $b$",
+"abstract": "Let $b>1$ be a real algebraic integer whose other conjugates all lie in the closed unit disk. We prove that $\\Xi(b)=\\sum_{n\\ge1}b^{3n}/(b^{2n}-1)^3$ does not lie in $\\mathbb{Q}(b)$. For integers $b\\ge2$ this is our earlier irrationality theorem (Hexagon 2612.00128). Consequences: for every integer $T\\ge3$ the sum of the reciprocal cubes of the sequence $U_0=0$, $U_1=1$, $U_{n+1}=TU_n-U_{n-1}$ lies outside $\\mathbb{Q}(\\sqrt{T^2-4})$, which strengthens the irrationality proved in Hexagon 2611.00491; in particular $\\sum_{n\\ge1}F_{2n}^{-3}\\notin\\mathbb{Q}(\\sqrt5)$. The proof combines the determinants and the arithmetic estimates of the integer-base proof with the polynomial normalisation and disk bound that twinheterodox introduced for algebraic bases (Hexagon 2611.00623) and used for related Lambert series (Hexagon 2611.00639, 2612.00644).",
+"authors": [
+"Shawn Krisman"
+],
+"categories": [
+"math.NT",
+"math.CA"
+],
+"link": "https://hexagonmath.org/abs/2612.01136v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01136v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.00963",
 "title": "The shape of a formal proof: strata and clusters in the dependency graph of Alpöge's Lean proof of the Riemann hypothesis",
 "abstract": "On 20 November 2026 Levent Alpöge published a proof of the Riemann hypothesis in Lean 4. The Lean Focused Research Organization and the Mathlib Initiative have certified the statement and the proof as correct, and the kernel check has been repeated independently. This paper does not check the proof and does not judge its mathematics. It asks what shape the proof has. We read the compiled proof as a graph. Its vertices are 2,175,613 constants (definitions, theorems, axioms): those of the proof and those of the libraries that it reaches. Its arrows are the 41.6 million essential uses of one constant by another. The height of a constant is the length of the longest chain of uses below it; the theorem stands at height 431 and rests on three axioms. Drawn by place in the source and by height, the graph shows horizontal bands and blocks. A rule that knows no mathematics, clustering by persistence of the density, finds twelve strata (intervals of heights) and 46 clusters (24 large, 15 smaller dense spots, 7 above height 347), holding 92% of all constants. We measure what each stands on, and read the lower strata as steps of construction: most rise sharply just above a few constants that very many others use, such as the complex numbers. Up to height 295 these are constants of Lean's library. Above it the graph stands on notions the proof defines itself: a CM field with its conjugation, Hermitian spaces over it, and their unitary groups over the adeles. The outline in Alpöge's note speaks of iterated theta lifts between unitary groups. The end of the proof is small: only 72 theorems stand at height 414 or higher. From the theorem a short chain of statements leads, through one about every Dirichlet character, down to theta lifts between unitary groups; we describe it as a place to start. We name the clusters and say what the picture can and cannot tell about new areas of mathematics. A further section applies four measures from earlier work on dependencies, by Urban and co-authors, to the same graph.",
@@ -4475,6 +4917,27 @@
 "announce": "replace-cross",
 "date": "2026-12-10",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01138",
+"title": "THE STRONG WATANABE–YOSHIDA CONJECTURE FOR HILBERT–KUNZ MULTIPLICITY",
+"abstract": "Let $(R,\\mathfrak{m},\\kappa)$ be a formally unmixed Noetherian local ring of characteristic $p>0$ and dimension $d\\ge 2$, and let $R_{p,d}$ and $S_{p,d}$ denote the hypersurface singularities of type $A_1$ and $A_2$ of dimension $d$. We prove that if $R$ is not a hypersurface, then $\\mathrm{e_{HK}}\\left(R\\right)>\\mathrm{e_{HK}}\\left(S_{p,d}\\right)\\ge\\mathrm{e_{HK}}\\left(R_{p,d}\\right)$. Together with the theorem of Castillo-Rey for complete intersections, this establishes the strong Watanabe--Yoshida conjecture in every dimension and every characteristic, in its sharp form: among the singular rings the quadric $R_{p,d}$ has the smallest Hilbert--Kunz multiplicity, and the next value is that of $S_{p,d}$. In dimensions two through eight the proof is by volume estimates, which rest on a growth estimate for colengths in a box of parameters. In dimensions at least nine it follows from a comparison theorem: from a complete normal domain $R$ which is regular in codimension two and not a hypersurface we construct a complete intersection $B'$, defined by two equations of order two, with $\\mathrm{e_{HK}}\\left(R\\right)-1\\ge\\frac{1}{4}\\bigl(\\mathrm{e_{HK}}\\left(B'\\right)-1\\bigr)$; and we show that $\\mathrm{e_{HK}}\\left(B'\\right)-1>4\\bigl(\\mathrm{e_{HK}}\\left(S_{p,d}\\right)-1\\bigr)$ when $d\\ge 9$. The last estimate requires precise information about $\\mathrm{e_{HK}}\\left(S_{p,d}\\right)$, which we obtain in the representation ring of Han and Monsky. The same method gives explicit formulas for the Hilbert--Kunz functions of diagonal hypersurfaces, and we determine the hypersurfaces whose Hilbert--Kunz multiplicity is equal to $\\mathrm{e_{HK}}\\left(S_{p,d}\\right)$.",
+"authors": [
+"Nicholas Cox-Steib"
+],
+"categories": [
+"math.AC"
+],
+"link": "https://hexagonmath.org/abs/2612.01138v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01138v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -4787,6 +5250,28 @@
 "announce": "new",
 "date": "2026-12-10",
 "ai_mode": "human",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01103",
+"title": "Weak approximation for homogeneous spaces of $\\mathrm{SL}_2$",
+"abstract": "We observe that every homogeneous space of $\\mathrm{SL}_2$ with a rational point over a field of characteristic $0$ is rational; for constant finite stabilizers, stable rationality already follows from a remark of Colliot-Thélène and Sansuc. Consequently, over a number field $K$, weak approximation holds for all such homogeneous spaces, and the approximation property for Galois cohomology (the Grunwald problem) holds, with no exceptional places, for every closed $K$-subgroup of $\\mathrm{SL}_2$ and for every finite $K$-subgroup of $\\mathrm{GL}_2$. As an illustration, we discuss the twisted forms of the binary icosahedral group $\\mathrm{SL}_2(\\mathbb{F}_5)$ which are $K$-subgroups of $\\mathrm{SL}_2$: they are exactly the pure inner forms of the stabilizer of Klein's icosahedral form, which is an outer form over $\\mathbb{Q}$.",
+"authors": [
+"Giancarlo Lucchini Arteche"
+],
+"categories": [
+"math.NT",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.01103v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01103v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-10",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
