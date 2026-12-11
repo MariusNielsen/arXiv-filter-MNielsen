@@ -1,6 +1,6 @@
 {
 "day": "2026-12-11",
-"updated": "2026-12-11T07:05:01+00:00",
+"updated": "2026-12-11T08:04:50+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -913,6 +913,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01205",
+"title": "Chowla Correlations of the Möbius and Liouville Functions in F_q[T] over Finite Fields of Characteristic 2",
+"abstract": "For every fixed power $q$ of $2$ (including $q=2$) and every tuple of pairwise distinct shifts $h_1,\\dots,h_L\\in\\mathbb{F}_q[T]$, we prove that $$ \\frac{1}{q^n}\\sum_{F_1} \\left|\\sum_{F_0}\\prod_{j=1}^L \\mu(F_0^2+TF_1^2+h_j)\\right| \\ll_{q,\\mathbf{h}}\\frac{(\\log n)^2}{n^2}, $$ where $F_0$ and $F_1$ range over the Frobenius coordinates of monic polynomials of degree $n$. In particular, the ordinary Chowla average decays at the same rate. For odd degrees $n=2m+1$, averaging over monic irreducible derivatives $F_1$ of degree $m$ yields the bound $O_{q,\\mathbf{h}}((\\log m)/m)$ for the normalized absolute fibre sums. The proof stays entirely within characteristic $2$ and avoids $\\ell$-adic cohomology: starting from the characteristic-$2$ trace formula for $\\mu$, we take three differences along a Frobenius-norm kernel to cancel the local cubic phase at simple prime divisors of the derivative, and then apply $T$-duality to interchange the two coordinates and bound the resulting Gram average. Combining square-divisor expansion with a dilated progression bound gives fibrewise Liouville cancellation of order $O_{\\mathbf{h}}(1/n)$ over $\\mathbb{F}_2[T]$ for arbitrary pairwise distinct fixed shifts. We also establish exponential even-order cancellation on derivative-bounded cosets, deducing even Rademacher moments and antipodal sign-pattern distributions, and obtain quantitative bounds for phase correlations, short intervals, arithmetic progressions, and Gowers norms. The scope of the Lean 4 formalization is summarized in Section 9.2.",
+"authors": [
+"Haoyu Wang",
+"Changlong Du",
+"Xidan Song"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01205v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01205v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.17090",
 "title": "Cluster realization of $q$-Painlev\\'e symmetries revisited",
 "abstract": "We show that the cluster modular groupoid of $q$-Painlev\\'e type is contravariantly equivalent to the groupoid whose objects are Picard lattices with boundary and whose morphisms are isometries with a boundary correspondence that preserve the boundary orientation. We give a combinatorial algorithm based on Sarkisov factorization for finding the cluster transformation corresponding to a given lattice isometry.",
@@ -1039,6 +1062,27 @@
 "announce": "cross",
 "date": "2026-12-11",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01210",
+"title": "Cyclotomic content of Tschakaloff-Pad\\'e approximants and the irrationality exponents of $\\theta_3(1/b)$, $\\theta_4(1/b)$ and $\\psi(1/x)$",
+"abstract": "We prove that for every integer $b\\ge2$ the irrationality exponents of $\\theta_3(1/b)$, $\\theta_4(1/b)$ and $\\sum_{n\\ge0}b^{-n^2}$ are at most $(17+\\sqrt{145})/12=2.42013\\ldots$, and that the same bound holds for Ramanujan's $\\psi(1/x)=\\sum_{n\\ge0}x^{-n(n+1)/2}$ for every integer $x$ with $|x|\\ge2$. The previous bound for all of these numbers was $(3+\\sqrt5)/2=2.61803\\ldots$, due to Bundschuh (1974); for $\\psi(1/x)$, $|x|\\ge2$, a bound $18/7$ was announced recently by Koizumi and Yokoi. All these numbers are values of the Tschakaloff function $T(z)=\\sum_{k\\ge0}p^{k(k+1)/2}z^k$, and we use the classical explicit Pad\\'e approximants of $T$, whose denominators are Rogers-Szeg\\H{o} polynomials. The new ingredient is a weighted vanishing theorem: at a primitive $e$-th root of unity $\\zeta$ and at every $\\omega$ with $\\omega^e=-1$, the near-diagonal Pad\\'e numerators vanish to weighted order at least $\\lfloor M/e\\rfloor-1$. At the theta points this forces the common factor $\\prod_{d\\ \\mathrm{even}\\le M}\\Phi_d(s)^{\\lfloor M/d\\rfloor}$, which saves $M^2/6+O(M)$ powers of $b$ in an approximation of denominator about $b^{L^2+M^2}$. The same theorem explains why the method gives nothing at the point $z=-1$, whose value is related to Minkowski's $?(e)$.",
+"authors": [
+"Shawn Krisman"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01210v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01210v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1873,6 +1917,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01208",
+"title": "Mathematical Methodology in the Age of AI: A Two-Level Framework for the Healthy Growth of Mathematics",
+"abstract": "Artificial intelligence (AI) changes not only the cost of mathematical investigations but also the feasible ways of organizing them. We argue that a growing effective knowledge burden can constrain the accessible research frontier, and propose a two-level framework for the sustained development of mathematics. Two counterfactual refusals of computational and cognitive assistance motivate a conditional finite-time frontier plateau for a bounded human community, even with ideal cooperation, as well as separate work-rate bounds. Four macro-level directions concern systematic knowledge development, human–AI division of research labour, shared computational infrastructure, and reciprocal support between mathematics and the empirical sciences. Eight micro-level principles concern problem families, structural reformulation, bidirectional reasoning, theory–computation feedback, adversarial inquiry, dynamic allocation, layered verification, and reusable research outputs. The two levels are connected by an evidence-aware lifecycle: an investigation may contribute a versioned mathematical asset to a maintained knowledge system, whose subsequent use, correction and extension feed back into research. We specify a finite support-closure model, prove a localized revalidation criterion for withdrawal of evidence, and state exact conditions for safe reuse and incremental completion of finite catalogues. Conditional cost identities separate reuse from new structural discoveries. A classical extremal-graph example, a reproducible graph census, and 52,224 evidence-withdrawal tests illustrate the proposed mechanisms. Four comparative research hypotheses and an evaluation protocol distinguish reliable mathematical progress from output volume. This is a methodological and expository proposal, not a claim of universal optimality or an empirical demonstration of superior AI research performance.",
+"authors": [
+"Mite Wang"
+],
+"categories": [
+"math.HO",
+"math.CO",
+"cs.AI"
+],
+"link": "https://hexagonmath.org/abs/2612.01208v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01208v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.15951",
 "title": "Multidirectional Middle Convolution and Gauss--Manin Connections via Lie Algebra Cohomology",
 "abstract": "We construct a middle convolution for logarithmic Pfaffian systems on the complement of a braid arrangement. It acts in several coordinates simultaneously and recovers Haraoka's middle convolution in a single coordinate. Our motivation comes from extending Haraoka's Euler integral to several variables. With one integration variable per chosen coordinate, the transform takes the form of a vector-valued analogue of a Selberg-type integral.\n  We use the equivalence between logarithmic Pfaffian systems with constant residues and finite-dimensional modules of the Drinfeld--Kohno Lie algebra. Forgetting the integration variables induces a Lie algebra surjection. The base Lie algebra acts on the kernel's cohomology with coefficients in a module over the source. Under fibrewise nonresonance, this action realizes the Gauss--Manin connection.\n  We construct an equivariant comparison map from top homology to top cohomology of the kernel. With coefficients determined by the input module and one weight per chosen coordinate, its image defines multidirectional middle convolution. Under an explicit spectral condition on the weights and residue sums, it is naturally isomorphic to the composition of Haraoka's convolutions in any order.\n  We establish multidirectional analogues of Katz's composition and inversion laws. Under explicit cohomological conditions, composing convolutions adds their weight vectors, and opposite weights give inverse equivalences. For irreducible inputs and nonzero weights, a nonzero simultaneous convolution is irreducible and isomorphic to each iterated convolution.\n  For suitable highest weights, we realize the reduced dual Knizhnik--Zamolodchikov connection on the dual of a tensor product multiplicity space by convolving a one-dimensional module and twisting the result by a character.",
@@ -2238,6 +2305,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01206",
+"title": "Rational approximations with periodic denominators to the prime constant and related numbers",
+"abstract": "Let $b\\ge2$ be an integer and let $\\rho_b=\\sum_p b^{-p}$, the sum over all primes. We prove that for every $\\eta>0$ there are only finitely many rational numbers $a/(b^s(b^t-1))$ with $s\\ge0$, $t\\ge1$ and $|\\rho_b-a/(b^s(b^t-1))|<(b^s(b^t-1))^{-1-\\eta}$. In the notation of Amou and Bugeaud this says $v_b'(\\rho_b)=0$; equivalently, the characteristic word of the primes has Diophantine exponent $1$ in the sense of Adamczewski and Bugeaud. The same holds for $\\sum_{n\\ge1}b^{-n^2}$. The proof reads approximations of this shape off long periodic windows of the digit sequence, shows that such a window has length proportional to its position, and rules out a long periodic window in the primes with the Siegel-Walfisz theorem applied to the least prime not dividing the period. For the squares a divisor bound replaces the primes in progressions. More generally, for a set $A$ of positive integers let $\\xi_A=\\sum_{n\\in A}b^{-n}$. We show that $\\xi_A$ is irrational with $v_b'(\\xi_A)=0$ if and only if $A$ has no periodic window whose length is proportional both to its position and to its period, a combinatorial condition that does not depend on $b$ and is equivalent to the characteristic word of $A$ having Diophantine exponent $1$. For $b\\ge3$ this is a reformulation of known facts; in base $2$ we need a new carry lemma. As corollaries, $v_b'(\\xi_A)=0$ for every $b\\ge2$ when $A$ is the set of integer parts $\\lfloor n^c\\rfloor$ for a real $c>1$, the $k$-free numbers, the sums of two squares, the primes in an arithmetic progression, or a $\\mathcal B$-free set satisfying a growth condition.",
+"authors": [
+"Shawn Krisman"
+],
+"categories": [
+"math.NT",
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.01206v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01206v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.16486",
 "title": "Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories",
 "abstract": "In this paper we study the $\\mathbb{Q}$-structure of the Fukaya category of a compact symplectic manifold constructed by Lagrangian Floer theory. Roughly speaking, our main theorem asserts that the absolute Galois group of $\\mathbb{Q}$ acts on the Fukaya category, preserving all the structures and symmetries (for example the cyclic symmetry), and that the open-closed and closed-open maps are invariant under this Galois action. More precisely, we work with finitely many objects defined over a finite extension of $\\mathbb{Q}$. This is related to the $\\mathbb{Q}$-structures in mirror symmetry: if homological mirror symmetry holds over $\\mathbb{Q}$, then the mirror map sends the transcendental $\\mathbb{Q}$-structure of the cohomology on one side to the algebraic $\\mathbb{Q}$-structure of the Hodge cohomology on the mirror side. The key notion is the field of definition of a bounding cochain, which is the mirror counterpart of the field of definition of an algebraic subvariety. For toric manifolds the Galois action can be computed, and we obtain many nontrivial examples. As an application we show, for example, that a Lagrangian torus in the complex projective space with nonvanishing Floer cohomology is automatically monotone. For the proof of our main theorem we need to carry out the construction of our previous joint work with Abouzaid, Oh, Ohta and Ono using smooth simplicial cycles instead of de Rham cohomology, and for this purpose we have to overcome various technical difficulties. The AI system Claude (Anthropic) was used in the completion of this paper.",
@@ -2485,6 +2574,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.01207",
+"title": "Tensor-Train Ranks of Ramified Gram-Fiber Densities",
+"abstract": "We determine exact linear representation dimensions for the finite six-square density over $\\mathbb Z_2[\\sqrt2]/(2^r)$. A translation argument proves primitive lifting directly; a cardinality argument supplies the imprimitive descent. Three primitive residue tables then determine a weighted digit recurrence. An exact rational certificate and a nonzero Hankel minor establish homogeneous dimension four, attained also by a nonnegative realization. In least-significant-first pair-digit order the fixed-length scalar tensor has internal ranks $(2,3,\\ldots,3)$. Retaining all minimum-coordinate valuation tails at a terminal site gives cut ranks growing linearly with the depth. Encoding the first $r+1$ tail queries by synchronized unary markers instead gives ranks $(3,4,\\ldots,4)$ in a different tensorization; deeper tails have an explicit zero-target formula. The exact density and truncated target valuation suffice to recover the full tail vector. A standalone integer-arithmetic implementation reproduces 32,767 scalar addresses and 458,753 target--tail entries through uniformizer depth 14, together with exact unfolding ranks and marker checks. The results characterize the effect of arithmetic support and output placement on exact tensor ranks.",
+"authors": [
+"Justin Candler"
+],
+"categories": [
+"math.NT",
+"math.NA"
+],
+"link": "https://hexagonmath.org/abs/2612.01207v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01207v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.01141",
 "title": "The Erdős–Borwein constant and the digits of Lambert series",
 "abstract": "The Erdős–Borwein constant $E(2)$ is not simply normal in base two. Every binary word has positive natural frequency, but zero has frequency in $[0.50754291,0.50754579]$, disproving the equidistribution assertion in Bailey–Crandall's Conjecture 5.3. Yet $\\sum_p(2^p-1)^{-1}$ is normal in base two. For every Pisot base $\\beta>1$, $E(\\beta)=\\sum_{n\\ge1}(\\beta^n-1)^{-1}$ is normal in base $\\beta$ exactly when $\\beta$ is not a power of two. Thus $E(10)$ is normal in base ten. In the golden base $\\phi=(1+\\sqrt5)/2$, the Fibonacci and Lucas sums $\\sum_{n\\ge1}1/F_n$, $\\sum_p1/F_p$ and $\\sum_p1/L_p$ are normal. The latter two lie outside $\\mathbb Q(\\sqrt5)$. For nonnegative integer-valued additive $w$ with $w(p)=1$ at every prime, the number of representations $m=n+w(n)$ has a Poisson$(1)$ limit for $m$ uniform on $\\lbrace 1,\\ldots,X\\rbrace$. For $n+\\omega(n)$ we prove the linear repeated-value asymptotics conjectured by Erdős–Pomerance–Sárközy and determine their constants. For every fixed integer $b\\ge1$, as $x\\to\\infty$ through all real values, $|\\lbrace n\\le x:\\omega(n)=\\omega(n+b)\\rbrace|\\sim x/(2\\sqrt{\\pi\\log\\log x})$. Most proofs model counts of intermediate prime divisors at nearby integers by independent Poisson variables. Carrying gives the explicit digit law of $E(2)$, and related counts without carries give the representation law. Both also use a quantitative two-point estimate. Sufficient scatter in the coefficients gives normality. For integers $a,B\\ge2$ and $G:\\mathbb Z_{\\ge0}\\to\\mathbb Z_{\\ge0}$ with $G(0)=1$, $G(1)=a$ and $G(v)\\le K^v$ for fixed $K\\ge2$, $\\sum_{n\\ge1}B^{-n}\\prod_pG(v_p(n))$ is normal in base $B$ exactly when $a$ and $B$ are multiplicatively independent. We classify ideal Lambert series over number fields and locate a normality threshold for prime-factor profiles at scale $\\sqrt{\\log\\log n}$. All theorems, propositions and corollaries in the main text are formally verified in Lean 4.",
@@ -2593,6 +2704,27 @@
 "announce": "replace",
 "date": "2026-12-11",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01209",
+"title": "The product of $1-1/s_n$ over Sylvester's sequence: irrationality exponent $12/5$ and independence from Cahen's constant",
+"abstract": "Let $x_0\\ge2$ be an integer and $x_{n+1}=x_n^2-x_n+1$; for $x_0=2$ this is Sylvester's sequence $2,3,7,43,1807,\\dots$. We prove that the product $K(x_0)=\\prod_{n\\ge0}(1-1/x_n)$ is transcendental and that its irrationality exponent is exactly $12/5$. The lower bound comes from explicit approximants with reduced denominators $x_{n-1}x_n^2$, made possible by a collapse of the denominators of the partial products; the upper bound comes from a second family built from the $[4/4]$ Pad\\'e approximant of $F(w)=\\prod_{m\\ge0}(1-T^m(w))$, $T(w)=w^2/(1-w+w^2)$. Using Becker's form of Mahler's method and a function-level argument, we also show that $K(x_0)$ is algebraically independent of $\\sum_{n\\ge0}(-1)^n/(x_n-1)$, and also of $\\sum_{n\\ge0}1/(x_n-1)$. For $x_0=2$: $K(2)=0.27891524\\ldots$ is algebraically independent of Cahen's constant. Along the orbits of $x^2-ax+a$ the product $\\prod_{n\\ge0}(1-a/x_n)$ is transcendental for all algebraic $a\\ne0$ and $x_0$ with $x_n\\to\\infty$, and for $a=-1$ and an integer $x_0\\ge2$ its irrationality exponent is exactly $36/17$.",
+"authors": [
+"Shawn Krisman"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01209v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01209v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
