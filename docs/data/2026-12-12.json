@@ -1,0 +1,381 @@
+{
+"day": "2026-12-12",
+"updated": "2026-12-12T00:27:02+00:00",
+"categories": [
+"math.AT",
+"math.AG",
+"math.CT",
+"math.KT",
+"math.RT"
+],
+"papers": [
+{
+"pid": "hexagon:2612.01291",
+"title": "A formalization of the correctness of a deterministic Miller primality test through the arcs of subset sums on primes and their bound",
+"abstract": "Can we slowly and deterministically find every prime number, to infinity? Miller's test answers yes, one number at a time, if the extended Riemann hypothesis holds. In 1990 E. Bach proved that, under that hypothesis, every proper subgroup of $(\\mathbb{Z}/m)^\\times$ misses a positive integer below $2(\\log m)^2$, and so that Miller's test with the bases $a<2(\\log n)^2$ decides primality. This paper reaches that theorem from the arcs of $\\prod(1+z^p)$ and checks the whole road in Lean. A one-sided ceiling on an arc gives GRH for the characters the arc sees (ARCS, Proposition 3). Its windowed form, carried from the arcs to the cyclic level of every character, is the statement whose proof is in the archive of L. Alpöge (Arcs II), and that cyclic ceiling gives GRH for every Dirichlet character and ERH for every abelian field through the receiver of our independent proof. The road has to leave the arcs before it reaches Bach, because every character his proof uses has $\\chi(2)=1$, and no arc sees such a character. Under that ceiling and the classical constant of Rosser and Schoenfeld, the deterministic Miller test with the bases up to $\\lfloor 2(\\log n)^2\\rfloor$ is correct for every odd $n\\ge3$. Bach's Lemma 6.1 and his Theorem 2 are proved on the way, the lemma with the range of $x$ that its proof uses, and for a primitive character from $x\\ge 64$. The analytic part rests on results on Dirichlet $L$-functions written for this purpose. The completed function $\\Lambda(s,\\chi)$ has order one, the constant of its Hadamard product satisfies $\\mathrm{Re}\\,B(\\chi)=-\\tfrac12\\log N-\\sum_\\rho\\mathrm{Re}\\,(1/\\rho)$, and under GRH the sum over its zeros at $s=\\tfrac32$ is a value of $\\Gamma'/\\Gamma$ at $\\tfrac34$ or $\\tfrac54$. These results, with the Hadamard factorization of the PrimeNumberTheoremAnd project, form release 1.2.0 of the library lean-base. Every theorem is checked by the Lean kernel with the three standard axioms alone, and each premise is a named proposition in the statement. The series is read as one race of the primes that comes back to itself, from the cumulative sums of CPS, through the arcs of $\\prod(1+z^p)$, to the race the small primes cannot win for a proper subgroup.",
+"authors": [
+"Antonio Mennillo"
+],
+"categories": [
+"math.NT",
+"cs.LO",
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.01291v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01291v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01301",
+"title": "A linear bound for piercing axis-parallel rectangles",
+"abstract": "Gy\\'arf\\'as and Lehel asked whether every finite family of axis-parallel rectangles in the plane with no $k+1$ pairwise disjoint members can be pierced by $O(k)$ points. We answer this question affirmatively.",
+"authors": [
+"Shira Zerbib"
+],
+"categories": [
+"math.CO",
+"cs.CG"
+],
+"link": "https://hexagonmath.org/abs/2612.01301v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01301v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01305",
+"title": "A sharp valuation bound for lacunary polynomials on a line",
+"abstract": "For a linear combination of $m\\ge 2$ linearly independent polynomials $X^{a_i}(1+X)^{b_i}$ over a field of characteristic zero, with all coefficients nonzero, we prove that the order of vanishing at zero exceeds $\\min_i a_i$ by at most $2m-3$. This answers a question of Chattopadhyay, Grenet, Koiran, Portier and Strozecki. If exactly $r\\ge 2$ terms attain the minimum, the sharp bound on the excess is $2m-r-1$. The proof counts sign changes during successive divisions by $Y-1$, where $Y=1+X$. It yields a linear gap criterion for detecting linear factors.",
+"authors": [
+"Alexander Whatley"
+],
+"categories": [
+"math.AC"
+],
+"link": "https://hexagonmath.org/abs/2612.01305v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01305v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01297",
+"title": "An imaginary quadratic field of 3-rank at least 9 and the FrontierMath open problem on large ℓ-rank",
+"abstract": "We show that the class group of the imaginary quadratic field \\(K=\\mathbb{Q}(\\sqrt{-D})\\) of discriminant \\(-D\\), where \\[ D=378299145286766059274522169812658966292=2^2\\cdot401\\cdot1201\\cdot p \\] with \\(p\\) prime, contains a subgroup isomorphic to \\((\\mathbb{Z}/3\\mathbb{Z})^9\\). We exhibit nine independent classes of order \\(3\\) as reduced binary quadratic forms; the verification is a finite computation and uses no unproved hypothesis. The largest \\(3\\)-rank previously known for a quadratic field was \\(8\\), due to Elkies. By Scholz's reflection theorem, the real quadratic field of discriminant \\(3D\\) has \\(3\\)-rank at least \\(8\\); the previous record for real quadratic fields was \\(7\\). This gives a certificate for the pair \\((\\ell,r)=(3,9)\\) of the FrontierMath open problem “Large \\(\\ell\\)-Rank in Class Groups of Imaginary Quadratic Fields”. The field \\(K\\) is attached to the Mordell curve \\(y^2=x^3-D\\), on which Samuel Li found \\(18\\) independent rational points in October 2026. We prove that the rank of this curve is at most \\(1\\) plus the sum of the \\(3\\)-ranks of the two fields, and that nine of Li's points give nine independent classes of order \\(3\\) in the class group of \\(K\\). Under the generalized Riemann hypothesis, the \\(3\\)-rank of \\(K\\) is exactly \\(9\\) and the rank of the curve is exactly \\(18\\).",
+"authors": [
+"Qiyuan Gu"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01297v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01297v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01293",
+"title": "Bidegree bounds for polynomial Goldbach and prime pairs",
+"abstract": "We bound the Betti numbers of a quadratic local system one degree at a time and apply the bound to two prime problems over $\\mathbb F_q[T]$. For every fixed odd prime power $q\\ge 50\\,000$, we obtain a uniform power saving of $1/7\\,000$ in the von Mangoldt sums for polynomial Goldbach and prime pairs. The first polynomial is monic of degree $n$. The Goldbach target is any monic polynomial of degree $n+1$, and the shift in the prime-pair problem is any nonzero polynomial of degree less than $n$. For $q\\ge 10^{10}$ we recover the error $O_q(q^{23n/24})$ obtained by Gou, Wang and Xu for $q>10^{200}$. We use their vanishing theorem and sharpen the estimate for the remaining cohomology by slicing in the original parameters of a system of bidegree at most $(1,1)$.",
+"authors": [
+"Meng Tong"
+],
+"categories": [
+"math.NT",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.01293v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01293v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01303",
+"title": "Bombieri--Lang and the main conjecture for systems of diagonal equations",
+"abstract": "Let $k_1<k_2<\\dots<k_t$ be positive integers with sum $K$, and let $J_{s,\\mathbf{k}}(X)$ denote the number of solutions of the system $\\sum_{i=1}^s(x_i^{k_j}-x_{s+i}^{k_j})=0$ $(1\\leqslant j\\leqslant t)$ in positive integers $x_i$ not exceeding $X$. Assuming the weak Bombieri--Lang conjecture over $\\mathbb{Q}$, we establish the main conjecture $J_{s,\\mathbf{k}}(X)\\ll X^{s+\\varepsilon}+X^{2s-K}$ for every such system, and an asymptotic formula when $s>K$. When $t=1$ the critical case $s=K$ is Hypothesis $K^*$, which we deduced earlier from the same conjecture. With arbitrary complex weights, we obtain the conjectured discrete restriction estimates for every such system, up to a factor $X^\\varepsilon$. In the proof, a block of variables is lifted to a family of complete intersections. For general values of the parameters these have canonical singularities, and are then of general type, as soon as the diagonal complete intersection attached to the block has log canonical threshold equal to its codimension. We establish this property unconditionally, in the sharp range for the size of the block, through a mean value estimate for an oscillatory integral over $\\mathbb{C}$. The estimates at the critical exponent extend to number fields.",
+"authors": [
+"Morley Davidson",
+"Trevor Wooley"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01303v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01303v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01298",
+"title": "Breaking 72 Records in Grassl's Quantum Code Tables on a Laptop via Subset-Exact Expurgation",
+"abstract": "We report 63 explicit, pure binary qubit stabilizer codes across minimum distances d in {5, 6, 7} (block lengths n in [83, 255]) that strictly improve 72 distinct lower-bound entries in Markus Grassl's codetables.de above both the November 4, 2026 snapshot and Marin Girard's Argonne Aurora supercomputer release (arXiv:2611.08744), including nine double-qubit (+2k) jumps. By replacing the stalled endgame of random Clifford expurgation (where 1-bit hill-climbing plateaus near a 58% elimination rate) with random Subset-Exact GF(2) Gaussian elimination and a 10-core cache-resident parallel meet-in-the-middle engine on a single laptop, we sweep 6/6 (100%) of Girard's open cells at d = 6, 24/25 (96%) at d = 7, and 32/40 at d = 5 (plus [[136,113,5]]), reaching encoding rates up to 90.16% (d = 5) and 84.71% (d = 7) with gains up to +1.20 percentage points (+1.96% relative) and overhead reductions up to -7.4% over post-Girard SOTA (up to +2.54 pp / -13.8% overhead vs. Grassl Nov 2026). All 63 codes are certified 63/63 PASS by Marin Girard's unmodified external verify/certify_distance.py (exact purity, low_weight_stabilizers = 0), a standalone zero-shared-code C verifier (17s total), and Lean 4.36.0 kernel proofs of expurgation soundness.",
+"authors": [
+"Marco Marchesi"
+],
+"categories": [
+"quant-ph",
+"math.IT",
+"cs.IT"
+],
+"link": "https://hexagonmath.org/abs/2612.01298v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01298v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01302",
+"title": "Graph Puzzles V.2-preview: The complex flow number of the Petersen graph",
+"abstract": "We prove that the complex flow number of the Petersen graph is $1+\\sqrt{7/3}$, as conjectured by Mattiolo, Mazzuoccolo, Rajnik and Tabarelli. The optimal flow is unique up to graph automorphisms, positive scaling and orthogonal maps of the plane. We find a nine-cycle whose chords force threefold symmetry of the flow polygon. Replacing vertices by triangles preserves this value exactly when the unexpanded vertices contain an independent set of size four.",
+"authors": [
+"Nikolay Ulyanov"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.01302v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01302v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01296",
+"title": "MÖBIUS CANCELLATION IN BOMBIERI'S ASYMPTOTIC SIEVE: GLOBAL CANCELLATION DOES NOT FORCE PRIMES, CANCELLATION AT LEVEL xα DOES",
+"abstract": "Ford (2005) asked whether a non-negative sequence with level of distribution $x^\\nu$ and strong global Möbius cancellation, $\\sum_{n \\le x} a_n \\mu(n) \\ll_B x (\\log x)^{-B}$, must have the expected number of primes. He settled the analogous question for the generalised von Mangoldt sums $\\Lambda_k$, $k \\ge 2$, and left the case of primes ($k = 1$) open. We give a sequence $0 \\le a_n \\le 2$ that has level of distribution $x^\\nu$ for every $\\nu < 1$ and the global Möbius cancellation, and that vanishes on every large prime. A two-scale variant keeps Möbius cancellation in all progressions $0 \\bmod d$ with $d \\le x^{1/(7 \\log \\log x)}$. In the other direction we note that, in Bombieri's regime, Möbius cancellation in the progressions $0 \\bmod d$ for $d \\le x^\\alpha$, with any fixed $\\alpha > 0$, forces the prime number theorem for the sequence. This is a transfer of a mechanism of Murty and Vatwani. So the threshold for the level of the Möbius information lies between $x^{1/(7 \\log \\log x)}$ and $x^\\alpha$.",
+"authors": [
+"Jasper Ben Reichardt"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01296v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01296v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01307",
+"title": "Odd components of the Kontsevich integral of the knot $8_{17}$",
+"abstract": "The completeness problem for Vassiliev invariants includes the question of whether a rational finite-type invariant can distinguish a knot from its reverse. We study the non-invertible knot $8_{17}$, whose reverse is isotopic to its mirror image. For this knot orientation detection is equivalent to nonvanishing of some odd-degree component of the Kontsevich integral. We give a computer-assisted argument for the vanishing of the full components in degrees $13,15,17$ and $19$. The calculation concerns connected Jacobi diagrams with an odd number of legs and gives orientation insensitivity through degree $19$ for all knots and through degree $20$ for negatively amphichiral knots. A separate computation, with no bound on the number of legs, proves odd-leg vanishing through eight loops and reduces the nine-loop case to five trivalent graphs. We also obtain a four-loop result for two commuting colors. Finally, we show that a single nonzero odd component for $8_{17}$ would force every subsequent odd component to be nonzero. The existence of such a component remains open.",
+"authors": [
+"Ivan Dorofeev"
+],
+"categories": [
+"math.GT"
+],
+"link": "https://hexagonmath.org/abs/2612.01307v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01307v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01304",
+"title": "On subfactors of integer index",
+"abstract": "We show that any subfactor of integer index $N$ comes from an action of the quantum permutation group $S_N^+$, unique up to conjugacy. The action is semidual, and takes place on a ${\\rm II_1}$-factor for $N\\geq5$. Our argument gives in particular a short proof of the factoriality of $L^\\infty(S_N^+)$ for $N\\geq5$. We compute the standard invariant, and show that for $N\\geq4$ the minimal actions correspond precisely to the $A_\\infty$ subfactors.",
+"authors": [
+"Teo Banica"
+],
+"categories": [
+"math.OA",
+"math.QA"
+],
+"link": "https://hexagonmath.org/abs/2612.01304v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01304v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01300",
+"title": "Schauder bases in Lipschitz-free spaces over Banach spaces",
+"abstract": "If a Banach space $X$ has a Schauder basis with basis constant $b$, then its Lipschitz-free space $\\F(X)$ has a Schauder basis with basis constant at most $K b$ for an absolute constant $K$. In particular, $\\F(\\ell_2)$ and $\\F(c_0)$ have Schauder bases. We construct commuting projections onto the free spaces of nested finite grids whose mesh sizes decrease rapidly from one coordinate to the next. To obtain a basis, we enlarge each difference space by a copy of the preceding projection range without changing the isomorphism class of $\\F(X)$.",
+"authors": [
+"Samir Hamad"
+],
+"categories": [
+"math.FA"
+],
+"link": "https://hexagonmath.org/abs/2612.01300v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01300v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01308",
+"title": "Sharp gaps in adaptive dimension certification for positive three-moment realizations",
+"abstract": "We study the least state dimension of a strictly positive symmetric realization of three matrix moments when the middle moment lies in a Löwner interval. A full-interval adaptive positive-subspace certificate may underestimate this dimension. We prove an order-constrained rank repair and classify every attainable pair of true and adaptive additional dimensions $(k,q)$: $0\\le q\\le k\\le p$, $2k-q\\le p$, and $q=0\\Rightarrow k=0$. The maximum gap is $\\lfloor(p-1)/2\\rfloor$. At prescribed width rank $r$ and fixed-null coupling rank $s$, the attained maximum is $\\min\\{r-s,\\lfloor r/2\\rfloor,\\lfloor(p-1)/2\\rfloor\\}$. Rational constructions establish sharpness. Appendices give quantitative stability, correction-budget profiles, non-unit jumps and necessary conditions for larger jumps. The seven-channel maximum single jump remains open. The model is state-only with three moments.",
+"authors": [
+"Atsuo Sadahiro"
+],
+"categories": [
+"math.OC",
+"math.FA"
+],
+"link": "https://hexagonmath.org/abs/2612.01308v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01308v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01299",
+"title": "Tensor semistability and asymptotic slice rank over arbitrary fields",
+"abstract": "We prove that Kronecker products preserve geometric semistability under the full special linear groups of the grouped tensor factors, in every characteristic. This answers a question of Sawin. In positive characteristic we reuse one Steinberg module to obtain nonvanishing determinant contractions of arbitrarily large tensor powers with only a bounded number of exceptional positions. We use the product theorem to compute weighted asymptotic slice rank over every field. The limit exists, is invariant under field extension, and determines Strassen's upper support functionals computed over the algebraic closure. These functionals are spectral points, proving the conjecture of Christandl, Lysikov and Zuiddam. We also prove Derksen's weighted product inequality for $G$-stable rank over perfect fields. Over a perfect field the support minimum can be taken in ground-field bases. Over every imperfect field we construct a three-tensor for which the ground-field support functional is strictly submultiplicative on its square at every strictly positive weight.",
+"authors": [
+"Sayed Barez"
+],
+"categories": [
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.01299v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01299v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01289",
+"title": "The non-archimedean Hitchin map and integrality of rigid local systems",
+"abstract": "Let $X$ be a compact connected K\\\"ahler manifold, and $K$ a complete non-archimedean valued field. The theory of harmonic maps of Gromov--Schoen and Korevaar--Schoen gives rise to a ``non-archimedean Hitchin map,\" which is a continuous map from the Berkovich analytification of the character variety of $X$ over $K$ to the Hitchin base of $X$. We describe its fibers in terms of microlocal sheaves on the spectral variety. We deduce that every irreducible component of the character variety over $\\overline{\\Q}$ contains an integral point. In particular, rigid local systems with determinant of finite order are integral.",
+"authors": [
+"Daniel Litt"
+],
+"categories": [
+"math.AG",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.01289v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01289v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01294",
+"title": "The permanent graph lies outside the complex polynomial hierarchy",
+"abstract": "We prove that $\\mathsf{PH}_{\\mathbb C}\\subsetneq\\mathsf{PAR}_{\\mathbb C}$ in the Blum--Shub--Smale model. The separating language is the graph of the permanent. Our main result converts a quantified decision procedure for the graph of a degree-$d$ polynomial into an approximating arithmetic circuit of size $(N+1)^{O(k+1)}(d+1)^{O(1)}$, where $k$ counts quantifier blocks and $N$ bounds the total number of coordinates and the cost of each computation path. It suffices that the graph be an irreducible component of the Zariski closure of either answer. The proof follows a generic point through projections and complements. When a fiber loses all its witnesses, we account for witnesses that escape to infinity and for finite limits at which the inner predicate fails. The degree-component lower bound of OpenAI then gives an $\\Omega(\\log n/(\\log\\log n)^2)$ lower bound on the number of blocks for the $n\\times n$ permanent when $N$ is polynomial in $n$.",
+"authors": [
+"Sayed Barez"
+],
+"categories": [
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.01294v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01294v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.01306",
+"title": "Two-Server Arithmetic PIR with Quasi-Polylogarithmic Communication",
+"abstract": "We construct a one-round, two-server arithmetic PIR protocol for a database of $N$ field elements with total communication $C(N)$ satisfying $\\log C(N)=O(a^2)$, where $a\\asymp\\log\\log N$ and communication is measured in native field elements. A single family of polynomial-size arithmetic circuits, generated uniformly in polynomial time, works over every finite field. Each server's complete query has a distribution independent of the target, and the error probability is at most $2^{-N}$ for every field, database, and target. The construction handles large characteristic through blockwise residue moments with controlled denominators, and small characteristic through native packing of private queries and a bounded Frobenius-span representation of the database. We also obtain $\\log C(N)=O(a^2\\log a)$ using only polynomial arithmetic gates, with perfect privacy and zero error on every seed. Separately, without a circuit-size bound, we establish a constant-factor communication equivalence between Boolean and all-field arithmetic PIR with negligible error and statistical privacy, without assuming linearity. Ragavan's lower bound transfers to perfectly private, zero-error all-field protocols without division or zero checks; this transfer does not establish the bound in the general model with error and arbitrary native queries.",
+"authors": [
+"Runsen WANG"
+],
+"categories": [
+"cs.IT",
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.01306v1",
+"pdf": "https://hexagonmath.org/pdf/2612.01306v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-11",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+}
+]
+}
