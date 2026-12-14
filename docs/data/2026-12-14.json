@@ -1,6 +1,6 @@
 {
 "day": "2026-12-14",
-"updated": "2026-12-14T21:07:35+00:00",
+"updated": "2026-12-14T23:22:02+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -377,6 +377,29 @@
 "ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 5,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.02129",
+"title": "A 2-approximation for orienteering",
+"abstract": "In the orienteering problem we are given a metric space with nonnegative rewards on its vertices, two vertices $s$ and $t$, and a length budget. We seek a walk from $s$ to $t$ within the budget that collects as much reward as possible. Chekuri, Korula, and Pál gave a $(2+\\eps)$-approximation in undirected metrics and asked whether a factor of two is attainable. We give a polynomial-time 2-approximation. As in earlier work, it suffices to find walks between two given vertices that collect a required reward and whose length exceeds the distance between the two vertices by at most twice the least possible amount. We construct one list of walks that does this for every required reward at once. Our starting point is that traversing a suitable tree twice, except for the path between the two given vertices, meets this bound whenever the reward of the tree matches the requirement exactly. Matching the requirement costs extra length. We pay for it with length saved where an optimal walk makes little progress toward its destination.",
+"authors": [
+"Hong Li"
+],
+"categories": [
+"cs.DS",
+"math.CO",
+"math.OC"
+],
+"link": "https://hexagonmath.org/abs/2612.02129v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02129v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
 "reasons": [],
 "watched_authors": []
 },
@@ -1098,6 +1121,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.02133",
+"title": "An inverse theorem for affine correlations of multiplicative functions",
+"abstract": "Assuming the generalized Riemann hypothesis for Dirichlet $L$-functions, we propose a proof of the corrected Elliott conjecture at every fixed order. Consider $k$ multiplicative functions bounded by one on forms $a_j n+b_j$ with $a_j>0$ and distinct $\\beta_j=b_j/a_j$. A large mean of their product on $[X,2X]$ forces each function to approximate a twist $\\chi_j(n)n^{it_j}$ of bounded conductor. The simultaneous bounds $\\left|\\sum_j \\beta_j^\\ell t_j\\right|\\ll X^\\ell$ for $0\\leq\\ell<k$ give the sharp height $X^{k-1}$ even when the functions vary with $X$. For a large local Gowers norm of order $s$ on average, the height becomes $X^{k-1}(X/H)^s$ for intervals of length at least $H$ chosen separately at each point, where $H\\to\\infty$ at any rate. We allow separate tests of the full part of each integer supported on primes above $\\exp((\\log X)^\\alpha)$ for fixed $0<\\alpha\\leq1$. We also give a product law for these tests jointly with the Liouville signs. The proposed proof extends Vojdanovski's method for ordinary Chowla correlations to complex arrays. This extension, in particular Proposition 2.1, has not been formally verified.",
+"authors": [
+"Brice Pouly"
+],
+"categories": [
+"math.NT",
+"math.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.02133v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02133v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.01953",
 "title": "An Optimal Algorithm for Online Line Aggregation with Delays",
 "abstract": "In online line aggregation with delays, requests arrive over time on a half-line rooted at the origin. A service of length $L$ serves all pending requests within distance $L$ of the origin and costs $L$. Each request also incurs a linear waiting cost, and the objective is to minimize the sum of service and waiting costs. The best previously known deterministic competitive ratio was $5$, and a lower bound of $4$ was known even for unit waiting rates. We give a deterministic $4$-competitive algorithm for arbitrary positive waiting rates. At each event, the algorithm chooses a service length and, when some requests remain, schedules a future event for those requests. The choice bounds the cost of the current service and the waiting until the scheduled event. The analysis charges each event to disjoint portions of the offline service and waiting costs.",
@@ -1798,6 +1843,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.02135",
+"title": "Covering effective resistance by tripods at the quadratic bound",
+"abstract": "Let $R$ be the effective resistance matrix of the terminals of a finite connected network. Give a distance matrix $D$ the cost $Z(D)=\\max_p 2p^{\\mathsf{T}} Dp$ over probability vectors $p$. We prove that the minimum total cost of tripods whose sum dominates $R$ entrywise is $Z(R)$. Here a tripod is a pseudometric with at most three distinct positions. An optimal cover can reproduce every entry of $R$ exactly if and only if $Ry$ is constant for a maximizing distribution $y$, including at terminals of zero mass. The proof pairs a spanning tree with a two-component spanning forest. Transferring a single edge expresses a signed cut expansion in terms of squared winding numbers. A merging identity then reduces stars to tripods while preserving $y$.",
+"authors": [
+"Josh Winters"
+],
+"categories": [
+"math.CO",
+"math.MG"
+],
+"link": "https://hexagonmath.org/abs/2612.02135v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02135v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.02017",
 "title": "Deciding the order of an endpoint variation for polynomial integrators",
 "abstract": "Consider $\\dot x=u$, $\\dot y=P(x)$, where $P$ is polynomial and $P(0)=0$. For a prescribed nonzero vector, we determine the orders at which it can occur as the first nonzero Taylor coefficient of the endpoint. The controls are uniformly bounded and act in a terminal interval of length $O(\\lambda)$. The endpoint must depend smoothly on the initial state, the terminal time and $\\lambda$. The set of orders is either empty or cofinite, with a computable threshold depending only on the dimensions and the degree bound. For real algebraic data we give an algorithm that computes the minimum, taking it to be infinite for the empty set. The proof uses a finite quadrature that accounts for travel between its nodes. The key estimate holds for every positive continuous semialgebraic density on a closed ball. Each rectifiable path admits a semialgebraic replacement of uniformly bounded complexity with the same endpoints and at most a constant multiple of its weighted length. For finite words of constant controls with smooth durations and amplitudes, minimization over all word lengths is undecidable. We construct a family in fixed dimension with two nonnegative vertical velocities of degree at most eight. The least order for a smooth endpoint is always seven, whereas the least word order is seven or nine. If the encoded computation halts after $\\ell$ steps, the shortest word attaining order seven has exactly $6\\ell+2$ segments. Undecidability persists for a single polynomial map with three outputs when only the target varies.",
@@ -1992,6 +2059,28 @@
 "announce": "new",
 "date": "2026-12-14",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.02139",
+"title": "Effective Quantum Unique Ergodicity for $\\mathrm{PSL}_2(\\mathbb{Z})\\backslash\\mathbb{H}$",
+"abstract": "We establish quantum unique ergodicity for Hecke--Maass cusp forms on $\\mathrm{PSL}_2(\\mathbb{Z})\\backslash\\mathbb{H}$ with an effective rate of convergence as the Laplace eigenvalue tends to infinity.",
+"authors": [
+"Jesse Thorner"
+],
+"categories": [
+"math.NT",
+"math.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.02139v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02139v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -2376,6 +2465,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.02124v1",
 "pdf": "https://hexagonmath.org/pdf/2612.02124v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.02140",
+"title": "Formalization of Goubault-Larrecq Problem 2.1",
+"abstract": "We formalize, in Lean 4 on Mathlib, answers to Goubault-Larrecq’s Problem 2.1 onwhether the continuous-valuation functors V, V≤1 and V1 preserve FS-domains. Xi–Shen–Zhao (arXiv:2610.25051, Theorem 1.1) prove the pointed cases of V≤1 and V1 informally;whether theirs is the first informal proof is unknown. This development adapts their finite-batchsquare-saturation argument and recovers those pointed cases as the K0 = 1 / Scott-retractionspecializations of a single approximating operator Q on V(D). Relative to that preprint (not apriority or uniqueness claim), the Lean account also treats unbounded valuations and unpointedFS-domains; whether a prior formalization of this combined material exists is unknown. Chen–Kou–Lyu’s ωFVA (arXiv:2608.03073) is cited as related Jung–Tix background, not as a comparedMain theorem. The development is organized as a five-act blueprint: square saturation; profile–cellgeometry; two-sided log tent and buffers; Scott continuity of Q via elementary transport; batchreaching and readout. The library is sorry-free. Palomar registry: PALOMAR-2026-12-05-000089(version 1).",
+"authors": [
+"Lars Warren Ericson"
+],
+"categories": [
+"cs.LO",
+"math.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.02140v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02140v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-14",
@@ -2876,6 +2987,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.02119",
+"title": "High moments and precise deviations of random multiplicative sums",
+"abstract": "Let $f$ be a Steinhaus or Rademacher random multiplicative function, supported in the latter case on the squarefree integers. We give leading constants for the absolute moments of $S(X)=X^{-1/2}\\sum_{n\\le X}f(n)$ of all fixed real orders $2q>2$. For Rademacher signs the exponent of $\\log X$ changes from $(q-1)^2$ to $q(2q-3)$ at $q=(1+\\sqrt5)/2$. We determine the transition for orders approaching this value. We obtain precise probabilities at levels $(\\log X)^c$ for $c>0$, including running maxima and one-sided observations. For signs, a time scale determined by the last zero or opposite sign reveals a limiting cosine profile in the oscillatory range.",
+"authors": [
+"Brice Pouly"
+],
+"categories": [
+"math.NT",
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.02119v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02119v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2412.08887",
 "title": "Higher F-injective singularities",
 "abstract": "We introduce the concept of higher $F$-injectivity, a generalisation of $F$-injectivity. We prove that an isolated singularity over a field of characteristic zero is $k$-Du Bois if it is $k$-$F$-injective after reductions modulo infinitely many primes $p$. Under the ordinarity conjecture, we also establish the converse. As an application, we study Frobenius liftable hypersurfaces.",
@@ -2916,6 +3049,31 @@
 "announce": "replace",
 "date": "2026-12-14",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.02130",
+"title": "Holomorphic automorphisms of $(\\C^*)^2$ preserve the logarithmic volume form up to sign",
+"abstract": "We prove that every holomorphic automorphism of $(\\C^*)^2$ preserves the logarithmic volume form up to sign. The sign is the determinant of the induced action on first homology. It follows that $(\\C^*)^2$ does not have the density property. We also prove that no Runge Fatou--Bieberbach domain in $\\C^2$ can omit both coordinate axes. The key estimate bounds the logarithmic Jacobian at the center of a holomorphically embedded unit ball whose smaller closed concentric balls have holomorphically convex images. In volume coordinates we obtain a radius bound by constructing a special Lagrangian torus of area one through the center of the image in a compact quotient.",
+"authors": [
+"Leandro Arosio",
+"Anna Miriam Benini",
+"John Erik Fornaess",
+"Han Peters"
+],
+"categories": [
+"math.CV",
+"math.SG"
+],
+"link": "https://hexagonmath.org/abs/2612.02130v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02130v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -4441,6 +4599,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.02118",
+"title": "Real moments, large deviations and signs of Rademacher multiplicative sums",
+"abstract": "Let $f$ be completely multiplicative with independent fair signs at the primes and put $S(X)=\\sum_{n\\le X} f(n)/\\sqrt n$. We give asymptotic formulas with leading constants for the moments of either signed part of $S(X)$ at every fixed real order $r>0$. For $\\sum_{n\\le X}\\mu^2(n)f(n)/\\sqrt n$ and $X^{-1/2}\\sum_{n\\le X}f(n)$ the corresponding formulas hold for $r>1$. We obtain precise deviation probabilities and include maxima over the running cutoff. The logarithm of $|S(X)|$, centred at $\\tfrac12\\log\\log X$ and divided by $\\sqrt{\\log\\log X}$, has a standard normal limit. On each fixed arithmetic progression in $\\log\\log x$, every finite sign pattern occurs with positive limiting frequency almost surely.",
+"authors": [
+"Brice Pouly"
+],
+"categories": [
+"math.NT",
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.02118v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02118v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.02056",
 "title": "Rectangle Breaking in Square Grids: An Exact Formula via Local Obstructions and Periodic Constructions",
 "abstract": "Let $a(n)$ be the minimum number of unit edges whose removal destroys every axis-parallel rectangular outline in an $n\\times n$ square grid of unit cells. We give a constructive evaluation of $a(n)$ for every positive integer $n$. A component-counting bound, strengthened by an odd-side obstruction for L-trominoes, provides necessity. A local sufficient condition for rectangle-freeness then reduces the upper bound to six explicit periodic templates and eleven finite base boards. The templates are certified by fixed finite checks, independent of the size of the expanded board. The result is $a(n)=1+\\lfloor 2n^2/3\\rfloor+\\mathbf{1}_{\\{n>1,\\,\\gcd(n,6)=1\\}}$. All templates, figures and verification procedures are supplied. No infeasibility certificate from the construction search is needed. The argument concerns the square-grid specialization of rectangle elimination, rather than square-only elimination or general rectangular grids.",
@@ -4636,6 +4816,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.02138",
+"title": "RSK shapes with prescribed margins and high moments of secular coefficients",
+"abstract": "Consider a uniform $k\\times k$ nonnegative integer matrix with every row sum and every column sum equal to $d$. As $k\\to\\infty$, for any positive integer sequence $d=d(k)$, the longest up-right path has Tracy–Widom fluctuations around $2d+2\\sqrt{kd+d^2}$. Fixing all the margins changes the law of the whole Robinson–Schensted–Knuth shape by an asymptotic tilt in one quadratic statistic. We determine the joint limits of both edges, interior point processes and polynomial statistics, and treat unequal margins, upper bounds on the margins and complex matrices with prescribed row and column norms. For a Haar unitary matrix we obtain the Tracy–Widom transition in moments of order $2q$ of a secular coefficient and of a sharp truncation of the characteristic polynomial for real $q\\to\\infty$. The same factor occurs in precise tail probabilities and in probabilities for short intervals of the log modulus.",
+"authors": [
+"Brice Pouly"
+],
+"categories": [
+"math.PR",
+"math.CO",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.02138v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02138v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.01924",
 "title": "Sharp Branching Zero-Free Polydisks and Transfer-Matrix Pinching for Multi-Species Soft-Core Lattice Gases",
 "abstract": "We study $q$-species gases on finite bounded-degree graphs ($\\Delta, q \\ge 1$) with symmetric dissipative couplings $|W| \\le 1$ and Mayer row sums $\\le F > 0$. Site-multiaffine deletion--damping yields zero-free polydisks $\\alpha_c(\\Delta, q, F)$, open for $\\Delta \\in \\{1, 2\\}$ and closed for $\\Delta \\ge 3$; the uniform coupling $W = 1 - F/q$ is sharp on $0 < F \\le 2q$, while a ferromagnetic $K_{11}$ ($W = 2$) vanishes inside $\\alpha_c(10, 1, 1)$. Extending Scott--Sokal Cor. 5.7, $\\alpha_c$ strictly dominates scalar Scott--Sokal Cor. 5.2 ($q = 1, F > 0$) and $F = 1$ BFPS (matching supremum $1/2$ at $(1, 1)$), Temmel ($q \\ge 2$), and shifted-species ($q \\ge 2$) objectives (the triangle-free $G \\square K_q$ neighborhood bridge is proved on paper). Color-blind fugacities with matching color-independent edge row sums yield exact forest universality; real symmetric row-sum $q - F$ couplings produce $\\Delta \\ge 2$ Bethe-tree zeros arbitrarily close to $-\\alpha_c$. Uniform-fugacity repulsive Blume--Emery--Griffiths rings $C_n$ ($n \\ge 3$) satisfy a transfer-matrix trace formula and unconditional even-$n \\ge 4$ $O(1/n^2)$ real-zero pinching ($w_0, w_1 \\in [0, 1]$, $K \\le -|J|$, $F > 0$; excluding Blume--Capel). Active-species bipartite bidisks ($F > 0$) strictly beat $\\alpha_c$ whenever $\\Delta_A > \\Delta_B \\ge 1$, certifying $F = 1$ Lieb, Dice, and Heavy-Hex gains. Pure-kernel Lean 4 + Mathlib verifies all 14 of 14 main results, all 16 of 16 abstract claims, and all 27 of 27 compared statements (14 general theorems, 2 corollaries, 4 witnesses/certificates, 7 supporting lemmas; 68 audited declarations, zero sorry, zero native_decide, standard axioms only). AI systems generated and checked this work. No human mathematician has yet refereed the proof. Companion page and archive: https://mathdiscoveries.org/results/multi-species-lattice-gas-zero-free-polydisk",
@@ -4735,6 +4938,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.02019v1",
 "pdf": "https://hexagonmath.org/pdf/2612.02019v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.02131",
+"title": "Sharp Hermite approximation for long runs of a random completely multiplicative function",
+"abstract": "Let $f$ be completely multiplicative with independent fair signs at the primes. We count the starts in $[N,2N)$ of constant runs of length at least $L=\\log_2 N+O(1)$. For the Hermite law with matching mean and variance, we determine the signed leading error in $\\ell^1$. Its size is $L^2 N^{-41/30}$ times an explicit coefficient depending on $N2^{-L}$ and $L\\bmod 30$. The main contribution comes from triples of windows in the ratio $10:12:15$. Twelve rational triples give an additive error $O_\\varepsilon(N^{-3/2+\\varepsilon})$. We also study a three-jump law, optimal parameters and the error when all run positions are retained.",
+"authors": [
+"Brice Pouly"
+],
+"categories": [
+"math.NT",
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.02131v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02131v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-14",
@@ -5071,6 +5296,28 @@
 "announce": "replace-cross",
 "date": "2026-12-14",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.02141",
+"title": "Sphere recognition from spherical midsets: closed manifolds, finite polyhedra, and subcontinua of surfaces",
+"abstract": "The midset of two points of a metric space is the set of points equidistant from them. Loveland asked whether a continuum all of whose midsets are circles must be a $2$-sphere; the analogous question for $(n-1)$-sphere midsets is open in every dimension $n\\ge 2$. Allowing arbitrary compatible metrics, we prove that such a continuum has covering dimension $n$; that a closed topological manifold with $(n-1)$-sphere midsets is homeomorphic to $S^n$; and that a continuum with circle midsets is homeomorphic to $S^2$ whenever it is a finite polyhedron or embeds in a closed surface. Consequences include homotopy-sphere conclusions for ANR homology manifolds. The methods are stability of strict distance comparisons, Baire category on pairs of sites, and cohomology classes followed as two sites exchange places.",
+"authors": [
+"Lucas Alves de Almeida"
+],
+"categories": [
+"math.GN",
+"math.GT"
+],
+"link": "https://hexagonmath.org/abs/2612.02141v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02141v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -5552,6 +5799,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.02128",
+"title": "The maximum order of a degree-five oriented clique is 16",
+"abstract": "The largest oriented clique of maximum total degree at most five has 16 vertices. This determines the exact value in the range 16–18 given by Dybizbański, Ochem, Pinlou and Szepietowski. A direct argument excludes order 18. For order 17, Lean 4 checks a reduction from an arbitrary candidate to a ledger of 299 Boolean formulas, checks their indexed refutations, and combines them to prove the graph theorem. The lower bound is a published construction, also checked in Lean. The result concerns oriented cliques, not the oriented chromatic number of arbitrary degree-five graphs.",
+"authors": [
+"Aafi Khan Malek"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.02128v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02128v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2608.14892",
 "title": "The minimal exponents of semi-quasihomogeneous and Khovanskii non-degenerate complete intersections",
 "abstract": "Using the estimates for the roots of the Bernstein-Sato polynomial established in our previous work, we derive a general lower bound for the minimal exponent of a complete intersection in terms of a log resolution by an orbifold. Combining this lower bound with an upper bound of Chen, Dirks, and Mustata, we compute the minimal exponents of semi-quasihomogeneous and Khovanskii non-degenerate complete intersections.",
@@ -5875,6 +6143,27 @@
 "announce": "new",
 "date": "2026-12-14",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.02137",
+"title": "Transcendence of Sturmian Affine Series and the Critical Width for Rational Powers",
+"abstract": "Abstract For coprime integers p > q ≥ 2 and every nonzero real ξ, we prove that the fractional parts of ξ(p/q)ⁿ escape every closed arc of length 1/p infinitely often. This answers the all-positions question of Flatto, Lagarias and Pollington. The first proof uses a transcendence criterion for two affine maps over a number field composed in Sturmian order. At any place where their nonzero multipliers contract on average, the limit is transcendental exactly when the maps do not commute. The second proof gives a finite estimate allowing missing observations. Uniformly in the arc, the number of escapes through time T grows faster than log T, even with an exponentially decreasing distance threshold.",
+"authors": [
+"Elias  De Jesús"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.02137v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02137v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -6362,6 +6651,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.01852v1",
 "pdf": "https://hexagonmath.org/pdf/2612.01852v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-14",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.02120",
+"title": "Zeta pseudomoments from Brownian maxima to the supremum norm",
+"abstract": "For a Steinhaus random multiplicative function $f$, the logarithm of the modulus of $\\sum_{n\\le X}f(n)/\\sqrt n$, divided by $\\sqrt{(\\log\\log X)/2}$, has a half-normal limit. We compare it with a Brownian maximum, determine the leading constants of zeta pseudomoments for all fixed real orders $2q>0$, and give precise probabilities up to every fixed power of $\\log X$. The constants involve truncated characteristic polynomials of Haar unitary matrices. We also obtain relative asymptotics for growing $q$ with $q\\log q\\le C\\log X$ for every fixed $C>0$, and describe the approach of the moment norms to the supremum norm.",
+"authors": [
+"Brice Pouly"
+],
+"categories": [
+"math.NT",
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.02120v1",
+"pdf": "https://hexagonmath.org/pdf/2612.02120v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-14",
