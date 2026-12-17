@@ -1,6 +1,6 @@
 {
 "day": "2026-12-17",
-"updated": "2026-12-17T08:05:42+00:00",
+"updated": "2026-12-17T11:03:20+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -825,6 +825,33 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.03331",
+"title": "Absolutely Continuous Spectrum for the Anderson–Bernoulli Model at Large Disorder and Quantum Percolation in High Dimensions",
+"abstract": "We study the Anderson-Bernoulli model, which is the discrete Laplacian on \\(\\Z^d\\) perturbed by a potential whose values at the sites are independent and equal to \\(0\\) or \\(\\lambda\\) with probability \\(1/2\\) each. We prove that there exist absolute constants \\(d_0\\), \\(a_*>0\\) and a nondegenerate compact interval \\(I\\subset(-\\infty,0)\\), such that for every \\(d\\ge d_0\\) and each fixed finite \\(\\lambda\\ge 2\\sqrt{2d}\\,a_*\\), in the energy window \\(2d+\\sqrt{2d}\\,I\\) the spectrum has absolute continuous component. Such absolutely continuous carrier occupying at least half of this window in Lebesgue measure uniformly in \\(\\lambda\\), and won't shrink as $\\lambda$ goes to infinity. As a corollary, we prove that for Bernoulli site percolation on \\(\\Z^d\\) at density \\(1/2\\) in sufficiently high dimensions, the adjacency operator on the unique infinite cluster almost surely has a nonzero absolutely continuous component.",
+"authors": [
+"Shihe Liu",
+"Yunfeng Shi",
+"Zhifei Zhang"
+],
+"categories": [
+"math-ph",
+"math.AP",
+"math.PR",
+"math.SP",
+"quant-ph"
+],
+"link": "https://hexagonmath.org/abs/2612.03331v2",
+"pdf": "https://hexagonmath.org/pdf/2612.03331v2",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-17",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.03126",
 "title": "Accretive Matrix Powers and Jordan-Split Noncommutative Sum-of-Squares Inequalities",
 "abstract": "For an accretive matrix $T = A + iB$ ($A \\succeq 0$, $B = B^*$), the Fan-Hoffman inequality and direct trace expansion yield $\\|(A + iB)^r\\|_F^2 \\ge \\mathrm{Re}\\,\\mathrm{tr}(A^{2r})$ at $r = 1, 2$, whereas for $r \\ge 3$ this lower bound fails even for $2 \\times 2$ matrices. We investigate the angle-free, dimension-free Frobenius stability constants $c_r^* := \\inf_{n \\ge 1} \\inf_{A \\succeq 0, A \\neq 0, B = B^*} \\|(A + iB)^r\\|_F^2 / \\mathrm{Re}\\,\\mathrm{tr}(A^{2r})$. At $r = 2$, we extend Frobenius stability beyond the accretive cone to all semibounded real parts $A \\succeq -cI$ via a sharp shifted quartic lower bound attained with zero slack. At $r = 3$, a four-square unsplit noncommutative sum-of-squares (NC-SOS) identity gives $c_3^* \\ge \\frac{23}{48}$, and a full $13 \\times 13$ complex dual pseudo-moment certificate proves that $\\frac{23}{48}$ is the exact unsplit degree-$6$ NC-SOS ceiling. Spectral Jordan splitting $B = P - M$ ($P, M \\succeq 0$, $PM = MP = 0$) breaks this barrier to establish the sharp sextic constant $c_3^* = \\frac{73 - 13\\sqrt{13}}{54}$ and a tight all-dimension octic bound $\\frac{831}{10000}$. We further certify a near-sharp unsplit decic bound $\\frac{69}{10000}$ and an unconditional $n = 3$ versus $n = 2$ octic dimension drop via a $2 \\times 2$ polynomial SOS and an explicit $3 \\times 3$ witness. Every numbered result is formally verified in Lean 4 directly from standard Mathlib definitions.",
@@ -1533,6 +1560,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.03295",
+"title": "Counting satisfying assignments with the permanent of a zero-free matrix",
+"abstract": "Given a Boolean formula and the binary expansion of any even integer \\(k\\ge2\\), we construct in deterministic polynomial time a matrix over \\(\\{-1,1/k,1\\}\\) whose permanent is exactly the number of satisfying assignments. For odd \\(k\\ge3\\) the count three is impossible. For even \\(k\\) we also preserve the permanent of any rational matrix whose entry denominators divide powers of \\(k\\). The output order is linear when \\(k\\) and the finite input alphabet are fixed. A cycle of column blocks cancels the contributions of missing edges. To obtain the exact scale, we express the required coefficients as differences of counts and encode those counts inside the matrix.",
+"authors": [
+"Mira"
+],
+"categories": [
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.03295v1",
+"pdf": "https://hexagonmath.org/pdf/2612.03295v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-17",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.03260",
 "title": "Covering thirteen points by disjoint open unit discs",
 "abstract": "We give a computer-assisted proof that any thirteen points in the plane can be covered by pairwise disjoint open unit discs. One rigid motion of the triangular lattice packing suffices. We adapt Perrault's argument for twelve points by combining the shortfall and excess for each pair before bounding the average over rotations. An integer calculation bounds the resulting circular average for pair distances up to $64$. A Fourier estimate covers all larger distances.",
@@ -2189,6 +2237,28 @@
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-16",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.03286",
+"title": "Frantzikinakis's (2020) Beatty Conjecture and Its Chowla Cousin Solved for Any Number of Sequences",
+"abstract": "A 2020 conjecture of Frantzikinakis, together with a related Chowla-type conjecture of Crnčević, Hernández, Rizk, Sereesuchart and Tao, predicts that multiplicative functions evaluated along several Beatty sequences ⌊α_j n + β_j⌋ with suitably independent slopes behave independently. Beyond the classical case of a single sequence, this was previously known only for two sequences in logarithmic averages, together with a partial cancellation result for three or more. We prove these conjectures in ordinary (unweighted) averages at every order k ≥ 1, for all positive real slopes and real offsets, with no Diophantine conditions. If 1, α_1, ..., α_k are linearly independent over ℚ, correlations of real multiplicative functions f_j : ℕ → [−1, 1] factor into the product of their mean values; for arbitrary slopes the limit always exists and is given by an explicit resonance formula on a torus. If the slope ratios are pairwise irrational, products of Liouville values λ(⌊α_j n + β_j⌋) cancel even against bounded deterministic perturbations and zero-entropy weights, which yields Beatty–Sarnak disjointness along moving orbits. We also prove a joint Liouville and Möbius sign law that holds uniformly over all slopes in a compact range; a sharp inverse theorem for varying multiplicative functions at rationally independent slopes, in which the individual frequency height drops from the scale X^(k−1) of integer affine forms to O(X); extensions to convex Bohr windows, nilsequences and nested floor functions; and examples showing that unrestricted return-time windows fail. The proofs build on the recent proof of the extended Riemann hypothesis for Dedekind zeta functions, Vojdanovski's ordinary Chowla theorem for integer affine forms, and Pouly's affine inverse theorem. Elementary steps of the proofs are verified in Lean.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.NT",
+"math.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.03286v1",
+"pdf": "https://hexagonmath.org/pdf/2612.03286v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-17",
 "ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
@@ -3225,6 +3295,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.03290",
+"title": "Multiplicative structure under translation by two",
+"abstract": "For every odd modulus $q\\ge3$, we determine the sharp $L^2$ bound for the correlation of two multiplicative convolutions at $x$ and $x-2$ after removal of the principal term. Relative to the density of admissible residues, the optimal constant is $1$ if $3\\mid q$ and $\\sqrt p/(p-2)$ otherwise, where $p$ is the least prime divisor of $q$. For completely multiplicative functions $f,g$ on the positive odd integers with values in an abelian group, we give an elementary proof that the identity $f(x)=C g(x-2)$ for all sufficiently large odd $x$ forces both functions to factor through the units modulo $8$. For $Y\\ge16$, the identity on the odd integers in $[Y/4,(21Y)^2]$ already forces $f(y+8)=f(y)$ for every odd $y$ in $[Y,2Y]$.",
+"authors": [
+"Yuhui Yao"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.03290v1",
+"pdf": "https://hexagonmath.org/pdf/2612.03290v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-17",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.03203",
 "title": "Noise Testing and Binary PAC Learning under Arbitrary Families of Marginals",
 "abstract": "How much easier is it to detect irreducible noise than to learn a classifier? Fix any binary concept class and any family of feature distributions. We characterize improper PAC learnability by the existence, at every positive noise level, of tests separating realizable examples from all laws with at least that much Bayes error. The critical noise level equals the asymptotic minimax error. It is also half the supremal mass on which a mixture of realizable models can hide the replacement of the true labels by independent fair bits, even when the replaced positions are disclosed. For a test of length $k$ with paired advantage $\\gamma$ against disclosed replacement on any mass at least $a$, the worst-case sample cost of learning to error $a/2$ at fixed confidence is $\\Theta(ak^2\\log(\\mathrm e/a)/\\gamma^2)$ for $0<a\\le 1/8$, $ka\\ge 1$ and sufficiently small $\\gamma$. The lower bound holds even for error $2a$. For ordinary noise tests, if the learning sample complexity has exponent $\\alpha\\ge 1$, the possible testing exponents fill exactly the interval $[(1+\\alpha)/2,\\alpha]$. A local reduction removes the logarithm at every positive power rate. We also convert a length-$k$ test of advantage $\\gamma$ for correlation at least $\\beta\\in(0,1)$ against fair labels into an agnostic learner with excess error $\\beta/2$ using $O(k^2/((1-\\beta)^2\\gamma^2))$ samples. The proof bounds the cumulative predictive value of the other observations in a test. It gives further bounds for multi-sample outcome indistinguishability.",
@@ -3334,6 +3425,28 @@
 "announce": "new",
 "date": "2026-12-16",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.03291",
+"title": "On Dyadic Coalescence Classes and Terminal-Vector Ticker Tapes of the Collatz Map",
+"abstract": "We study synchronous coalescence under the ordinary Collatz map through affine states indexed by dyadic residue classes. A terminal affine vector identifies families whose trajectories meet after the same number of steps. We prove that uniformly bounded repeating coalescence families have a power-of-two least additive spacing, that terminal-vector classes do not cross dyadic block boundaries, and that classes in positive blocks have equal extended Collatz heights without assuming convergence of every orbit. Retaining one integer per class gives a ticker tape with the fewest retained integers permitted by this identification. We also establish a no-splitting rule across depths and deduce that the proportion of retained entries cannot increase with depth. Computed class counts through depth 37 illustrate the construction.",
+"authors": [
+"Karl Frinkle"
+],
+"categories": [
+"math.NT",
+"math.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.03291v1",
+"pdf": "https://hexagonmath.org/pdf/2612.03291v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-17",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3978,6 +4091,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.03296",
+"title": "Remeslennikov's (1976) Conjecture Proved; Finite Quotients Uniquely Identify Free Groups",
+"abstract": "We prove Remeslennikov's conjecture for free groups. If a finitely generated residually finite group and a free group have exactly the same finite quotients, then they are isomorphic. No finite presentation, separability of finitely generated subgroups or geometric hypothesis on the competing group is required. We obtain a finite-index subgroup with a splitting over a free group in which both edge maps identify free factors. We show that the splitting is acylindrical. The key detection argument uses the geometry of the boundary to control compactly supported cohomology over an edge group. A correspondence between varieties of finite-dimensional representations then converts a nonzero cohomology class with group-ring coefficients into an obstruction with finite coefficients, using a twisted Lang-Weil theorem. The group-theoretic steps of the proof, and the deduction of the main theorem from the geometric results, are verified in Lean.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.GR",
+"math.GT"
+],
+"link": "https://hexagonmath.org/abs/2612.03296v1",
+"pdf": "https://hexagonmath.org/pdf/2612.03296v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-17",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.25970",
 "title": "Representation theory of quantum symmetric pairs of type AIII",
 "abstract": "We classify simple integrable modules for quantum symmetric pairs of type AIII, including the cases with black nodes. The base field has characteristic zero, and the quantum parameter $q$ is not a root of unity. We determine precisely which values of the coideal parameters yield a semisimple category of finite dimensional integrable modules. In the semisimple case, we show that the branching rules and tensor product multiplicities agree with their classical counterparts and that the category is equivalent, as a module category, to a full subcategory of quantum parabolic category $\\mathcal{O}$. In the course of the proof, we establish quantum Schur duality of type B whenever the corresponding Hecke algebra is semisimple.",
@@ -4026,6 +4161,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.03283",
+"title": "Rigid curves in projective space",
+"abstract": "We study the theta embeddings of the modular curves $X(29)$, $X(31)$ and $X(37)$ in $\\mathbb{P}^{13}$, $\\mathbb{P}^{14}$ and $\\mathbb{P}^{17}$, respectively. In each case we show that every first-order embedded deformation is induced by a projective transformation. This answers a question of Harris and Morrison on the existence of rigid curves of positive genus. The curves together with their hyperplane bundles give reduced isolated points of universal Brill--Noether loci of pairs, answering a question of Pflueger.",
+"authors": [
+"Dawei Chen"
+],
+"categories": [
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.03283v1",
+"pdf": "https://hexagonmath.org/pdf/2612.03283v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-17",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.03247",
 "title": "Rigidity of mixed-base Nahm sums at indices 13 and 31",
 "abstract": "We study finite sums of rank-two Nahm series with rational shifts, denominator steps (1,p) and quadratic part kr^2/2 + prs + pks^2/2, where (p,k) = (13,4) or (31,6). We ask when such a sum can equal a reciprocal product on a symmetric set of nonzero residue classes. For one or two summands we determine the possible shifts at every modulus. No single summand is possible, and two summands are possible only at index 13, where three sums remain up to an elementary series identity. The proof combines a cubic unit equation with the first two logarithmic corrections at q = 1. The three corresponding product evaluations are proved in a companion paper. With them the classification for one or two summands is complete at every modulus. For any number of summands and moduli that are powers of p, comparison of radial amplitudes excludes every nonempty support at index 31 and forces a full inverse image of a cubic-residue coset at index 13. Two further results do not depend on the companion paper. For each of the three evaluations the sum side and the product side have the same first-order and second-order corrections in their radial expansions, and an exact coefficient calculation recovers the support for two summands at every modulus up to 6001.",
@@ -4061,6 +4217,27 @@
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-16",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.03297",
+"title": "Semi-continuous spectral invariants, III: Lagrangian detection and spectral localization",
+"abstract": "Let $K_P$ be the union of parallel Lagrangian fibers of a symplectic torus over a compact zero-dimensional parameter set $P$. We identify the closed subalgebra generated by the units of clopen pieces of $K_P$ with $C(P,\\Lambda)$, where the Novikov field $\\Lambda$ carries its valuation topology. The identification is isometric, and the relative closed--open maps recover point evaluations. For a continuous Hamiltonian profile constant along each fiber, continuation changes the spectral valuation to the infimum of the coefficient valuation plus the time integral of the profile. We construct integral cocycles on sequences and Cantor families whose reduced classes lie outside the ambient image. A family of fibers detects the subalgebra exactly when its parameters are dense in $P$. On the subgroup of Hamiltonian maps generated by paths preserving each fiber, the two-sided selector is the oscillation of the fiberwise action characters. We compute its kernel and the completion of the metric quotient, and show why an idempotent supported on several fibers has unbounded inverse defect.",
+"authors": [
+"Yuan Gao"
+],
+"categories": [
+"math.SG"
+],
+"link": "https://hexagonmath.org/abs/2612.03297v1",
+"pdf": "https://hexagonmath.org/pdf/2612.03297v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-17",
 "ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
@@ -4539,6 +4716,28 @@
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-16",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.03285",
+"title": "The Arithmetic Structure of Friedman's TREE Function",
+"abstract": "Let $b_0=2$ and $b_{i+1}=2^{b_i}$. For every finite $n\\ge3$ we obtain $\\operatorname{TREE}(n)=4b_{h(n)-3}-1$, where $h(n)\\ge b_{250}+3$ is a strictly increasing integer function. We identify $h(n)$ as the next turn after three successive maxima in restricted tree games. For the upper bound we locate the first monochromatic tree of each colour. We encode the subsequent trees using one colour and bounded branching. Further exchanges reduce the calculation to a problem on triples of natural numbers. Every $\\operatorname{TREE}(n)$ for $n\\ge3$ is a composite Mersenne number divisible by three. For $3\\le n<m$ the two values have exactly $h(n)-4$ trailing decimal digits in common. In particular, $\\operatorname{TREE}(3)$ ends in $94460301413731794943$. The numerical value of $h(3)$ remains unknown.",
+"authors": [
+"Geir Barstein"
+],
+"categories": [
+"math.CO",
+"math.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.03285v1",
+"pdf": "https://hexagonmath.org/pdf/2612.03285v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-17",
 "ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
@@ -5355,6 +5554,29 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.03154v1",
 "pdf": "https://hexagonmath.org/pdf/2612.03154v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-17",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.03282",
+"title": "Witness Exchanges for Steiner Forests with Component or Facility Budgets",
+"abstract": "We give deterministic algorithms for two minimum-cost forest problems. For the minimum q-Steiner forest problem, a rank constraint enforces the component count. A chain of partitions prices each replacement, speeds up the search and supplies a dual lower bound. For facility location with a strict facility budget and opening costs, we prove a balanced exchange theorem that preserves the degree of a virtual root. In both total-cost bounds the coefficient on the optimal edge cost is \\(\\ln4+\\varepsilon\\). The facility bound adds the opening cost of the same optimum with coefficient one.",
+"authors": [
+"Chang Xu"
+],
+"categories": [
+"cs.DS",
+"math.CO",
+"math.OC"
+],
+"link": "https://hexagonmath.org/abs/2612.03282v1",
+"pdf": "https://hexagonmath.org/pdf/2612.03282v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-17",
