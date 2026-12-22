@@ -1,6 +1,6 @@
 {
 "day": "2026-12-22",
-"updated": "2026-12-22T12:57:41+00:00",
+"updated": "2026-12-22T14:57:37+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -308,6 +308,30 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.06006",
+"title": "Integral Theta Jets and Frobenius Contact on CM Elliptic Curves",
+"abstract": "Let $E$ be an elliptic curve of good reduction over the ring of integers $\\mathcal{O}_K = W(k_K)$ of a finite unramified extension $K/\\mathbb{Q}_p$ at an odd prime $p \\ge 3$, of formal-group height $h \\in \\{1, 2\\}$. We establish a unified \\emph{Frobenius-Contact Theorem} for the order-$m$ divided-power and ordinary theta-jet lattices of $E$ relative to $H_{\\mathrm{dR}} = H^1_{\\mathrm{dR}}(E/\\mathcal{O}_K)$. The lattice distance $\\operatorname{dist}(J_{\\theta,m}^{\\mathrm{dR}}, H_{\\mathrm{dR}})$ decomposes into a universal base-$p$ digit-sum defect minus a projective contact penalty over $k_K$. At ordinary primes ($h = 1$), Serre--Tate coordinates and Katz's $\\theta$-operator yield drift-free periodicity governed by the Hasse invariant; at inert CM primes ($h = 2$), Frobenius-adapted Lubin--Tate coordinates and Cartier vanishing yield $p$-uniform ramp divisibility $v_p(D^n F_s(0)) \\ge \\lfloor np/(p^2 - 1)\\rfloor$, drift-free periodicity off $(p^2 - 1) \\mid n$, and an affine unipotent Frobenius drift on class~$0$. In both heights, $\\operatorname{dist}(J_{\\theta,m}^{\\mathrm{dR}}, H_{\\mathrm{dR}}) = \\frac{2m}{p^h - 1} + O(\\log m)$, whereas scalar renormalization stabilizes at distance $O(\\log m)$. Globally, we deduce higher-rank Pl\\\"ucker and Fitting-ideal contact bounds, an adelic evaluation determinant criterion, and stability of exterior-power Frobenius depths and Harder--Narasimhan/Bost Arakelov slopes.",
+"authors": [
+"Ziyan Song"
+],
+"categories": [
+"math.NT",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.06006v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06006v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 3,
+"reasons": [
+"abstract: lubin-tate"
+],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.05953",
 "title": "Non-Archimedean Simplicial Volume of Three-Manifolds and Approximation in Towers",
 "abstract": "For every prime $p$, the stable mod-$p$ and $p$-adic simplicial volumes of a compact oriented prime $3$-manifold with empty or toroidal boundary agree with its real simplicial volume unless it is covered by $S^3$. This answers a question of Kionke and L\\\"oh. The same formula gives the limit along every cofinal tower. We prove the lower bound before passing to covers. After straightening, the simplices with coefficient of norm at least one cover almost every point of the hyperbolic JSJ pieces. Each simplex contributes positive volume to at most one lifted piece. For towers assumed only to have trivial intersection the limit of normalised mod-$p$ volumes can depend on the tower. On reducible three-manifolds the ratio of two positive limits can be arbitrarily large as $p$ varies.",
@@ -355,6 +379,28 @@
 "abstract: goodwillie",
 "abstract: presentable stable"
 ],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.06018",
+"title": "Arithmetic tensor geometry and algebraic topology",
+"abstract": "The new AI-driven theory of arithmetic tensor geometry is particularly well suited to machine computation, which makes it difficult for humans. Like most people, I tend to think in pictures. \\par In early 2026, I began studying algebraic topology under the guidance of \\href{https://orcid.org/0000-0002-0798-9857}{Stoyan Apostolov}. My efforts to write a readable and entertaining textbook on algebraic topology, \\href{https://luchesart.github.io/Topology-in-Action-From-geometric-intuition-to-algebra-physics-and-control/\\#en/path/1/1}{\\emph{Topology in Action}} (available in \\href{https://luchesart.github.io/Topology-in-Action-From-geometric-intuition-to-algebra-physics-and-control/Topology_in_Action_Expanded_EN.pdf}{English} and \\href{https://luchesart.github.io/Topology-in-Action-From-geometric-intuition-to-algebra-physics-and-control/Topology_in_Action_Expanded_BG.pdf}{Bulgarian}), led me to picture the entries of a three-way tensor as coefficients of oriented triangles in a simplicial complex. \\par Having used control theory to study the zeros of a polynomial and its derivative in my work on Sendov's theorem~\\cite{sendovcontrol}, I turned to sums of two primes. Here even the fact that $12=5+7$ and $16=5+11$ have a summand in common affects the ideal gain of the controller~\\cite[pp.~3--5]{primecontrol}. \\par It occurred to me to keep track of the intermediate edge of a triangle much as I had kept track of the common prime. The two ways of reaching a vertex cancel in $\\partial_1\\partial_2=0$, yet recording them separately gives a tensor which determines a closed connected surface up to homeomorphism. Its subrank $Q$ and rank $R$ give $3\\chi=3Q-R+2$, while its rational face rank detects orientability. \\par We can go back to the primes and realize any integral $2$-cycle on a three-coloured complex as a difference of divisibility counts. In our example two lists of $54$ primes agree in their counts of $p$ with $d\\mid p+2$ for every $d\\le125\\,000$, yet their differences at triple products of prime labels give a fundamental cycle of the torus. \\par Conversely, we obtain the subrank over $\\Z_p$ from the simplex weights and two torsion orders, one from absolute and one from relative homology. For a tetrahedron with opposite edge pairs weighted $2,3,5$ we determine all multipliers of the full diagonal over $\\Z$ in every tensor power. From two copies we can extract nine ones over every $\\Z_p$ but only eight over $\\Z$, where the least positive multiplier for nine equal entries is $30$. All $25$ results are formalized in Lean.\\par AI assisted with proving the theorems, writing the text and formalizing the results in Lean, following the main idea and the overall plan I provided. Through several iterations of this joint work, we obtained the results described in this paper at very little cost in tokens (a small fraction of a regular ChatGPT Pro subscription). The main purpose of this paper is to help experts in algebraic topology and geometry understand this new theory better and to give all mathematicians a clearer picture of it. \\par\\endgroup \\medskip \\pan{\\small\\lead{One calculation to follow.} In each list exactly one $p+2$ is divisible by $53\\cdot107$. Multiply this divisor by $239$ and only the first list contributes. Multiply it by $241$ and only the second does. On pp.~\\pageref{intro}--\\pageref{firstedge} the two contributions cancel along the same edge of a triangulated torus.} \\medskip",
+"authors": [
+"Latchezar Tomov"
+],
+"categories": [
+"math.AT",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.06018v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06018v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 4,
+"reasons": [],
 "watched_authors": []
 },
 {
@@ -698,6 +744,29 @@
 "announce": "new",
 "date": "2026-12-22",
 "ai_mode": "",
+"other_links": {},
+"tier": 4,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.06000",
+"title": "Reciprocal-Length Sums of Prime Closed Geodesics Diverge on Spheres, Closed 3-Manifolds, and Related Spaces",
+"abstract": "For every smooth Riemannian or strongly convex reversible Finsler metric on any closed connected manifold of dimension at least two with finite fundamental group, the sum of reciprocal lengths of geometrically distinct prime closed geodesics diverges. The result also holds on every closed surface and every closed three-manifold. Iterations and orientation reversals count only once, with no genericity, pinching or nondegeneracy hypothesis. Thus for each positive epsilon the number of closed geodesic images of length at most L exceeds L/(log L)^(1+epsilon) for arbitrarily large L. This strengthens the recent infinitude theorems on Riemannian spheres and simply connected manifolds and settles the reversible Finsler infinitude problem for finite fundamental groups. We prove a positive density refinement of the Vigué-Poirrier–Sullivan theorem for several cohomology generators. In the one-generator case, a sparse length spectrum would force stabilization at typical cuts under prime iteration. We use circle localization in dimensions at least four and a degree by degree estimate of the reflection defect to treat the three-sphere where the reversal traces cancel.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.DG",
+"math.AT",
+"math.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.06000v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06000v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 4,
 "reasons": [],
@@ -1257,6 +1326,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.06014",
+"title": "A $(3/2+\\epsilon)$-Approximation for Rigid Parallel Jobs with Polynomial Dependence on $1/\\epsilon$",
+"abstract": "A rigid job requires a prescribed number of processors throughout its execution. We give a deterministic $(3/2+\\epsilon)$-approximation for scheduling $n$ such jobs on any number of identical processors. For $k=\\lceil1/\\epsilon\\rceil$, the algorithm uses $O(n(\\log(2k)+\\log\\log(4n)))+k^{O(1)}$ arithmetic operations. If input records include the bit lengths of their integer fields, the bound improves to $O(n\\log(2k))+k^{O(1)}$. On binary input of length $N$, we obtain a bit complexity of $k^{O(1)}N\\log^{O(1)}(2N)$, including a compact assignment of fixed processor sets. The key is to reserve enough capacity to absorb a constant amount of work lost in grouping. This lets us divide the schedule into a bounded number of blocks independently of $\\epsilon$. In each block a single time counter records the progress of jobs requiring more than half the processors. Sampling their demand at equally spaced times suffices to decide which other jobs can run alongside them.",
+"authors": [
+"Klaus Jansen",
+"Felix Ohnesorge"
+],
+"categories": [
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.06014v2",
+"pdf": "https://hexagonmath.org/pdf/2612.06014v2",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2606.21347",
 "title": "A (not so) short note: the equivalence of various notions of symmetric monoidal category",
 "abstract": "In this informal note (intended to be a reference for an upcoming work) we give a proof of the fact that the classical (biased) notion of symmetric monoidal category, the notion of unbiased symmetric monoidal category, and the notion of homotopy symmetric monoidal category are equivalent in a precise sense (in that suitably defined groupoid-enriched categories having, respectively, biased, unbiased, and homotopy symmetric monoidal categories as objects are equivalent as enriched categories).",
@@ -1292,6 +1383,27 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.05844v1",
 "pdf": "https://hexagonmath.org/pdf/2612.05844v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.06013",
+"title": "A Bias in the Largest Prime Factors of Two Quartic Norms",
+"abstract": "Take two independent real quadratic integers close to $M^2$ in both embeddings. Form two quartic norms by adding or subtracting the same two complex multiples of these integers. For each norm retain only the logarithm of its largest prime factor, and only if that prime exceeds $M^{25/4}$. We show that the expected difference recovers the logarithm of the ratio of the two central norms. Each sample uses at most one prime per sign. The result holds in every fixed real quadratic field. The comparison survives summation against arbitrary real weights. After removing the diagonal, the matrix on $1,\\ldots,M$ has order $(\\log M)^2$ positive eigenvalues. On split primes in $(M/2,M]$ it has order $\\log M$. For weights from an infinite-order Hecke character unramified at finite places and trivial on rational ideals, eventual negativity of the sum is equivalent to the Riemann hypothesis for that character. We determine the growth exponent of its positive part.",
+"authors": [
+"Zhongpai Gao"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.06013v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06013v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-22",
@@ -1385,6 +1497,30 @@
 "announce": "new",
 "date": "2026-12-22",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.05986",
+"title": "A Dimension-Free John–Nirenberg Inequality for Cubes",
+"abstract": "We prove the dimension-free John–Nirenberg inequality for BMO on cubes. This answers Michael Cwikel's Question J-N affirmatively and settles the problem of uniform exponential integrability for normalized BMO functions in arbitrary dimension.",
+"authors": [
+"Yibo Peng",
+"Haotian Tang",
+"Zhihao Zheng"
+],
+"categories": [
+"math.CA",
+"math.FA"
+],
+"link": "https://hexagonmath.org/abs/2612.05986v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05986v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1982,6 +2118,49 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.05993",
+"title": "A Unified Schanuel Inequality for Drinfeld Modules",
+"abstract": "Let $q$ be a prime power, let $\\mathbb{F}_q$ be the finite field with $q$ elements and let $k=\\mathbb{F}_q(\\theta)$. We prove a lower bound for the transcendence degree of the values of exponentials of Drinfeld modules that contains, in a single statement, an analogue of Schanuel's conjecture for numbers and an analogue of Ax's theorem for formal families. The arguments may be arbitrary elements of the completed algebraic closure $\\mathbb{C}_\\infty$ of $\\mathbb{F}_q((1/\\theta))$, formal power series over any algebraically closed field containing $k$, or formal families of elements of $\\mathbb{C}_\\infty$, and a family of dimension $h$ contributes $h$ to the bound. The theorem also takes into account the derivatives of the exponential with respect to $\\theta$ of every order, which may differ from one argument to the next, several Drinfeld modules at once, and the relations forced by endomorphisms, periods and purely inseparable restriction of scalars. As consequences, we prove Denis's analogue of Schanuel's conjecture for the Carlitz exponential together with its strengthening by derivatives of all orders, an Ax-Schanuel theorem for the Carlitz exponentials of several ranks that covers numbers and formal families at once, and Schanuel inequalities with derivatives for Drinfeld modules of every rank. We also show that the iterates of the Carlitz exponential at $1$ are algebraically independent. The proof uses a recently introduced method, which transfers algebraic relations among the values to relations among generating functions along the backward Frobenius orbit of $\\theta$, and we generalize it to formal families and to derivatives of every order.",
+"authors": [
+"Aleksandar Todorov"
+],
+"categories": [
+"math.NT",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.05993v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05993v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.05996",
+"title": "A Universal Four-Edge Reduction of the Weinstein Conjecture",
+"abstract": "Let $\\phi^s$ be the Reeb flow of a contact form $\\alpha$ on a closed connected manifold of arbitrary odd dimension. For each $y$ give both points of $(y,\\phi^s y)$ the same radius $r$. As $(r,s)$ runs around a rectangle of width $w$ and height $h$, the pairs trace four parametrized Lagrangian faces in the signed product of two open symplectizations. If a Hamiltonian motion of cost $E\\le wh$ displaces their union, then $\\alpha$ has a period at most $h$ or a contractible traversal of period strictly between $h$ and $E/r_*$, where $r_*$ is the least radius along the motion. If the contact structure admits a hypertight form, the displacement energy is $wh$ below the first period of every supporting form. The proof uses a disk area estimate for compact Lagrangians. If test disks approach radius zero with uniformly bounded area below a fixed cutoff, a subsequence of projected level circles converges after reparametrization to a contractible Reeb orbit. Fix $0<h<d$. For a sequence of motions of cost at most $w_kh$ on rectangles of width $w_k$ and height $h$, test every input on the four faces with output $((r',u),(r',v))$ in the chosen radial band. If the distance from $v$ to $\\phi^{s+d}u$ tends uniformly to zero on these inputs, $\\alpha$ has a periodic orbit. We also allow heights approaching $d$ under a strict one-sided condition. Constructing the required motions in general remains open.",
+"authors": [
+"Wolfgang Schmaltz"
+],
+"categories": [
+"math.SG"
+],
+"link": "https://hexagonmath.org/abs/2612.05996v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05996v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2207.01735",
 "title": "A weak version of the Mond conjecture",
 "abstract": "We prove that a map germ $f:(\\mathbb{C}^n,S)\\to(\\mathbb{C}^{n+1},0)$ with isolated instability is stable if and only if $\\mu_I(f)=0$, where $\\mu_I(f)$ is the image Milnor number defined by Mond. In a previous paper we proved this result with the additional assumption that $f$ has corank one. The proof here is also valid for corank $\\ge 2$, provided that $(n,n+1)$ are nice dimensions in Mather's sense (so $\\mu_I(f)$ is well defined). Our result can be seen as a weak version of a conjecture by Mond, which says that the $\\mathcal{A}_e$-codimension of $f$ is $\\le \\mu_I(f)$, with equality if $f$ is weighted homogeneous. As an application, we deduce that the bifurcation set of a versal unfolding of $f$ is a hypersurface.",
@@ -2159,6 +2338,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.05998",
+"title": "Algebraic Cycles on O’Grady Tenfolds and the Hodge Conjecture for Generalized Kummer Powers",
+"abstract": "We prove the generalized Hodge conjecture in every degree on every self-power of every projective variety $X$ of generalized Kummer type of dimension at least four. For $m\\geq 1$ and $0\\leq 2c\\leq j$, every rational Hodge substructure of $H^j(X^m,\\mathbb{Q})$ of level at most $j-2c$ is supported on a closed algebraic subset of codimension at least $c$. The case $j=2c$ gives the ordinary rational Hodge conjecture. We construct correspondences that generate the rational homological motive of $X$ from its third intermediate Jacobian and Tate motives. For any two projective O’Grady tenfolds, we show that every rational Beauville–Bogomolov Hodge isometry between their second cohomology groups is induced by an algebraic correspondence. We use the twisted kernels and deformation theorem of Hartlieb and Shah. We also construct a codimension-three cycle over the deepest stratum of the classical O’Grady contraction with nonzero projection to the second Looijenga–Lunts–Verbitsky summand. Our results on powers of O’Grady varieties require additional hypotheses. Let $E_X$ denote the Hodge endomorphism field of the transcendental part of $H^2(X,\\mathbb{Q})$. For a projective O’Grady tenfold $X$, we prove the rational Hodge conjecture on all self-powers if $E_X$ contains $\\mathbb{Q}(\\sqrt{-3})$, or if $E_X$ is a CM field and the Picard rank is at least four. For a projective O’Grady sixfold with $\\mathbb{Q}(i)\\subset E_X$, we prove both the rational and the generalized Hodge conjectures on all self-powers.",
+"authors": [
+"Dongzhe Zheng"
+],
+"categories": [
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.05998v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05998v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.05820",
 "title": "Algoritmi de numero Indorum (Dixit algorizmi). The Latin arithmetic after al-Khwārizmī, AI-transcribed from the edition of 1857, with an English AI translation",
 "abstract": "This is an edition made by AI. AI models transcribed the Latin text, compared it with the manuscript and translated it into English, under the coordination of Floris Alderliefste. The text was checked for quality by the depositor, who takes responsibility for the edition. Al-Khwārizmī's book on reckoning with the Indian numerals, written in the ninth century, is not known in Arabic. This Latin text of the twelfth century, which begins “Dixit algorizmi”, is the most direct witness to it. It explains the nine numerals and the zero, place value, addition and subtraction, halving and doubling, multiplication, division, the proof by casting out nines, and the calculation with sexagesimal fractions. The word algorithm comes from algorizmi, the Latin form of the author's name. The Latin is the text of Baldassarre Boncompagni's edition (Rome, 1857), made from the manuscript Ii.6.5 of Cambridge University Library. That manuscript has lost its last leaves, so the text breaks off in the multiplication of fractions, after a little more than half of the work. A complete manuscript in New York was edited by Menso Folkerts in 1997; the part that is missing in Cambridge is not included here. The Latin begins on PDF page 3 and the English on page 13. The printed page numbers in the margin lead to the same page in the other language. The appendix has 67 notes on the text (page 24), a Latin–English glossary with references (page 28), a guide to the numerals and signs, and the sources and credits (page 30). The notes list the places where the print of 1857 misreads the manuscript, the errors of the manuscript itself, and the numbers of the examples, whose figures are missing in the manuscript. Claude Opus 5.5 (effort max) transcribed the print line by line and translated Boncompagni's Italian. Claude Opus 5.6 (effort max) compared the whole print, word by word, with the pictures of the manuscript that Cambridge University Library has put online, translated the Latin, and wrote the notes and the glossary. The translation was made from the Latin alone. Where the print misreads the manuscript, it follows the manuscript. To translate the LaTeX into another language, start from latin.tex, with english.tex beside it. Build a glossary with references in the target language. Translate the text paragraph by paragraph, for example through a batch API. Leave the commands \\Unit, \\Pg, \\Leaf, \\Nt, \\Bn and \\Gap where they stand, because they carry the links, and compare each sentence with the Latin. Translate contents-rows.tex, notes-rows.tex, glossary-rows.tex, back.tex and the title pages in the same way, and compile main.tex with pdfLaTeX until the references settle.",
@@ -2227,6 +2427,29 @@
 "abstract: g-spectr",
 "abstract: presentable"
 ],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.06019",
+"title": "An affirmative answer to the Erd\\H{o}s-Graham question concerning the completeness invariant",
+"abstract": "In 1980, Erd\\H os and Graham asked whether, for every real number $\\alpha\\ge2$, one can explicitly construct a strictly increasing sequence $S=(s_n)$ of positive integers such that $\\theta_S(n)/s_n\\to\\alpha$ as $n\\to\\infty$. Here $\\theta_S(n)$ is the least integer $T$ such that every integer $m\\ge T$ is a sum of distinct terms of the tail beginning at $s_n$. In this paper we answer their question affirmatively. In particular, we construct such a sequence with bounded gaps and positive natural density and prove that $\\theta_S(n)=\\alpha s_n+O_\\alpha(\\sqrt{s_n})$.",
+"authors": [
+"Guoqing Wang",
+"Xiangneng Zeng"
+],
+"categories": [
+"math.CO",
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.06019v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06019v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
 "watched_authors": []
 },
 {
@@ -2766,6 +2989,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.05990",
+"title": "Breaking the $n^{2/3}$ barrier for online dynamic planar distances",
+"abstract": "We maintain exact distances in a fixed sparse embedded planar digraph on $n$ vertices. Arc lengths are nonnegative polynomially bounded integers. Assignments, including both increases and decreases, and ordered distance queries arrive online. Our deterministic structure takes $\\widetilde O(n^{15/23})$ worst-case time per query. In every prefix with $j$ assignments their total time is $\\widetilde O(n^{24/23}+j n^{15/23})$, with a separate $\\widetilde O(n^{17/23})$ cap on each assignment. The amortized update exponent after the initial credit and the query exponent are $1/69$ below the classical balance of $2/3$. Preprocessing time and peak space are polynomial. The credit is charged separately from preprocessing. We repair a single level of a separator hierarchy. Groups of sources on a face share distance information through the first meeting of shortest paths. An increasing private metric and a short list of past edits handle reversals. We prove the result in Lean for a uniform finite random-access heap with charged integer arithmetic and collection.",
+"authors": [
+"Takuya Akiba"
+],
+"categories": [
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.05990v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05990v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.05827",
 "title": "Breaking the 10,000 Barrier: Infinite Additive-Square-Free Words on Four Integers of Diameter 9,946",
 "abstract": "There is an infinite word on \\(\\{1,137,9912,9947\\}\\) in which adjacent nonempty blocks of equal length have unequal sums. Its alphabet has diameter \\(9{,}946\\). The proof reduces possible equal sums to an exact finite relation on triples of cuts in a substitutive source word. The completeness of this relation gives a computer-assisted certificate for all block lengths.",
@@ -3004,6 +3248,27 @@
 "announce": "cross",
 "date": "2026-12-22",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.06010",
+"title": "Chirally cosmetic bandings of two-strand torus links",
+"abstract": "For $n\\ge3$, the only two-strand torus link $T(2,n)$ admitting a single band surgery to its mirror is $T(2,5)$. In particular, no diagram of $T(2,9)$ admits a single smoothing to its mirror, answering a question of Livingston. A band at order nine would give a surgery trace with an order-three character nontrivial on both ends. The boundary rho invariants sum to six, but the signature defect has absolute value at most two. Averaging over the nontrivial characters of the trace gives a classification of distance-one surgeries from $L(n,1)$ to $-L(m,1)$ for positive noncoprime orders. A second proof uses cyclic branched covers and linking forms. The order-nine case is also proved in Lean 4, by means of a free threefold cover.",
+"authors": [
+"Mohan Kolli"
+],
+"categories": [
+"math.GT"
+],
+"link": "https://hexagonmath.org/abs/2612.06010v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06010v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -3264,6 +3529,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.06007",
+"title": "Conditional Lower Bounds for Scheduling Unit Jobs with Precedence Constraints",
+"abstract": "We study whether $n$ unit jobs with precedence constraints can meet a common deadline on $m$ identical machines. For each fixed $m\\ge3$, put $q=2m-3$. Under the $q$-partite Orthogonal Vectors hypothesis, no deterministic algorithm solves this problem in $O(n^{q-\\epsilon})$ time for any fixed $\\epsilon>0$, even with linearly many arcs. In particular, the hypothesis rules out a truly subcubic algorithm on three machines. We reduce $q$ lists of $N$ vectors of dimension $d$ to one instance with $O_m(Nd)$ jobs and arcs. Its optimum is the deadline or one slot later, and the undirected graph of the given arcs has pathwidth at most eleven. Two groups of chains encode $2m-4$ choices by their relative positions. We force two changes of position so that the interval between them tests a vector from one further list. The same exponent follows from a rate-one hypothesis for unrestricted CNF satisfiability or from hardness of Dominating Set at arbitrarily large fixed sizes. The integer $(4m-6)$-SUM hypothesis gives exponent $m-3/2$.",
+"authors": [
+"Klaus Jansen",
+"Felix Ohnesorge",
+"Corinna Wambsganz"
+],
+"categories": [
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.06007v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06007v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.05840",
 "title": "Conditional Minimum Degrees of Points on Products of Curves",
 "abstract": "Suppose that a specified subfamily of varieties has rational points over an extension field. What is the least degree of a further extension giving points on a second subfamily, in the worst case? We classify these numbers simultaneously for all pairs of subfamilies, both without restriction and, separately for each prime $p$, with the degree required to be prime to $p$. Two normalizations, a multiplicative triangle inequality and a compatibility condition between primes suffice. Over any prescribed number field, one family of products of curves realizes the entire table. For each source, a single cyclic extension of the smallest possible degree attains every bound in its row. We also realize tables of effective zero-cycle degrees under a divisibility hypothesis on their indices, automatic for squarefree total index. An explicit pair of curves shows that this divisibility hypothesis is not necessary. The construction of the tables combines local Brauer invariants with exact control of the closed points of bounded degree on covers of curves.",
@@ -3276,6 +3564,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.05840v1",
 "pdf": "https://hexagonmath.org/pdf/2612.05840v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.05989",
+"title": "Constant-Query Non-Adaptive Simulation of Perfect-Completeness Adaptive Quantum PCPs",
+"abstract": "Buhrman, Helsen, and Weggemans (Quantum 9, 1791, 2025) proved that constant-query non-adaptive quantum probabilistically checkable proofs (quantum PCPs) simulate constant-query adaptive quantum PCPs by reducing the verifier to a local Hamiltonian via quantum learning and then running Kitaev's energy estimation protocol. Because Hamiltonian learning incurs nonzero estimation error, their reduction degrades completeness $c = 1$ to imperfect completeness, and they explicitly left open in Section 1.4 whether constant-query non-adaptive quantum PCPs can simulate constant-query adaptive ones in the perfect-completeness ($c = 1$) setting. We resolve this question in the affirmative in the per-instance hardcoded-circuit model over the fixed universal gate set $\\{H, S, S^\\dagger, T, T^\\dagger, X, Z, \\mathrm{CNOT}, \\mathrm{Toffoli}\\}$ with exact gate semantics and duplicate-free in-range queries. For every constant adaptive query count $q \\ge 1$, soundness $s \\in [0, 1)$, and target soundness $s' > 0$, every polynomial-time uniform $q$-query adaptive quantum PCP verifier deciding a promise problem with perfect completeness $c = 1$ and soundness $s$ compiles in deterministic polynomial time into a uniform non-adaptive quantum PCP verifier with exact perfect completeness $c' = 1$, target soundness $s'$, and simultaneous query count $q' = \\min(Rq, M) \\le Rq = O(q + (q \\cdot 2^q / (1 - s)) \\max(0, \\log(1/s')))$ on the unchanged single-copy $M$-qubit witness register, restoring every honest proof state identically ($\\mathcal{E}_{\\mathrm{out}}(\\xi) = \\xi$). Avoiding Hamiltonian learning altogether, the compiler combines (i) Bell-pair dummy sampling to realize the exact maximally mixed path distribution $Q(S) = 2^{-M} \\operatorname{Tr}(P_S^\\dagger P_S)$ without touching the proof, (ii) coherent reversible deduplication and $<M$-padding of $R$ independent dummy paths, and (iii) independent dummy trials per round---$T = O(2^q M^q / (1 - s))$ at the instance level, or $T(x) = O(2^q (p_M(|x|)^q + 1) / (1 - s))$ uniformly given $M(x) \\le p_M(|x|)$---driving an integer threshold-scheduled Jordan reflection loop whose kernel invariance preserves $c' = 1$ regardless of estimation noise. We also give an explicit infinite family of genuinely adaptive 2-query basis-switching verifiers demonstrating non-vacuity. The principal simulation, soundness, restoration, uniformity, and non-vacuity theorems are machine-verified in Lean 4 across 19 modules (30,718 lines).",
+"authors": [
+"Toru Tanaka"
+],
+"categories": [
+"quant-ph",
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.05989v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05989v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-22",
@@ -3451,6 +3761,27 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.05826v1",
 "pdf": "https://hexagonmath.org/pdf/2612.05826v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.06002",
+"title": "Counting Williams numbers for almost all weights",
+"abstract": "Let $0<\\tau<1$ be fixed. Assuming the generalized Riemann hypothesis for Dirichlet $L$-functions, we give a counting argument for almost every weight $a$ up to $(\\tau\\log X/\\log\\log X)^{1/\\tau}$. For each such weight we obtain $X^{1-\\tau+o(1)}$ squarefree composite integers $n\\le X$ with about $\\tau\\log X/\\log\\log X$ distinct prime factors, all greater than $a$, satisfying $p^2-a^2\\mid n-p$ at every prime factor $p$. One can choose disjoint families for distinct weights. The exponent is sharp under the stated restriction on the number of factors. The argument does not prescribe a single fixed weight.",
+"authors": [
+"Daniele Cappello"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.06002v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06002v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-22",
@@ -3959,6 +4290,30 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.05988",
+"title": "Equal quantum dimensions and different Hopf link invariants beyond any fixed Casimir degree",
+"abstract": "Colour both components of the zero-framed Hopf link by the same irreducible representation. For every fixed degree bound $d$ we construct two type A colours with identical ordinary central characters through degree $d$ and identical quantum dimensions as functions of the parameter, but different Hopf values. The rank grows with the bound, and $O(d^4)$ suffices. The construction uses a reflected sum of two copies of a set of integers whose low odd moments vanish. After normalization the Hopf value is a Harish-Chandra–Itzykson–Zuber integral. Its Schur expansion detects the first missing odd moment, with an explicit constant. For degree four there are examples in $\\mathfrak{sl}_9$ and $\\mathfrak{sl}_{10}$.",
+"authors": [
+"Mohan Kolli"
+],
+"categories": [
+"math.QA",
+"math.RT",
+"math.GT",
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.05988v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05988v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.05834",
 "title": "Equilibria of point charges counted over all signs",
 "abstract": "We study the equilibrium points of the field of $N$ point charges in space, for all choices of the signs of the charges at once. The signs correspond to the sheets of the complexified distances, and this bounds the total number of equilibria with $\\sum_iq_i/r_i^3\\ne0$, over the $2^{N-1}$ sign patterns, by $2^{N-4}(N-1)(9N^2-27N+34)$. When one charge dominates there are exactly $N-1$ equilibria for every sign pattern, the least possible number. With both signs present an equilibrium can be far from the charges. For random signs and sites uniform in the unit ball, the probability of finding one at distance more than $t$ is asymptotic to $8/(\\pi\\sqrt5\\,t)$, when $N\\to\\infty$ and $t\\to\\infty$ with $t=o(\\sqrt N)$. We then let the charges move, and use the Maxwell equations. For slow motions each nondegenerate equilibrium persists, displaced at second order in the velocities. It moves with a matrix-weighted combination of the velocities of the charges, and it carries a magnetic field of first order. The number of equilibria is not preserved, however. For charges in uniform motion, with generic positions and velocities, the electric field has $2^{N-2}(N-1)(9(N-2)^2+4)$ complex zeros, and when the velocities tend to $0$ the additional zeros go to infinity, at distances of order $c^2/v^2$.",
@@ -4084,6 +4439,29 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.05774v1",
 "pdf": "https://hexagonmath.org/pdf/2612.05774v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.05987",
+"title": "Exact Distance from Tripartite GHZ States to the Null Cone in Local Dimensions Three and Four",
+"abstract": "How close can a tripartite GHZ state come to a tensor that local determinant-one maps can drive to zero? The largest squared overlap with a unit vector of this kind is 5/6 on three levels and 7/8 on four. In both cases one can attain the optimum by changing just two levels. For three levels we give an analytic proof and classify all optimizers. Lean 4 verifies the three-level distance and overlap. For four levels we reduce the problem to six support patterns and prove the six inequalities by integer certificates. We deduce sharp perturbation thresholds for loss of full slice rank in every fixed grouped tensor power.",
+"authors": [
+"Mohan Kolli"
+],
+"categories": [
+"quant-ph",
+"math.RT",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.05987v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05987v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-22",
@@ -4496,6 +4874,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.06021",
+"title": "Fractional Moments and Large Values of Ordered Factorization Functions",
+"abstract": "Let $g(n)$ count ordered factorizations of $n$ into integers greater than one, and let $\\rho>1$ satisfy $\\zeta(\\rho)=2$. We determine the asymptotic behaviour of the logarithm of the mean of $g(n)^b$ for $n\\le x$ and $0<b\\le 1/\\rho$. At the critical exponent it is asymptotic to $(1-1/\\rho)(-\\zeta'(\\rho)/2)^{-1/\\rho}(\\log x)^{1/\\rho}\\log\\log x$. We also describe the transition as $b$ varies with $x$ and find the second term in the logarithm of the number of $n\\le x$ with $g(n)\\ge x^a$ for fixed $0<a<\\rho$. The same analysis applies to ordered factorizations into primes. In both cases the transition reflects a change in the contribution of small primes to $\\log n$.",
+"authors": [
+"Luca Blanchi"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.06021v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06021v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2608.06273",
 "title": "Frobenius-orbit slicing and uniform elimination of positive-dimensional singular loci",
 "abstract": "Let $\\mathcal{X}\\subseteq\\mathbb{P}^n_{\\mathbb{Z}}$ be a fixed integral quasiprojective subscheme, smooth over $\\mathbb{Z}$ of relative dimension $r$. For fixed $m\\ge1$ and sufficiently large primes $p$ and degrees $d$, choose a degree-$d$ form $f$ on $\\mathbb{P}^n_{\\mathbb{F}_p}$ uniformly at random. We bound the probability that the zero scheme of the jet $j^m(f|_{\\mathcal{X}_p})$ has positive dimension by $C(d+1)^{N_m}p^{-\\lambda_m(d)}$, where $N_m=\\binom{r+m}{m}$ and $\\lambda_m(d)=\\lfloor m(d+1)/(m+1)\\rfloor$. For $m=1$, the bound $C(d+1)^{r+1}p^{-\\lceil d/2\\rceil}$ proves Poonen's arithmetic Bertini Conjecture 5.2 and gives a bound of $p^{-A}$ for every fixed $A>0$ and all sufficiently large $d$. For $1\\le c\\le r$ independent uniform forms of degrees $d_i$ with $d_{\\min}=\\min_i d_i$ sufficiently large, the probability that their Jacobian on $\\mathcal{X}_p$ has rank less than $c$ along a curve in their common zero scheme over $\\overline{\\mathbb{F}}_p$ is at most $C\\sum_i(d_i+1)^{r+1}p^{-\\lceil d_i/2\\rceil}\\le C'(d_{\\min}+1)^{r+1}p^{-\\lceil d_{\\min}/2\\rceil}$. On an $\\acute{\\mathrm{e}}$tale chart we take the inverse image of a closed point of the affine line under a coordinate projection. The polynomial $Q$ defining the point gives a $Q$-adic expansion in which the normal derivatives form a triangular system. For complete intersections we work on the open sets where a Jacobian minor is invertible.",
@@ -4595,6 +4994,27 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.05898v2",
 "pdf": "https://hexagonmath.org/pdf/2612.05898v2",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.05991",
+"title": "Fully dynamic planar reachability in deterministic $\\widetilde O(n^{5/8})$ time",
+"abstract": "We give a deterministic online data structure for directed reachability under arc insertions and deletions that preserve planarity. Both the amortized update time and the worst-case query time are $\\widetilde O(n^{5/8})$. Construction takes near-linear time and the peak space is near-linear. No embedding is given. We draw the graph at the start of a phase and separate subsequent insertions from this drawing. A common set of exceptional edges controls the total boundary exposed by a query. Two-sheet reachability summaries allow repeated compression, while a separate index connects newly mentioned vertices to the boundary. A Lean proof gives the bounds for two fixed word RAM programs, including reconstruction and temporary storage.",
+"authors": [
+"Takuya Akiba"
+],
+"categories": [
+"cs.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.05991v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05991v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-22",
@@ -5158,6 +5578,28 @@
 "announce": "replace",
 "date": "2026-12-22",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.06008",
+"title": "Isolated stationary spacetimes satisfying the null energy condition are globally hyperbolic or totally vicious",
+"abstract": "In 1974 Tipler suggested that a finite rotating cylinder would act as a time machine. We study the question for eternal bodies: stationary, asymptotically flat spacetimes without horizons or singularities. (1) Under the null energy condition such a spacetime is either globally hyperbolic, with space diffeomorphic to $\\mathbb{R}^3$, or totally vicious, which means that a future-directed timelike curve leads from every event to every other event. No path of such spacetimes that is continuous in the supremum norm leads from one class to the other. Under the dominant energy condition, every nonflat example with nonpositive mass or with space not diffeomorphic to $\\mathbb{R}^3$ is totally vicious. (2) On $\\mathbb{R}^4$ the second class contains no metric that is axisymmetric and circular in global coordinates in which it tends to the Minkowski metric. Circularity is the geometric form of the statement that the matter only rotates. (3) Without circularity the second class is not empty. We give an explicit smooth metric on $\\mathbb{R}^4$ and an explicit wormhole with two ends. Both are geodesically complete and satisfy the dominant and strong energy conditions strictly at every point. (4) A totally vicious example can agree near infinity with any prescribed stationary vacuum exterior of suitable falloff, for instance a Kerr metric of any real mass. Finster and Nardmann (2011) asked for a metric that equals the Minkowski metric outside a cylinder and admits no asymptotically flat spacelike slice. Without energy conditions the answer is elementary; the flat case of (4) is such a metric and satisfies the dominant and strong energy conditions. The stress tensor in (3) and (4) is an effective one: Einstein's equation defines it from the metric. We show no material that has it and no way to build such a body, and we do not claim that these spacetimes are stable.",
+"authors": [
+"Ian D'Ambrosio"
+],
+"categories": [
+"math-ph",
+"math.DG"
+],
+"link": "https://hexagonmath.org/abs/2612.06008v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06008v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -6046,6 +6488,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.06011",
+"title": "Negative Resolution of Krajíček's Pigeonhole Pseudo-Solution Problem for Odd Primes and Adaptive Degree-2 Conflict Obstructions",
+"abstract": "To attack size lower bounds for AC^0[p]-Frege and Extended Nullstellensatz (ENS / UENS) refutations of the negated pigeonhole principle ¬PHP_n over F_p, Krajíček (Proc. Amer. Math. Soc. 152(11), 2024, pp. 4881-4892) introduced (d_0, e, γ)-pseudo-solutions and proposed a restriction-based candidate family Ω_{n,ε} lifted from degree-d designs (2d ≤ m) across partial injective restrictions leaving m = floor(n^ε) unassigned holes (0 < ε ≤ 1). Problem 4.4 of that paper—reaffirmed as open in Krajíček (2026, arXiv:2609.35927v2)—asks whether Ω_{n,ε} solves Problem 3.5 (giving ((log_2 n)^r, r log_2 n, n^{-r})-pseudo-solutions for every constant r ≥ 1 and n >> 1) and whether Ω_{n,ε} yields (n^{Ω(1)}, n^{Ω(1)}, 2^{-n^{Ω(1)}})-pseudo-solutions. We negatively resolve Problem 4.4 (Question 1) for every odd prime p ≥ 3, and establish exact finite-n obstructions for every prime p ≥ 2 (including p = 2). Using the degree-2 identity g_{w,j} δ_j = sum_i w_i ((x_{ij}^2 - x_{ij}) + sum_{i' ≠ i} x_{ij} x_{i'j}) between weighted column probes g_{w,j} and hole deficits δ_j = (sum_i x_{ij}) - 1, we build an adaptive conflict search tree of height at most ceil(log_2 n) + t (querying polynomials of degree at most 1 and outputting degree-2 candidate pairs) achieving uniform failure probability at most (8/3)(p^{-t} + p^{-m}) on the distinct-map candidate set Ω(n, m, d_0, d) for all 2 ≤ d_0 ≤ d and 2d ≤ m ≤ n. The proof combines: (i) a constructive Z-octet decomposition of zero-marginal collision-free tensors yielding degree-d ¬PHP designs with prescribed standard-basis columns over every commutative ring; (ii) finite-field rank duality on the zero-sum hyperplane V_0(D^ρ) yielding a deterministic t × (n+1) probe matrix; and (iii) a column-identifiability transfer showing that at least 3/8 of projected restricted-design pairs (ρ, L|_{d_0}) lift injectively to Ω(n, m, d_0, d). Consequently, for every odd prime p ≥ 3, Ω_{n,ε} fails to be a (d_0, e, 1/S)-pseudo-solution whenever 2 ceil(log_2 S) + 10 ≤ 3m and 2 ceil(log_2 S) + 3 ceil(log_2 n) + 10 ≤ 3e, refuting Problem 4.4 Question 1 for every r ≥ 200 and Question 2 in the equal-or-smaller exponent regime 0 < δ_3 ≤ min(δ_2, ε). For all primes p ≥ 2, the threshold ceil(log_2 S) + 3 ≤ m and ceil(log_2 S) + ceil(log_2 n) + 3 ≤ e rules out Ω_{n,ε} for the (d_0, (2p+1) log_2 S, S^{-1}) regime of Theorem 3.2 whenever S(n) ≥ n^2 and ceil(log_2 S(n)) + 3 ≤ m(n), and for Question 2 whenever 0 < δ_3 < min(δ_2, ε). The core constructions, finite-n thresholds, and integer-schedule obstruction theorems are machine-verified in Lean 4 across 5 self-contained modules (5,632 lines).",
+"authors": [
+"Toru Tanaka"
+],
+"categories": [
+"math.LO",
+"cs.LO",
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.06011v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06011v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.31503",
 "title": "Nikulin type symplectic involutions of OG10 type manifolds",
 "abstract": "A birational symplectic involution $\\iota$ of a hyperk\\\"ahler manifold $Z$ of OG10 type is of Nikulin type if $H^2(Z,\\mathbb Z)_{\\iota}\\cong E_8(-2)$. We study the geometry of both the fixed loci and the birational quotient of $Z$ for such an involution. We show that one can replace $Z$ with a suitable singular model on which the involution acts regularly. More generally, we construct such a contraction for a finite group of symplectic birational transformations of a projective hyperk\\\"ahler manifold with $b_2\\geq 5$, provided its coinvariant lattice is spanned over $\\mathbb Q$ by wall divisors. In the Nikulin case, the fixed locus of the induced involution is the disjoint union of $119$ smooth $K3$ surfaces and a six-dimensional irreducible symplectic variety $F$ with $120$ isolated singularities locally isomorphic to $\\mathbb C^6/\\{\\pm 1\\}$. For involutions arising from very general cubic fourfolds with a symplectic involution via the Laza--Sacc\\`a--Voisin construction, we give a geometric description of $F$ as a compactification of the dual of a relative Prym variety, and compute $b_2(F)=17$. Finally, we show that the quotient is a $\\mathbb Q$-factorial terminal irreducible symplectic variety, and compute its Betti numbers utilising the LLV decomposition of $Z$.",
@@ -6335,6 +6800,34 @@
 "announce": "new",
 "date": "2026-12-22",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.05994",
+"title": "On the Complexity of the Skolem Problem",
+"abstract": "The Skolem Problem asks to determine whether an integer linear recurrence sequence (LRS) has a zero. Decidability had remained open since the early 1930s, and was finally established as part of a series of mathematical breakthroughs in December 2026 by an Anthropic team consisting of L. Alpöge, an anonymous collaborator, and Claude. Building on some of these advances (notably the solution to a weak, many-term version of the famous abc conjecture), we prove that at every fixed order there is a deterministic polynomial-time algorithm that takes an LRS as input and computes its entire zero set. The algorithm is fixed-parameter tractable in the number of distinct nonzero characteristic roots of the given recurrence, with arbitrary multiplicities. We achieve this by showing that at fixed order we need only inspect $O(s)$ initial terms, where $s$ is the bitsize of the data defining the LRS, and can recover later zeros by solving polynomial equations. At unrestricted order we can compute the entire zero set in randomised single-exponential time. We have formalised the mathematical core of these algorithms in Lean.",
+"authors": [
+"Piotr Bacik",
+"Toghrul Karimov",
+"Rupak Majumdar",
+"Joel Ouaknine",
+"James Worrell"
+],
+"categories": [
+"cs.CC",
+"math.NT",
+"cs.DM",
+"cs.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.05994v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05994v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -6867,6 +7360,28 @@
 "announce": "replace",
 "date": "2026-12-22",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.05992",
+"title": "Phase transitions in 1D spin glass models with power law interactions with and without a random field",
+"abstract": "We prove a spin-glass transition in two families of Ising models with independent centered Gaussian bonds, the Dyson hierarchy and the one-dimensional Kotliar--Anderson--Stein model. We use $\\rho$ for the decay exponent of the bond variance. In zero field, for $1<\\rho<2$, the mean squared overlap vanishes at high temperature in the thermodynamic limit and approaches one uniformly in the volume as the temperature tends to zero. For $1<\\rho<4/3$, at sufficiently low fixed temperature, the overlap has positive limiting variance throughout an interval of weak nonzero Gaussian fields and concentrates at strong field. In the weak-field phase even the Gibbs mean of the overlap fluctuates from sample to sample. At every fixed positive field these fluctuations account for one third of the limiting variance. The proof compares the cost of redistributing bond variance on two length scales. A short-scale estimate forces a response to an auxiliary field. At a longer scale this response makes a two-point trial strictly better than a single trial overlap.",
+"authors": [
+"silvio franz"
+],
+"categories": [
+"math.MP",
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.05992v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05992v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -7806,6 +8321,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.06016",
+"title": "Saturation numbers and eventual periods of cycles of lengths eight to fourteen",
+"abstract": "A graph is $C_k$-saturated if it contains no cycle of length $k$ but adding any missing edge creates one. Let $\\mathrm{sat}(n,C_k)$ denote the minimum number of edges in a $C_k$-saturated graph on $n$ vertices. For every fixed $8\\leq k\\leq 14$, we prove that $\\mathrm{sat}(n,C_k)=\\frac{k-3}{k-4}n+O(1)$. More precisely, we establish the recurrence $\\mathrm{sat}(n+k-4,C_k)=\\mathrm{sat}(n,C_k)+k-3$ for all sufficiently large $n$. Moreover, the sequence $\\mathrm{sat}(n,C_k)-\\frac{k-3}{k-4}n$ is eventually periodic with least period $k-4$. Together with our earlier results for $k\\geq 12$, this establishes all three conclusions for every fixed $k\\geq 8$. Our proof combines a structural reduction with a computer-assisted local allocation argument. The appendices contain all seven integer certificates and complete pseudocode for verifying them.",
+"authors": [
+"Xuanyu Cao"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.06016v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06016v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.35056",
 "title": "Schubert Positivity for the Inhomogeneous TASEP on a Ring",
 "abstract": "In the inhomogeneous multispecies TASEP, $n$ particles labeled $1,\\ldots,n$ occupy $n$ sites on a ring. Whenever particle $i$ is immediately followed in clockwise order by particle $j$ with $i<j$, the two particles swap positions at rate $x_i+u_{n+1-j}$. We prove that each suitably normalized steady state probability is a nonnegative integer linear combination of products $\\mathfrak S_\\sigma(\\mathbf x)\\mathfrak S_\\tau(\\mathbf u)$ of Schubert polynomials. This continues to hold after we divide out the largest product of jump rates. This proves conjectures of Lam and Williams and of Cantini.\n  We use Cantini's exchange equations to obtain a coefficient formula for a deformation of the steady state probabilities. We then construct a tower of projective bundles that allows us to interpret the coefficient extraction in our formula as a pushforward. This leads to a geometric interpretation of the Schubert coefficients and to a Schubert positivity result for multiline queues with marked vacancies.\n  The main results in this paper were formalized in Lean by AxiomProver.",
@@ -8036,6 +8572,27 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.05858v1",
 "pdf": "https://hexagonmath.org/pdf/2612.05858v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.05995",
+"title": "Sharp odd colorings of k-trees",
+"abstract": "A proper vertex coloring of a graph is odd if every nonisolated vertex has a color of odd multiplicity in its open neighborhood. We prove the conjecture of Kashima and Ozeki that every finite \\(k\\)-tree admits an odd coloring with at most \\(k+2\\) colors. Their examples show that the bound is sharp for every \\(k\\ge1\\). For \\(k\\ge3\\) we work with a proper coloring of the entire graph and allow the witnessing colors at a separating clique to change. When every proposed replacement fails, the vertices blocking the replacements determine a derangement. We use it to arrange that at most one outgoing branch depends on the current neighborhood parities. For an \\(n\\)-vertex \\(k\\)-tree given by its adjacency matrix, with \\(k\\) part of the input, we obtain an \\(O(n^2)\\)-time algorithm for the odd chromatic number and an \\(O(n^3)\\)-time algorithm for an optimal odd coloring. We also give a Lean 4 formalization of the sharp bound.",
+"authors": [
+"Xuchen Zhang"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.05995v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05995v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-22",
@@ -8899,6 +9456,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.06012",
+"title": "The Coincidence Rank Conjecture for Homological Pisot Substitutions",
+"abstract": "For a one-dimensional homological Pisot substitution with expansion λ, we prove that its coincidence rank divides a power of the absolute algebraic norm of λ. The argument records the rank in the boundary of a chain whose right tail has value one and detects that tail in a finite augmentation quotient. Direct divisibility by the norm fails: we construct a primitive aperiodic substitution on 72 letters with norm 7005, rational first Čech dimension one and coincidence rank nine. Thus the least permissible exponent for this example is two.",
+"authors": [
+"Chunqing Liu",
+"Chuyu Liu"
+],
+"categories": [
+"math.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.06012v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06012v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.05866",
 "title": "The complexity of one-dimensional Gromov–Wasserstein transport",
 "abstract": "We study the unregularized Gromov–Wasserstein problem on the line with squared distances and quadratic loss. For two lists of rational locations and probabilities, we give a deterministic algorithm that computes the exact squared distance and an optimal coupling in polynomial bit time. For support sizes $m,n$, the algorithm makes $O((mn)^6)$ calls to linear transportation problems. We prove this bound by counting the edges of a two-dimensional projection of the transportation polytope. For absolutely continuous laws, we give two limits on explicit formulas. With four elementary quantile pieces per marginal, we construct a family on which no generalized quadrature represents the squared distance on any nonempty open subinterval of the parameter domain. For piecewise uniform laws, no fixed number of adaptive integrals of bounded-degree polynomials in quantile values determines the distance, even with arbitrary postprocessing. Both obstructions also apply to a specified probability under an optimal coupling.",
@@ -9168,6 +9747,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.06017",
+"title": "The exact Waring order for repeated digit blocks",
+"abstract": "For integers \\(b,k\\ge2\\), consider the positive integers whose base-\\(b\\) expansions consist of \\(k\\) copies of one block. We prove that the least number of summands needed to represent every sufficiently large multiple of their common gcd is \\(b^{k-1}+k\\). In particular, seven binary cubes suffice and six fail infinitely often. The upper bound uses two long blocks to control the rounding errors in a Vandermonde system. Counting near the first occurrence of a new block length gives the matching lower bound.",
+"authors": [
+"Baris Ari"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.06017v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06017v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "2612.33475",
 "title": "The Extension Conjecture for Koszul algebras with radical cube zero",
 "abstract": "Let $\\La$ be a finite-dimensional Koszul algebra, and let $S$ be a simple $\\La$-module with $\\Ext^1_\\La(S,S)\\neq0$. We show that $\\Ext^n_\\La(S,S)\\neq0$ for all $n\\geq1$ if the radical of $\\La$ has cube zero, so that the Extension Conjecture holds for such algebras. For Koszul algebras of arbitrary Loewy length, we obtain the same conclusion under a finiteness condition on the modules over the Koszul dual generated by the powers of a loop. This covers the known case where the Koszul dual is left or right noetherian.",
@@ -9269,6 +9869,27 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.05807v1",
 "pdf": "https://hexagonmath.org/pdf/2612.05807v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.06004",
+"title": "The Height of Orthogonal Lifts of Cyclic Shifts",
+"abstract": "How small can a matrix be if it moves coordinates cyclically at some primes, fixes them at others, and is close to the identity over the reals? Let $n\\geq 3$ be odd. Choose $t$ primes coprime to $2n$ that split in a real quadratic field of discriminant $\\Delta$. Above each prime prescribe either a full cyclic shift and its inverse or two identity maps. Write $P$ and $Q$ for the products of the prime powers in these two groups, respectively. The least logarithmic height of the graph of such a matrix has leading term $(n-1)\\max\\{\\tfrac12\\log(PQ/\\delta),\\log(Q/\\delta)\\}$, where $0<\\delta\\leq 1$ is the allowed distance to the identity at both real embeddings and $P>1$. The formula holds for a fixed set of primes as the depths or the required precision grow. Orthogonal circulant matrices attain the same leading term as arbitrary matrices. When $Q/\\delta\\geq P$ the error is $O_n(\\log(2\\Delta)+\\log(2+t))$, effectively and uniformly in the primes, their depths and the real precision. We also give an effective estimate for a common shift up to sign.",
+"authors": [
+"Zhongpai Gao"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.06004v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06004v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-22",
@@ -9499,6 +10120,30 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.05985",
+"title": "The rate of conversion of W-tensors into matrix multiplication",
+"abstract": "For a three-party tensor $T$, let $r(T)$ be the largest rate at which tensor powers of $T$ degenerate asymptotically to square matrix multiplication tensors $\\langle N,N,N\\rangle$, measured as $\\log_2 N$ per copy of $T$; in quantum-information language $1/r(T)$ is the asymptotic SLOCC cost of a triangle of EPR pairs in copies of $T$. For the W-tensor $W=e_{100}+e_{010}+e_{001}$ we observe that $W\\otimes W$ has the block structure of the big Coppersmith–Winograd tensor $CW_2$, and apply the laser method to it. Using the recent determination $\\omega=9/4$, this gives, over every field, $$0.4271 \\le r(W) \\le \\tfrac49.$$ The lower bound $0.4261$ has a short proof from $W^{\\otimes 4}$; the bound $0.4271$ comes from Le Gall's recursive analysis of $W^{\\otimes 16}$, certified in interval arithmetic. The lower bound exceeds $\\tfrac49 h(\\tfrac13)=0.4081$, the rate obtained by first converting $W$ into unit tensors, so that route is not optimal. With only the last peer-reviewed bound $\\omega<2.371339$, the same argument gives $r(W)\\ge 0.4142$, compared with $0.3872$ from the unit-tensor route. The upper bound $\\tfrac49=\\log_2\\widetilde R(W)/\\omega$ lies below the value $h(\\tfrac13)/2\\approx 0.4591$ that the quantum functionals can certify. The general bound behind the upper bound is formalised in Lean 4 with Mathlib; the laser-method bound is not formalised.",
+"authors": [
+"Dev Pratap Singh"
+],
+"categories": [
+"cs.CC",
+"math.AG",
+"math.RA",
+"quant-ph"
+],
+"link": "https://hexagonmath.org/abs/2612.05985v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05985v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.05832",
 "title": "The Real Model Case of a Geometric Reformulation of Serre's Uniformity Conjecture",
 "abstract": "Let $E/\\mathbf Q$ be a non-CM elliptic curve, and let $d_E(A)$ be the least degree of a geometric isogeny $E^2\\to A$. We consider genus two curves $Y/\\mathbf Q(i)$ whose Jacobians are geometrically isogenous to $E^2$. For a prime $p>37$, the mod $p$ representation of $E$ fails to be surjective if and only if $p$ divides $d_E(\\operatorname{Jac}Y)$ for some such $Y$. For every such curve admitting a real model, all prime divisors of the minimum are at most $37$. We give a curve over $\\mathbf Q$ attaining the bound. More generally, for principally polarized surfaces admitting a real model and having field of moduli contained in a totally real number field with no cubic subfield, the primes $p\\ge 11$ that occur are exactly the rational isogeny primes of $E$ in this range. If $E$ admits a rational isogeny of degree $11$, $17$ or $37$, we classify these polarized surfaces for every totally real field, allowing cubic subfields.",
@@ -9658,6 +10303,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.06015",
+"title": "The spherical cube and the least-perimeter partition of the sphere into six equal areas",
+"abstract": "We give a computer-assisted proof of the conjecture that every partition of the unit sphere into six equal areas has total interface length at least \\(12\\arccos(1/3)\\), with equality only for the spherical cube. The six sets may be disconnected. We prove a local inequality for closed walks by assigning to each arc a signed area correction bounded in proportion to its length. This correction cancels across interfaces. Near a regular square, a polar-coordinate estimate relates the square of the area correction to the length lost on replacing the arc by its chord. The remaining scalar inequalities are verified by integer interval arithmetic.",
+"authors": [
+"Beniamin Bogosel"
+],
+"categories": [
+"math.OC",
+"math.MG"
+],
+"link": "https://hexagonmath.org/abs/2612.06015v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06015v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.05970",
 "title": "The St. Petersburg Paradox, Collateral, and the Limits of Rational Valuation Under Extreme Uncertainty",
 "abstract": "We distinguish individual valuation, arbitrage-free prices and the cost of guaranteeing a St. Petersburg prize. For gains and losses in aggregate consumption we study when marginal values are finite. For a wager the seller must finance delivery. Under strict gains from trade and beliefs uniformly comparable to the fair-coin law, equilibrium is unique for sufficiently large collateral per ticket. The seller commits asymptotically all initial wealth if and only if the gap between the parties' expected deliveries diverges. Nonincreasing absolute risk aversion of both agents ensures uniqueness at every cap with strict gains from trade. For one pair outside this class, at least three prices coexist at some cap whenever less than all sale proceeds can be pledged. Full pledgeability restores uniqueness for this pair.",
@@ -9674,6 +10341,28 @@
 "announce": "new",
 "date": "2026-12-22",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.06005",
+"title": "The Star Steiner Ratio in Every Dimension and the Planar Extremizers",
+"abstract": "How much more does a shortest Euclidean star cost if its center must be one of the given sites? In dimension $d\\ge2$ the sharp factor is the mean chord length of the unit sphere. For $n$ equal masses in the plane we obtain the exact factor $(2/n)\\cot(\\pi/(2n))$. For $n\\ge3$ only a regular polygon attains it. This resolves two conjectures of Dumitrescu, Tóth and Xu. We give quantitative bounds for arbitrary positive masses. For fixed dimension the deficit from the limiting factor has order $n^{-1-1/(d-1)}$. The higher-dimensional proof uses a choice of center weighted by inverse radius. In the plane we use a displacement inequality, a bound for signed chord energies and the mass at a chosen direction.",
+"authors": [
+"Axel Hu"
+],
+"categories": [
+"math.MG",
+"cs.CG"
+],
+"link": "https://hexagonmath.org/abs/2612.06005v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06005v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -9835,6 +10524,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.05999",
+"title": "Theorem (1 + 1.664) on the Goldbach Conjecture in Logarithmic Intervals",
+"abstract": "In the terminology of Li and Liu, we prove Proposition $(1+1.664)$ on the Goldbach conjecture. Namely, for every fixed $A>0$, every sufficiently large even integer $N$ and every interval $I\\subset[0,1]$ of length at least $(\\log N)^{-A}$, there are $\\gg_A |I|N/(\\log N)^2$ primes $p$ with $p/N\\in I$ and $N=p+rq$, where $q>N^{.055}$ is prime and either $r=1$ or $r$ is a prime with $N^{.055}<r\\le q^{.664}$. We combine five signed weights before estimating their positive part. Higher spectral moments give the distribution estimates with shift $N$. Refining the integrals associated with the seven largest prime factors of the auxiliary sieve modulus reduces the upper sieve coefficient and improves the intermediate exponent $1.664333$ to $1.664$.",
+"authors": [
+"Baiying Liu"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.05999v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05999v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.05940",
 "title": "Thoughts on the Banica-Vega theorem",
 "abstract": "We show how to recover the angles and relative phases of the corners of a Banica-Vega filament by measuring a spin along its tangent. Perhaps surprisingly, it suffices to measure at suitable fluid times in a sequence of shrinking intervals about a single point. We also show that when the corners form, the mean number of flips on the whole filament jumps, while the probability of no flip remains unchanged. We end with some speculations on sonic black holes in a rubidium condensate.",
@@ -9896,6 +10606,28 @@
 "announce": "cross",
 "date": "2026-12-22",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.06009",
+"title": "Timelike convergence excludes degenerate compact Cauchy horizons",
+"abstract": "Moncrief and Isenberg (2020) studied whether degenerate compact Cauchy horizons can occur in analytic vacuum spacetimes. Padhi (2026) claims nonexistence in smooth four-dimensional vacuum. We prove a geometric exclusion in every spacetime dimension at least two. Assume timelike convergence and let a connected partial Cauchy hypersurface have a nonempty compactly generated future horizon. Then every generator is future incomplete. The proof uses no field equation or analyticity. A future-complete generator gives a nearby timelike curve of infinite proper length. A maximizer of area plus a multiple of enclosed volume gives a conflicting focusing bound. For the quantitative estimate, let the initial hypersurface be smooth, spacelike and connected. Assume its future horizon is nonempty, smooth and compact, with all generators future complete. The same comparison bounds the supremum of negative-part Ricci integrals along unit timelike geodesic segments. The lower bound is the area of the initial hypersurface divided by the volume of its future domain of dependence.",
+"authors": [
+"Ian D'Ambrosio"
+],
+"categories": [
+"math-ph",
+"math.DG"
+],
+"link": "https://hexagonmath.org/abs/2612.06009v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06009v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -10103,6 +10835,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.05984",
+"title": "Undecidability of attraction in bimatrix replicator dynamics",
+"abstract": "A sink of the preference graph of a bimatrix game determines a union of faces of the mixed strategy space. Can one decide whether the replicator flow attracts a neighborhood uniformly to this union? We prove undecidability for integer payoffs with no ties against pure actions. The graph has a unique sink, which omits just one vertex. Every forward orbit except that vertex approaches the union. The undecidable part is Lyapunov stability. We encode a Turing machine in the times spent near successive pure profiles. For a fixed rational payoff table, every backward orbit trapped near the union and outside it yields a two-sided computation. Conversely, the multiplicative ergodic theorem lets us lift a computation to a true backward orbit. On the resulting family a hierarchy of finite linear programs certifies every positive instance. No computable function of the payoff table bounds the first successful level.",
+"authors": [
+"Ruixue Yuan",
+"Zhenyu Sun"
+],
+"categories": [
+"math.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.05984v1",
+"pdf": "https://hexagonmath.org/pdf/2612.05984v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.05718",
 "title": "Undecidable contour closure in a fixed two-dimensional lattice model",
 "abstract": "We construct a finite-range classical spin model on the square lattice in which a scalar field selects whether all contours close or all extend to infinity. The interaction, the charge coupled to the field and the sign whose contours we follow are fixed. On a computable open interval about 1/n, every stationary energy minimizer gives the same sign law. Under that law, almost surely every dual vertex has degree two. If machine n first halts at time t, all contours have length 2(t+2). Otherwise all are bi-infinite. Thus closure is undecidable even though every finite sign marginal is uniformly computable from the index and the sites. The construction uses intersections of marked lines to select a spacing and a local energy bound to exclude defects at finite cost. In a separate family of periodic Ising systems we reverse a single bond. The cells containing changed spins form a finite segment or a ray in the limit of centered free squares. Deciding whether their boundary closes is again undecidable.",
@@ -10166,6 +10920,29 @@
 "announce": "new",
 "date": "2026-12-22",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.06001",
+"title": "Universal Matrix-Level Bounds on Open Quantum Problem 15: Explicit Purity Band, Antisymmetric Flip Neighborhood, Universal Rank-3 Sharp Theory, and Two-Peak Families in Lean 4",
+"abstract": "We present a machine-checked Lean 4 (v4.36.0, Mathlib fc4f59e5, 361 module files, 91,208 lines) formalization unconditionally certifying 10 new matrix-level comparator theorems on Open Quantum Problem 15 (the equivalence between absolute positivity under partial transposition, $\\mathrm{APPT}$, and absolute separability, $\\mathrm{AS}$, for bipartite quantum states), built directly on the six verbatim definitions from google-deepmind/formal-conjectures (OpenQuantumProblems/15.lean) and sharing zero comparator declaration overlap with our companion v1 formalization. Our kernel-verified results span four regimes: (i) Explicit universal purity band (T1): for all bipartite dimensions $N,M\\ge 2$ with $n=\\min(N,M)$ and $D=NM$, every $\\mathrm{APPT}$ density matrix satisfying $\\operatorname{Tr}(\\rho^2)\\le \\frac{1}{D-1}+\\frac{1}{40000\\,n^2(D-1)^2}$ is absolutely separable—making explicit the existential margin beyond the Gurvits–Barnum (2002) purity ball; (ii) Antisymmetric flip perturbation neighborhood (T2–T3): for every $d\\ge 3$ and every Hermitian perturbation $E$ with $\\|E\\|_F\\le\\frac{d-1}{1600(d+1)^2}$, every $\\mathrm{APPT}$ maximizer of $\\operatorname{Re}\\operatorname{Tr}((\\Pi_A+E)\\rho)$ is absolutely separable and any upper bound on $\\operatorname{Re}\\langle a\\otimes b|\\Pi_A+E|a\\otimes b\\rangle$ over unit product vectors bounds $\\operatorname{Re}\\operatorname{Tr}((\\Pi_A+E)\\rho)$ for every $\\mathrm{APPT}$ state $\\rho$; (iii) Universal sharp rank-3 theory in all dimensions $N,M\\ge 3$ (T4–T8): every product-positive witness $W$ and effect $0\\preceq P\\preceq I$ with $\\operatorname{Tr} P\\le 3$ satisfy $\\operatorname{Re}\\operatorname{Tr}(W(I+P))\\ge 0$; consequently $(I+xP)/(NM+3x)$ is absolutely separable for every rank-3 orthogonal projector $P$ and $0\\le x\\le 1$ (exceeding Gurvits–Barnum purity at $x=1$ whenever $NM>9$), fails $\\mathrm{APPT}$ for every $x>1$, has a unique normalized contact witness $\\mathrm{localFlip}_3/3$ up to local unitaries, and admits an open spectral Frobenius neighborhood where $\\mathrm{APPT}\\Rightarrow\\mathrm{AS}$; and (iv) Non-uniform two-peak spectral families (T9–T10): a sufficient determinant criterion in all dimensions $3\\le d\\le M$ under $d\\le (u+l)/(u-l)$, together with the exact equivalence $\\mathrm{AS}\\iff\\mathrm{APPT}\\iff (p^2<r^2\\land 2pq+r(p^2+q^2+1)\\le r^3)$ on $\\mathbb{C}^3\\otimes\\mathbb{C}^3$ for $1\\le q\\le p$ with $p-q\\le 3/10$. All 360 proof modules (90,946 lines) compile with zero warnings, zero sorry, zero native_decide, and exclusively [propext, Classical.choice, Quot.sound], accompanied by 11 kernel-checked NonVacuity witnesses covering T1–T10. The general Open Quantum Problem 15 conjecture remains open.",
+"authors": [
+"Romain Kocupyr"
+],
+"categories": [
+"quant-ph",
+"math.FA",
+"math.OC"
+],
+"link": "https://hexagonmath.org/abs/2612.06001v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06001v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -10301,6 +11078,29 @@
 "announce": "new",
 "date": "2026-12-22",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.06003",
+"title": "Volumes of divisorial valuations and singularities of inseparable covers",
+"abstract": "Let $v=\\ord_E$ be a divisorial valuation centered at a smooth closed point. The elementary divisors of the pullback of differentials, measured in the logarithmic cotangent sheaf along the divisor of $v$, have exponents $c_1,\\ldots,c_n$ whose sum is the log discrepancy. We prove that $\\vol(v)\\ge 1/(c_1\\cdots c_n)$ in arbitrary characteristic. Equality holds for monomial valuations. We give two proofs, one by interpolation on spaces of jets and the other by inversion of adjunction on regular surfaces. In characteristic $p>0$ we apply the inequality to an isolated singularity of a purely inseparable cover $w^p=F$ of a smooth $n$-fold. If the cover is not klt, its Tjurina number is strictly greater than $(np/(p-1))^n$. It follows that every degree $p$ cover of $\\Gr(r,p)$ obtained by taking the $p$-th root of a smooth anticanonical divisor has canonical singularities for $2\\le r\\le p-2$. The critical points of the defining section may be degenerate.",
+"authors": [
+"Wanmin Yan",
+"Runhong Zong"
+],
+"categories": [
+"math.AG",
+"math.AC"
+],
+"link": "https://hexagonmath.org/abs/2612.06003v1",
+"pdf": "https://hexagonmath.org/pdf/2612.06003v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-22",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
