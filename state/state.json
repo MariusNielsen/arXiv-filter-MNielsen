@@ -6,6 +6,57 @@
   {
    "day": "2026-12-23",
    "paper": {
+    "abstract": "The Hohenberg-Mermin-Wagner (HMW) theorem forbids spontaneous breaking of continuous symmetries in one- and two-dimensional short-range systems at thermal equilibrium, yet active flocks, nonreciprocal spin mixtures, and driven-dissipative systems exhibit apparent long-range orientational or phase order in two dimensions. Because equilibrium proofs rely on the Boltzmann-Gibbs measure, no exact nonperturbative theorem has previously established the minimum thermodynamic dissipation required to sustain low-dimensional continuous long-range order. Here we prove a model-independent nonequilibrium Mermin-Wagner theorem directly from the stationary Fokker-Planck equation for finite-dimensional short-range and power-law stochastic O(n) (n >= 2) lattice spin systems and off-lattice active aligning particle fluids, without assuming detailed balance, reciprocity, or linear response. Combining the exact score-drift-current identity with Fourier Cramer-Rao susceptibility bounds, an exact O(n) Killing-field current-norm identity, and an elementary pointwise quadratic water-filling inequality, we establish five main results. First, for any fixed-M-layer two-dimensional short-range O(n) lattice sustaining spontaneous magnetization m in (0,1) under isotropic white noise D and uniform quadratic force stiffness C_F, the mean-subtracted orientational entropy production rate per spin sigma_fluct satisfies the exact closed-form exponential lower bound sigma_fluct >= [(n-1) C_F Lambda^4 / (2 pi M)] [exp(8 pi M C_F (1-m^2)/((n-1) D m^2)) - 1]^{-1} (asymptotically amplified by the square-lattice Watson constant 1024/pi^4 approx 10.5124 on Z^2 under nearest-neighbor dispersion), alongside an unconditional finite-cutoff algebraic lower bound in d=1 scaling as (D^3/C_F^2)[(1-m^2)/((n-1)m^2) + D/(pi M C_F Lambda)]^{-3}, power-law 1/r^nu bounds (including marginal nu=d+2 logarithmic cases), an unweighted orientational dissipation bound sigma_s for hard-core off-lattice fluids, and a density-weighted orientational dissipation bound sigma_{s, w_Lambda} for soft-core fluids, recovering the equilibrium HMW no-go continuously as dissipation vanishes. Second, on any fixed-multiplicity d <= 2 lattice with uniform quadratic stiffness and isotropic white noise D > 0, a uniform current-spectrum bound S_{v,alpha}(k) <= C_v |k|^2 forbids spontaneous order (limsup_{h->0+} limsup_{N->infty} |m_{N,h}| = 0) even at arbitrarily large dissipation. Third, on any single-layer (M=1) autonomous fixed O(2) lattice (and across any complete layer-resolved basis for M >= 1), the mode-resolved stabilization power obeys an exact zero-sum balance sum_k P(k) = 0, whereas in coupled off-lattice fluids its real-space counterpart equals the positional mutual-information flow rate I_dot_{r->theta}. Fourth, a constructive two-mode linear nonreciprocal Gaussian model attains our per-mode quadratic bound asymptotically within an exact factor of 4 as R = a chi / D -> 0+ (ratio (1-R)/4), while aligned two-layer upper-triangular NRXY dynamics enhance infrared Goldstone fluctuations. Fifth, we benchmark the three-spin nonreciprocal Fokker-Planck PDE (N_g = 31, relative equilibrium Gibbs density error 3.5e-14, cross-checked by a sixth-order 18^3 finite-difference sparse LU solver) and complement the proofs with double-precision GPU Langevin simulations across 1D/2D O(2) and O(3) lattices, conserved-torque versus conserved-noise dynamics, and field-pinned (h > 0) active repulsive flocks.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Dave Goel"
+    ],
+    "categories": [
+     "math-ph",
+     "math.PR"
+    ],
+    "date": "2026-12-23",
+    "link": "https://hexagonmath.org/abs/2612.06463v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.06463v1",
+    "pid": "hexagon:2612.06463",
+    "reasons": [
+     "abstract: current-spectr"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "2D Flocks and Spins Beat Mermin-Wagner (1966) Only Above an Exact Dissipation Floor",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-23",
+   "paper": {
+    "abstract": "Let $f:E\\to B\\mathrm{SO}(q)$ admit a homotopy section after completion at each prime. For simply connected fibers of finite type this already forces the connecting map $i:\\mathrm{SO}(q)\\to F$ to be null. Allowing arbitrary fibers, we prove a sharp connectivity threshold of eight in ranks seven and eight. For an $8$-connected fiber $F$, $i$ is null-homotopic exactly when it induces zero on $H_{11}(-;\\mathbb Z)$. At connectivity seven its restriction to $G_2$ can give a stable map of order three inducing zero on every stable homotopy group, already on the $11$-skeleton. For $q=2k+1$ or $2k+2$, $k\\ge2$, a $(4k-2)$-connected fiber suffices for detection in degree $4k-1$. In this range nullity is equivalent to the existence of a lift to $E$ of twice the homology class dual to $p_k$. In odd rank the test survives one degree lower with an additional cap product condition on the lift. We give examples at connectivity $4k-2$ in which all maps from double suspensions to $B\\mathrm{SO}(q)$ lift but the evaluation map from $\\Sigma\\mathrm{SO}(q)$ does not. For every odd prime $p$ dividing $k$ we construct a $(4k-2p+1)$-connected fiber whose connecting map gives a nonzero stable ghost of order $p$. It vanishes after smashing with the integral homology spectrum and its smash square is null before stabilization.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Nuutti Kuosa"
+    ],
+    "categories": [
+     "math.AT"
+    ],
+    "date": "2026-12-23",
+    "link": "https://hexagonmath.org/abs/2612.06462v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.06462v1",
+    "pid": "hexagon:2612.06462",
+    "reasons": [],
+    "source": "hexagon",
+    "tier": 4,
+    "title": "Detecting ordinary nullity of connecting maps out of special orthogonal groups",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-23",
+   "paper": {
     "abstract": "We define a version of synthetic spaces based on the restricted lower central series, whose special fibre is Lie algebraic in nature. We study the EHP sequence in this category of synthetic spaces, which specialises to Curtis' algebraic EHP sequence; the latter is effectively machine computable. This endows the EHP spectral sequence with a $C\\tau$-formalism. In a companion article with with Chris Vos, we use this to compute the orders of the $2$-primary unstable homotopy groups of odd spheres to stable stem $44$.",
     "ai_mode": "",
     "announce": "new",
@@ -10001,6 +10052,30 @@
     "watched": []
    },
    {
+    "abstract": "The Hohenberg-Mermin-Wagner (HMW) theorem forbids spontaneous breaking of continuous symmetries in one- and two-dimensional short-range systems at thermal equilibrium, yet active flocks, nonreciprocal spin mixtures, and driven-dissipative systems exhibit apparent long-range orientational or phase order in two dimensions. Because equilibrium proofs rely on the Boltzmann-Gibbs measure, no exact nonperturbative theorem has previously established the minimum thermodynamic dissipation required to sustain low-dimensional continuous long-range order. Here we prove a model-independent nonequilibrium Mermin-Wagner theorem directly from the stationary Fokker-Planck equation for finite-dimensional short-range and power-law stochastic O(n) (n >= 2) lattice spin systems and off-lattice active aligning particle fluids, without assuming detailed balance, reciprocity, or linear response. Combining the exact score-drift-current identity with Fourier Cramer-Rao susceptibility bounds, an exact O(n) Killing-field current-norm identity, and an elementary pointwise quadratic water-filling inequality, we establish five main results. First, for any fixed-M-layer two-dimensional short-range O(n) lattice sustaining spontaneous magnetization m in (0,1) under isotropic white noise D and uniform quadratic force stiffness C_F, the mean-subtracted orientational entropy production rate per spin sigma_fluct satisfies the exact closed-form exponential lower bound sigma_fluct >= [(n-1) C_F Lambda^4 / (2 pi M)] [exp(8 pi M C_F (1-m^2)/((n-1) D m^2)) - 1]^{-1} (asymptotically amplified by the square-lattice Watson constant 1024/pi^4 approx 10.5124 on Z^2 under nearest-neighbor dispersion), alongside an unconditional finite-cutoff algebraic lower bound in d=1 scaling as (D^3/C_F^2)[(1-m^2)/((n-1)m^2) + D/(pi M C_F Lambda)]^{-3}, power-law 1/r^nu bounds (including marginal nu=d+2 logarithmic cases), an unweighted orientational dissipation bound sigma_s for hard-core off-lattice fluids, and a density-weighted orientational dissipation bound sigma_{s, w_Lambda} for soft-core fluids, recovering the equilibrium HMW no-go continuously as dissipation vanishes. Second, on any fixed-multiplicity d <= 2 lattice with uniform quadratic stiffness and isotropic white noise D > 0, a uniform current-spectrum bound S_{v,alpha}(k) <= C_v |k|^2 forbids spontaneous order (limsup_{h->0+} limsup_{N->infty} |m_{N,h}| = 0) even at arbitrarily large dissipation. Third, on any single-layer (M=1) autonomous fixed O(2) lattice (and across any complete layer-resolved basis for M >= 1), the mode-resolved stabilization power obeys an exact zero-sum balance sum_k P(k) = 0, whereas in coupled off-lattice fluids its real-space counterpart equals the positional mutual-information flow rate I_dot_{r->theta}. Fourth, a constructive two-mode linear nonreciprocal Gaussian model attains our per-mode quadratic bound asymptotically within an exact factor of 4 as R = a chi / D -> 0+ (ratio (1-R)/4), while aligned two-layer upper-triangular NRXY dynamics enhance infrared Goldstone fluctuations. Fifth, we benchmark the three-spin nonreciprocal Fokker-Planck PDE (N_g = 31, relative equilibrium Gibbs density error 3.5e-14, cross-checked by a sixth-order 18^3 finite-difference sparse LU solver) and complement the proofs with double-precision GPU Langevin simulations across 1D/2D O(2) and O(3) lattices, conserved-torque versus conserved-noise dynamics, and field-pinned (h > 0) active repulsive flocks.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Dave Goel"
+    ],
+    "categories": [
+     "math-ph",
+     "math.PR"
+    ],
+    "date": "2026-12-23",
+    "link": "https://hexagonmath.org/abs/2612.06463v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.06463v1",
+    "pid": "hexagon:2612.06463",
+    "reasons": [
+     "abstract: current-spectr"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "2D Flocks and Spins Beat Mermin-Wagner (1966) Only Above an Exact Dissipation Floor",
+    "watched": []
+   },
+   {
     "abstract": "We study $\\pi$-finite Galois extensions in higher semiadditive categories of height $n$. Under orientability assumptions, we show that faithful extensions with $n$-truncated Galois groups are classified by a Galois pro-anima, and prove a higher Kummer theorem describing abelian extensions in terms of the Picard spectrum.\n  We show that the higher Galois anima of the $K(n)$-local sphere remains the classifying pro-anima $\\mathrm{B}\\mathbf{G}_n$ of the extended Morava stabilizer group. In $\\Pr$, we compute the Galois animae of several rational categories, obtaining $\\mathrm{B}^2 \\mathbb{Z}/2$ for both $\\mathrm{Vect}_{\\mathbb{C}}$ and $\\mathcal{D}(\\mathbb{C})^{\\mathrm{cn}}$, and $\\mathrm{B}^2\\widehat{\\mathbb{Z}}$ for $\\mathcal{D}(\\mathbb{C})$.",
     "ai_mode": "",
     "announce": "new",
@@ -10213,6 +10288,27 @@
     "source": "arxiv",
     "tier": 4,
     "title": "Coformality and the classification of rational homotopy types via loop space homology",
+    "watched": []
+   },
+   {
+    "abstract": "Let $f:E\\to B\\mathrm{SO}(q)$ admit a homotopy section after completion at each prime. For simply connected fibers of finite type this already forces the connecting map $i:\\mathrm{SO}(q)\\to F$ to be null. Allowing arbitrary fibers, we prove a sharp connectivity threshold of eight in ranks seven and eight. For an $8$-connected fiber $F$, $i$ is null-homotopic exactly when it induces zero on $H_{11}(-;\\mathbb Z)$. At connectivity seven its restriction to $G_2$ can give a stable map of order three inducing zero on every stable homotopy group, already on the $11$-skeleton. For $q=2k+1$ or $2k+2$, $k\\ge2$, a $(4k-2)$-connected fiber suffices for detection in degree $4k-1$. In this range nullity is equivalent to the existence of a lift to $E$ of twice the homology class dual to $p_k$. In odd rank the test survives one degree lower with an additional cap product condition on the lift. We give examples at connectivity $4k-2$ in which all maps from double suspensions to $B\\mathrm{SO}(q)$ lift but the evaluation map from $\\Sigma\\mathrm{SO}(q)$ does not. For every odd prime $p$ dividing $k$ we construct a $(4k-2p+1)$-connected fiber whose connecting map gives a nonzero stable ghost of order $p$. It vanishes after smashing with the integral homology spectrum and its smash square is null before stabilization.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Nuutti Kuosa"
+    ],
+    "categories": [
+     "math.AT"
+    ],
+    "date": "2026-12-23",
+    "link": "https://hexagonmath.org/abs/2612.06462v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.06462v1",
+    "pid": "hexagon:2612.06462",
+    "reasons": [],
+    "source": "hexagon",
+    "tier": 4,
+    "title": "Detecting ordinary nullity of connecting maps out of special orthogonal groups",
     "watched": []
    },
    {
@@ -20548,6 +20644,7 @@
   "hexagon:2612.06407": "2026-12-23",
   "hexagon:2612.06408": "2026-12-23",
   "hexagon:2612.06409": "2026-12-23",
+  "hexagon:2612.06410": "2026-12-23",
   "hexagon:2612.06411": "2026-12-23",
   "hexagon:2612.06412": "2026-12-23",
   "hexagon:2612.06413": "2026-12-23",
@@ -20582,6 +20679,23 @@
   "hexagon:2612.06443": "2026-12-23",
   "hexagon:2612.06444": "2026-12-23",
   "hexagon:2612.06445": "2026-12-23",
+  "hexagon:2612.06447": "2026-12-23",
+  "hexagon:2612.06448": "2026-12-23",
+  "hexagon:2612.06449": "2026-12-23",
+  "hexagon:2612.06450": "2026-12-23",
+  "hexagon:2612.06451": "2026-12-23",
+  "hexagon:2612.06452": "2026-12-23",
+  "hexagon:2612.06453": "2026-12-23",
+  "hexagon:2612.06454": "2026-12-23",
+  "hexagon:2612.06455": "2026-12-23",
+  "hexagon:2612.06456": "2026-12-23",
+  "hexagon:2612.06458": "2026-12-23",
+  "hexagon:2612.06459": "2026-12-23",
+  "hexagon:2612.06460": "2026-12-23",
+  "hexagon:2612.06461": "2026-12-23",
+  "hexagon:2612.06462": "2026-12-23",
+  "hexagon:2612.06463": "2026-12-23",
+  "hexagon:2612.06464": "2026-12-23",
   "math/0111031": "2026-10-27",
   "math/0301151": "2026-11-24",
   "math/0304105": "2026-11-24"
