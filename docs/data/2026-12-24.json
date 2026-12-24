@@ -1,6 +1,6 @@
 {
 "day": "2026-12-24",
-"updated": "2026-12-24T11:40:45+00:00",
+"updated": "2026-12-24T12:46:59+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -2072,6 +2072,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.07163",
+"title": "Density of Finite-Rank Norm-Attaining Operators on Arbitrary Closed Subspaces of $c_0(\\Gamma)$",
+"abstract": "We resolve Problem 3.13 of Kadets, L\\'opez, Mart\\'in, and Werner (2020) over $\\mathbb{R}$ for arbitrary index sets $\\Gamma$. For every closed real linear subspace $X$ of $c_0(\\Gamma, \\mathbb{R})$ (equivalently $C_0(\\Gamma, \\mathbb{R})$ for discrete $\\Gamma$) with the inherited supremum norm and every real normed space $Y$, every finite-rank bounded linear operator $T : X \\to Y$ is an operator-norm limit of norm-attaining finite-rank operators $S : X \\to Y$ with $\\operatorname{im}(S) \\subseteq \\operatorname{im}(T)$, requiring no separability, finite-codimension, proximinality, basis, or approximation-property hypotheses. For real Banach targets $Y$, density extends by closure to all approximable operators on $X$ (matching the compact-operator boundary of Mart\\'in, 2014) and holds in $\\mathcal{L}(X, \\ell_2^k)$ for all $k \\in \\mathbb{N}$. For $Y = \\ell_2^2$, norm-attaining operators are dense in $\\mathcal{L}(X, \\ell_2^2)$ without completeness of $X$. The two main theorems, two canonical Banach formulations, and two corollaries (6 compared specifications total) are proved in pure-kernel Lean 4 with zero external hypotheses. Complex scalars, equivalent renormings of $c_0$, and general Banach domains are not addressed. Companion page and archive: https://mathdiscoveries.org/results/finite-rank-c0-subspaces-norm-attaining. AI systems generated and checked this work. No human mathematician has yet refereed the proof.",
+"authors": [
+"Tyler B. Hughes"
+],
+"categories": [
+"math.FA"
+],
+"link": "https://hexagonmath.org/abs/2612.07163v1",
+"pdf": "https://hexagonmath.org/pdf/2612.07163v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-24",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.07145",
 "title": "Density of Riesz Wavelets",
 "abstract": "We answer Larson's question by proving that for every fixed real expansive matrix and every fixed full-rank translation lattice, the associated Riesz wavelets are dense in $L^2(\\mathbb{R}^d)$.",
@@ -2186,6 +2207,30 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.07154",
+"title": "Directional Maximal Operators in Higher Dimensions: A Counterexample and a Characterization",
+"abstract": "We disprove the Kroc–Pramanik characterization of directional maximal operators in every dimension $D\\ge3$, even when the recursive test includes all gaps at the limit point. For $D\\ge2$ and $\\Omega\\subset S^{D-1}$, we prove that the line and tube maximal operators are both bounded on $L^p(\\mathbb{R}^D)$ for every $1<p<\\infty$ if and only if $\\Omega$ admits no Kakeya-type sets. This is equivalent to restricted weak type $(p,p)$ for at least one of the two operators at some $1\\le p<\\infty$, and also to a uniform bound on the depth of full binary trees with leaves $\\omega_s\\in\\Omega$ for which a common linear form $h$, nonzero on all leaves, and linear forms $\\ell_v$ at the internal vertices satisfy $\\left|\\frac{\\ell_v(\\omega_s)}{h(\\omega_s)}-i\\right|\\le\\frac{1}{10} \\quad\\text{whenever }s\\text{ begins with }vi,\\quad i\\in\\{0,1\\}.$",
+"authors": [
+"Yibo Peng",
+"Haotian Tang",
+"Zhihao Zheng"
+],
+"categories": [
+"math.CA",
+"math.FA"
+],
+"link": "https://hexagonmath.org/abs/2612.07154v1",
+"pdf": "https://hexagonmath.org/pdf/2612.07154v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-24",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.07094",
 "title": "Directional rank and selective hole probabilities in a spherical Fermi gas",
 "abstract": "Can three empty readings in a Fermi gas distinguish analyzer settings that agree on every single and paired hole probability? We consider a zero-temperature ideal gas with a spherical Fermi sea of radius proportional to $R$ in dimension $d\\ge2$. Each of finitely many separated open spatial probes vetoes one fixed internal direction. We prove that the logarithmic cost of the joint void in excess of the single costs is of order $R^{d+1}$ precisely when a straight line meets probes whose directions are linearly dependent. If every line meets only independent directions, the excess is $O(R^d\\log R)$. For three analyzers with fixed pair-overlap magnitudes $1/2$, changing a cyclic phase leaves every lower-order void probability exactly unchanged at each $R$. When a line meets all three interiors, the triple log probabilities can nevertheless differ by order $R^{d+1}$. The positive bound uses order $R^d$ shared exterior Fourier modes whose relative mismatch is exponentially small. The converse follows by resolving the exterior into tangent half-spaces and controlling mass in a thin spherical collar.",
@@ -2265,6 +2310,27 @@
 "announce": "new",
 "date": "2026-12-24",
 "ai_mode": "",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.07158",
+"title": "Elementary proofs of the subadditivity of analytic capacity",
+"abstract": "In this article, we give proofs of the strong subadditivity of analytic capacity, i.e., of the inequality $\\gamma(E\\cup F)+\\gamma(E\\cap F)\\le\\gamma(E)+\\gamma(F)$ for all compact sets $E,F\\subset\\mathbb{C}$, that do not use compact Riemann surfaces or Fay's identities for theta functions. We first prove this inequality directly, by establishing a monotonicity theorem for a function attached to a bounded density with compact support. For domains bounded by finitely many circles, we then give three further proofs of the theorem that the rate at which $\\gamma$ increases when a small disk is added does not increase with the radii: through a pointwise upper bound for the density of the derivative of this rate, through the formula for the rate as a quotient of lattice sums, and through a formula expressing a quotient of two Fredholm determinants by lattice sums.",
+"authors": [
+"Amar Deep Sarkar"
+],
+"categories": [
+"math.CV"
+],
+"link": "https://hexagonmath.org/abs/2612.07158v1",
+"pdf": "https://hexagonmath.org/pdf/2612.07158v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-24",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -2847,6 +2913,51 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.07091v1",
 "pdf": "https://hexagonmath.org/pdf/2612.07091v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-24",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.07156",
+"title": "Four Results on Proof Degree and Additive Structure in Subset Sum",
+"abstract": "Subset Sum asks whether some of n given positive integers add up to a target T. When the answer is no, one can ask how hard that is to prove. This paper studies the smallest degree of a sum-of-squares refutation of the single equation sum_i w_i x_i = T over bits, and asks which features of the numbers determine it. It collects four results. (I) If all subsets of size j lie below the target and all subsets of size j+1 above it, the degree is exactly min{n+1, 2 min(j, n-1-j) + 4}; the maximum degree n+1 occurs precisely for such gaps at the central sizes. (II) The comparisons do not determine the degree: for a fixed list of fourteen integers, the targets 228233 and 228234 lie between the same two attainable sums, yet their degrees are six and eight; the same happens at every even budget 2q >= 6 and every length n >= 2q+8. (III) The order of the digits changes the degree: a clique-coloring contradiction packed into one equality has degree exactly 2k+4, and moving one digit to the lowest place gives degree at most eight, while both versions still need superpolynomially many nodes in a branching proof. (IV) The equalities do not determine the geometry: two lists of n odd integers can have the same coincidences among all sums with coefficients up to 2^(n^(1/4)), while one lies in a rank-two arithmetic progression of volume 2^(0.51n+o(n)) and the other needs volume 2^(n-o(n)). The main statements of all four parts are formalized in Lean 4; an appendix states exactly what has and has not been checked.",
+"authors": [
+"Dimche Kostadinov"
+],
+"categories": [
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.07156v1",
+"pdf": "https://hexagonmath.org/pdf/2612.07156v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-24",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.07160",
+"title": "Four Results on Sum-of-Squares Refutations of a Single Boolean Equality",
+"abstract": "Let $g(x)=\\sum_i w_i x_i-T$ be an affine function with no zero on the Boolean cube, as in an infeasible instance of Subset Sum. A sum-of-squares refutation is an identity $-1=\\sum_{i\\le r}p_i^2+gh$ on the cube. Its cost has two measures: the degree, and the number $r$ of squares. This paper collects four results that relate these costs to elementary data of the weights. I. A sufficient condition from the largest weights. If the $q$ largest weights sum to less than $T$, and $T$ is less than the total minus the $q-1$ largest, then no refutation of degree $2q$ exists. Nothing is assumed about the middle of the cube. II. An exact test at degree four. Add the imbalance $|W-2T|$ to the list of absolute weights and repeatedly replace the two largest entries by their difference while they exceed half the total. A refutation of degree at most four exists exactly when one positive entry remains. III. A necessary condition at every degree. If no refutation of degree $2q$ exists, each side of the hyperplane contains at least $\\sum_{j<q}\\binom{2q}{j}$ vertices of the cube, in every dimension, and this is sharp. IV. The number of squares. At degree two the minimum number of squares is determined exactly. At degree four every refutation with $r$ squares has $n\\le 6+205r$, and a family with distinct subset sums needs only $2(n-3)$ squares. So the number of squares can be forced to grow linearly while the degree stays four. The parts can be read independently. They are ordered from a sufficient condition, to an exact answer in the first open case, to a necessary condition, to a second measure of cost. The main statements of all four parts are formalized in Lean 4; an appendix states exactly what has and has not been checked.",
+"authors": [
+"Dimche Kostadinov"
+],
+"categories": [
+"cs.CC",
+"math.CO",
+"math.OC",
+"cs.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.07160v1",
+"pdf": "https://hexagonmath.org/pdf/2612.07160v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-24",
@@ -4564,6 +4675,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.07165",
+"title": "Problems of Caro on degree congruences and zero-sum Ramsey numbers",
+"abstract": "Let $\\Gamma$ be a finite abelian group of exponent $q\\ge2$. The zero-sum Ramsey number $R(G,\\Gamma)$ is the least $N$, if it exists, such that every $\\Gamma$-labelling of $E(K_N)$ yields a copy of $G$ whose edge labels sum to zero. Answering an open problem posed by Y. Caro for cyclic groups [\\emph{Discrete Math.} 1996], we prove that $R(G,\\Gamma)=n+O_{\\Gamma}(1)$ for every $n$-vertex graph $G$ with $q\\mid |E(G)|$. We determine the optimal additive constants for large $n$ and for large independence number. We also answer two questions on ordinary vertex degrees posed by Caro [\\emph{Ars Combin}. 1992]. For every $q\\ge3$ and $t\\ge1$, we construct a $q$-connected bipartite graph in which every subgraph with all degrees congruent to one modulo $q$ omits at least $t$ vertices. Given $q\\ge2$ and an integer $a$, every graph $G$ of order $n\\ge1$ has a subgraph $H$, possibly empty, with all degrees congruent to $a$ modulo $q$ and $|E(H)|\\ge |E(G)|-(8q-10)(n-1)$.",
+"authors": [
+"Guoqing Wang",
+"Xiangneng Zeng"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.07165v1",
+"pdf": "https://hexagonmath.org/pdf/2612.07165v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-24",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.06964",
 "title": "Projective Schemes and Correspondences as Quot Schemes on the Plane: Simple uniform Steiner bundles and flags of quotients",
 "abstract": "Every closed subscheme of projective space over a noetherian affine base is the full relative Quot scheme for a fixed Hilbert polynomial of a vector bundle on the projective plane. The bundle can be taken geometrically simple, uniform and slope semistable of slope $2/3$, with natural cohomology and a linear presentation. Every quotient in the scheme and every kernel is locally free. Given a closed correspondence between two projective schemes, we realize the schemes as two full Quot schemes of one such bundle. Its two-step flag Quot scheme is the given correspondence, with the prescribed projections. This holds simultaneously for the cover relations of any finite partially ordered set. In particular every projective scheme is a flag Quot scheme with both endpoint Quot schemes projective spaces. The proof encodes several subrepresentation functors by two endomorphisms. Reflection preserves all equality cases of a dimension inequality. Regularity and saturation recover them from arbitrary coherent quotients. Iteration gives infinitely many slopes. We also compute the induced polarizations and obtain determinantal realizations by nets of alternating forms.",
@@ -6154,6 +6287,27 @@
 "announce": "new",
 "date": "2026-12-24",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.07157",
+"title": "The rainbow Turán threshold for cliques and a sharp edge deficit",
+"abstract": "For properly edge-colored graphs with no rainbow $K_k$, we show that the threshold for the balanced Turán graph to be the unique underlying extremizer is $\\Theta(k^3/\\log k)$. Above a sufficiently large constant times this scale, requiring a $K_k$ costs exactly $\\lfloor n/r\\rfloor+\\lfloor(n+1)/r\\rfloor-9$ edges, where $r=k-1$. We classify the resulting extremizers and prove that each contains the same colored $K_{1,3,3,3}$ up to relabeling. The proof reduces to a sharp pair-covering bound for forbidden triples and quadruples. Our transversals avoid these sets, have exactly uniform marginals and preserve joint probabilities of bounded compatible choices to relative error $o(1)$.",
+"authors": [
+"Matthew Teschke"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.07157v1",
+"pdf": "https://hexagonmath.org/pdf/2612.07157v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-24",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
