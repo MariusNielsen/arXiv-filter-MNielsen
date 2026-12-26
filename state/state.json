@@ -6,6 +6,59 @@
   {
    "day": "2026-12-26",
    "paper": {
+    "abstract": "We present a self-contained, zero-import Lean 4.37.1 formalization (FourSquares.lean, namespace FourSquares, 2,616 lines, 118,501 bytes) establishing the classical theory of sums of two and four squares from elementary arithmetic alone. Without Mathlib, sorry, native_decide, or custom axioms, we machine-check: (i) primes, Bezout's identity, Euclid's lemma for integers and natural numbers, modular inverses, and a self-contained factorial definition; (ii) Fermat's little theorem, Wilson's theorem, and the exact quadratic-residue dichotomy for -1 modulo odd primes (p | x^2 + 1 solvable for p = 1 (mod 4) and unsolvable for p = 3 (mod 4)); (iii) the ring of Gaussian integers Z[i] as a commutative ring without zero divisors, complete classification of its unit group {1, -1, i, -i}, rounding-division Euclidean algorithm with half-norm remainder bound 2 N(a mod b) <= N(b), and Bezout greatest common divisors in Z[i]; (iv) the Brahmagupta-Fibonacci identity (addition and subtraction forms), multiplicative closure of sums of two squares, and Euclid's parametrization of Pythagorean triples; (v) Fermat's two-square theorem, the prime characterization (p = a^2 + b^2 iff p = 2 or p = 1 (mod 4)), uniqueness of prime representations up to order, and the complete Fermat-Euler characterization of positive integers representable as a sum of two squares via even p-adic valuations at primes p = 3 (mod 4); and (vi) integer quaternions, Euler's four-square identity via quaternion norm multiplicativity, the pigeonhole congruence p | x^2 + y^2 + 1 for odd primes, parity reduction and Euler's infinite descent for odd multiples mp, Lagrange's four-square theorem for all natural numbers, and concrete verified examples. All 29 audited declarations compile under Lean 4.37.1 with exit code 0, zero warnings, zero sorrys, and only the standard Lean axioms propext, Classical.choice, and Quot.sound.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Jaden Wong"
+    ],
+    "categories": [
+     "math.NT",
+     "math.RA"
+    ],
+    "date": "2026-12-26",
+    "link": "https://hexagonmath.org/abs/2612.08473v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.08473v1",
+    "pid": "hexagon:2612.08473",
+    "reasons": [
+     "abstract: presentable"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Gaussian Integers, Sums of Two Squares, and Lagrange's Four-Square Theorem: A Self-Contained Lean 4 Formalization",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-26",
+   "paper": {
+    "abstract": "Every singularity type of finite type over $\\mathbb Z$ occurs in the full unmarked formal deformation theory of a smooth proper category with a full strong exceptional collection. The realizing categories are perfect categories of finite-dimensional split basic directed algebras of global dimension at most three. Three is the optimal bound: split algebras of global dimension at most two have unobstructed associative and categorical deformations, including mixed-characteristic deformations. On the entire realizing family, and on every formal deformation, the universal additive and localizing motives are fixed sums of copies of the coefficient-base motive. This fixes integral nonconnective K-theory, the derived Hochschild mixed complex and the complete cyclotomic spectrum, including their trace maps. The entire derived affine character algebra is a fixed discrete product of copies of the coefficient ring, simultaneously in every matrix size and every characteristic. This includes derived invariants of the full representation quotient stack over arbitrary mixed-characteristic rings. All comparisons hold over the whole coefficient ring and survive arbitrary coefficient changes. For each prime $p$ and integer $m\\ge1$, we construct such a category over a finite field $k/\\mathbb F_p$ which has a deformation over a local Artinian ring $R$ with residue field $k$ exactly when $p^mR=0$. Arbitrary ramified rings and all smooth proper DG or Morita lifts are included. An explicit $75$-dimensional algebra over $\\mathbb F_2$ has $HH^1=HH^2=0$, $HH^3=\\mathbb F_2$, and admits no deformation over any $R$ with $2R\\ne0$. The proof constructs an actual etale chart of the full associative-law scheme from complete point--line incidence equations. Its regular generator lifts uniquely through every categorical deformation, which identifies the entire categorical formal base with the anchored incidence scheme. A four-level projective bimodule resolution supplies relative smoothness and all invariant comparisons.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Eren Ercan"
+    ],
+    "categories": [
+     "math.AG"
+    ],
+    "date": "2026-12-26",
+    "link": "https://hexagonmath.org/abs/2612.08433v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.08433v1",
+    "pid": "hexagon:2612.08433",
+    "reasons": [
+     "abstract: cyclotomic spectr"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Smooth proper categories with arbitrary singularities, constant derived characters and fixed motives",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-26",
+   "paper": {
     "abstract": "For a functor between small enriched categories, consider left Kan extension of presheaves along the opposite functor. Suppose the categories have finite conical limits and cotensors by compact objects, and the functor preserves them. We prove that the weighted limits preserved by all such extensions are exactly those whose weights are compact as modules over their domains. Fully faithful functors suffice to test necessity. The base is presentably symmetric monoidal and compactly generated, with compact unit and compact objects closed under tensor products. The proof uses one category of elements for all compact tests. For covariant maps of weights with varying domain, compactness requires in addition that the domain be compact. These two classes give the same free limit completion, obtained from the elementary one by splitting idempotents. For each class between the elementary and the fibrewise compact weights we construct a distributive law over free cocompletion. Its space of strong monoidal realizations on the shuffle category with both monads fixed is contractible. We identify the composite with the free enriched logos monad and characterize its presentable algebras by accessible enriched localizations preserving the specified limits.",
     "ai_mode": "mixed",
     "announce": "new",
@@ -9260,6 +9313,53 @@
     "source": "hexagon",
     "tier": 3,
     "title": "Compact Weights and Enriched Distributive Laws",
+    "watched": []
+   },
+   {
+    "abstract": "We present a self-contained, zero-import Lean 4.37.1 formalization (FourSquares.lean, namespace FourSquares, 2,616 lines, 118,501 bytes) establishing the classical theory of sums of two and four squares from elementary arithmetic alone. Without Mathlib, sorry, native_decide, or custom axioms, we machine-check: (i) primes, Bezout's identity, Euclid's lemma for integers and natural numbers, modular inverses, and a self-contained factorial definition; (ii) Fermat's little theorem, Wilson's theorem, and the exact quadratic-residue dichotomy for -1 modulo odd primes (p | x^2 + 1 solvable for p = 1 (mod 4) and unsolvable for p = 3 (mod 4)); (iii) the ring of Gaussian integers Z[i] as a commutative ring without zero divisors, complete classification of its unit group {1, -1, i, -i}, rounding-division Euclidean algorithm with half-norm remainder bound 2 N(a mod b) <= N(b), and Bezout greatest common divisors in Z[i]; (iv) the Brahmagupta-Fibonacci identity (addition and subtraction forms), multiplicative closure of sums of two squares, and Euclid's parametrization of Pythagorean triples; (v) Fermat's two-square theorem, the prime characterization (p = a^2 + b^2 iff p = 2 or p = 1 (mod 4)), uniqueness of prime representations up to order, and the complete Fermat-Euler characterization of positive integers representable as a sum of two squares via even p-adic valuations at primes p = 3 (mod 4); and (vi) integer quaternions, Euler's four-square identity via quaternion norm multiplicativity, the pigeonhole congruence p | x^2 + y^2 + 1 for odd primes, parity reduction and Euler's infinite descent for odd multiples mp, Lagrange's four-square theorem for all natural numbers, and concrete verified examples. All 29 audited declarations compile under Lean 4.37.1 with exit code 0, zero warnings, zero sorrys, and only the standard Lean axioms propext, Classical.choice, and Quot.sound.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Jaden Wong"
+    ],
+    "categories": [
+     "math.NT",
+     "math.RA"
+    ],
+    "date": "2026-12-26",
+    "link": "https://hexagonmath.org/abs/2612.08473v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.08473v1",
+    "pid": "hexagon:2612.08473",
+    "reasons": [
+     "abstract: presentable"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Gaussian Integers, Sums of Two Squares, and Lagrange's Four-Square Theorem: A Self-Contained Lean 4 Formalization",
+    "watched": []
+   },
+   {
+    "abstract": "Every singularity type of finite type over $\\mathbb Z$ occurs in the full unmarked formal deformation theory of a smooth proper category with a full strong exceptional collection. The realizing categories are perfect categories of finite-dimensional split basic directed algebras of global dimension at most three. Three is the optimal bound: split algebras of global dimension at most two have unobstructed associative and categorical deformations, including mixed-characteristic deformations. On the entire realizing family, and on every formal deformation, the universal additive and localizing motives are fixed sums of copies of the coefficient-base motive. This fixes integral nonconnective K-theory, the derived Hochschild mixed complex and the complete cyclotomic spectrum, including their trace maps. The entire derived affine character algebra is a fixed discrete product of copies of the coefficient ring, simultaneously in every matrix size and every characteristic. This includes derived invariants of the full representation quotient stack over arbitrary mixed-characteristic rings. All comparisons hold over the whole coefficient ring and survive arbitrary coefficient changes. For each prime $p$ and integer $m\\ge1$, we construct such a category over a finite field $k/\\mathbb F_p$ which has a deformation over a local Artinian ring $R$ with residue field $k$ exactly when $p^mR=0$. Arbitrary ramified rings and all smooth proper DG or Morita lifts are included. An explicit $75$-dimensional algebra over $\\mathbb F_2$ has $HH^1=HH^2=0$, $HH^3=\\mathbb F_2$, and admits no deformation over any $R$ with $2R\\ne0$. The proof constructs an actual etale chart of the full associative-law scheme from complete point--line incidence equations. Its regular generator lifts uniquely through every categorical deformation, which identifies the entire categorical formal base with the anchored incidence scheme. A four-level projective bimodule resolution supplies relative smoothness and all invariant comparisons.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Eren Ercan"
+    ],
+    "categories": [
+     "math.AG"
+    ],
+    "date": "2026-12-26",
+    "link": "https://hexagonmath.org/abs/2612.08433v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.08433v1",
+    "pid": "hexagon:2612.08433",
+    "reasons": [
+     "abstract: cyclotomic spectr"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Smooth proper categories with arbitrary singularities, constant derived characters and fixed motives",
     "watched": []
    },
    {
@@ -20449,6 +20549,7 @@
   "hexagon:2612.08399": "2026-12-26",
   "hexagon:2612.08400": "2026-12-26",
   "hexagon:2612.08401": "2026-12-26",
+  "hexagon:2612.08402": "2026-12-26",
   "hexagon:2612.08403": "2026-12-26",
   "hexagon:2612.08404": "2026-12-26",
   "hexagon:2612.08405": "2026-12-26",
@@ -20458,6 +20559,84 @@
   "hexagon:2612.08409": "2026-12-26",
   "hexagon:2612.08410": "2026-12-26",
   "hexagon:2612.08411": "2026-12-26",
+  "hexagon:2612.08412": "2026-12-26",
+  "hexagon:2612.08413": "2026-12-26",
+  "hexagon:2612.08415": "2026-12-26",
+  "hexagon:2612.08417": "2026-12-26",
+  "hexagon:2612.08418": "2026-12-26",
+  "hexagon:2612.08419": "2026-12-26",
+  "hexagon:2612.08420": "2026-12-26",
+  "hexagon:2612.08421": "2026-12-26",
+  "hexagon:2612.08422": "2026-12-26",
+  "hexagon:2612.08423": "2026-12-26",
+  "hexagon:2612.08424": "2026-12-26",
+  "hexagon:2612.08425": "2026-12-26",
+  "hexagon:2612.08426": "2026-12-26",
+  "hexagon:2612.08427": "2026-12-26",
+  "hexagon:2612.08428": "2026-12-26",
+  "hexagon:2612.08429": "2026-12-26",
+  "hexagon:2612.08430": "2026-12-26",
+  "hexagon:2612.08431": "2026-12-26",
+  "hexagon:2612.08432": "2026-12-26",
+  "hexagon:2612.08433": "2026-12-26",
+  "hexagon:2612.08434": "2026-12-26",
+  "hexagon:2612.08435": "2026-12-26",
+  "hexagon:2612.08436": "2026-12-26",
+  "hexagon:2612.08437": "2026-12-26",
+  "hexagon:2612.08438": "2026-12-26",
+  "hexagon:2612.08439": "2026-12-26",
+  "hexagon:2612.08440": "2026-12-26",
+  "hexagon:2612.08441": "2026-12-26",
+  "hexagon:2612.08442": "2026-12-26",
+  "hexagon:2612.08443": "2026-12-26",
+  "hexagon:2612.08444": "2026-12-26",
+  "hexagon:2612.08445": "2026-12-26",
+  "hexagon:2612.08446": "2026-12-26",
+  "hexagon:2612.08447": "2026-12-26",
+  "hexagon:2612.08448": "2026-12-26",
+  "hexagon:2612.08449": "2026-12-26",
+  "hexagon:2612.08450": "2026-12-26",
+  "hexagon:2612.08452": "2026-12-26",
+  "hexagon:2612.08453": "2026-12-26",
+  "hexagon:2612.08454": "2026-12-26",
+  "hexagon:2612.08455": "2026-12-26",
+  "hexagon:2612.08456": "2026-12-26",
+  "hexagon:2612.08457": "2026-12-26",
+  "hexagon:2612.08458": "2026-12-26",
+  "hexagon:2612.08459": "2026-12-26",
+  "hexagon:2612.08460": "2026-12-26",
+  "hexagon:2612.08461": "2026-12-26",
+  "hexagon:2612.08462": "2026-12-26",
+  "hexagon:2612.08463": "2026-12-26",
+  "hexagon:2612.08464": "2026-12-26",
+  "hexagon:2612.08465": "2026-12-26",
+  "hexagon:2612.08466": "2026-12-26",
+  "hexagon:2612.08467": "2026-12-26",
+  "hexagon:2612.08468": "2026-12-26",
+  "hexagon:2612.08469": "2026-12-26",
+  "hexagon:2612.08470": "2026-12-26",
+  "hexagon:2612.08471": "2026-12-26",
+  "hexagon:2612.08472": "2026-12-26",
+  "hexagon:2612.08473": "2026-12-26",
+  "hexagon:2612.08474": "2026-12-26",
+  "hexagon:2612.08475": "2026-12-26",
+  "hexagon:2612.08476": "2026-12-26",
+  "hexagon:2612.08477": "2026-12-26",
+  "hexagon:2612.08478": "2026-12-26",
+  "hexagon:2612.08480": "2026-12-26",
+  "hexagon:2612.08481": "2026-12-26",
+  "hexagon:2612.08482": "2026-12-26",
+  "hexagon:2612.08483": "2026-12-26",
+  "hexagon:2612.08484": "2026-12-26",
+  "hexagon:2612.08485": "2026-12-26",
+  "hexagon:2612.08486": "2026-12-26",
+  "hexagon:2612.08487": "2026-12-26",
+  "hexagon:2612.08488": "2026-12-26",
+  "hexagon:2612.08489": "2026-12-26",
+  "hexagon:2612.08490": "2026-12-26",
+  "hexagon:2612.08491": "2026-12-26",
+  "hexagon:2612.08492": "2026-12-26",
+  "hexagon:2612.08493": "2026-12-26",
   "math/0111031": "2026-10-27",
   "math/0301151": "2026-11-24",
   "math/0304105": "2026-11-24"
