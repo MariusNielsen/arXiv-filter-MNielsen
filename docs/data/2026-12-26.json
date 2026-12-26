@@ -1,6 +1,6 @@
 {
 "day": "2026-12-26",
-"updated": "2026-12-26T11:05:22+00:00",
+"updated": "2026-12-26T11:55:56+00:00",
 "categories": [
 "math.AT",
 "math.AG",
@@ -231,6 +231,29 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.08349",
+"title": "A sharp condition for ultra log-concavity of gamma-positive polynomials",
+"abstract": "A symmetric polynomial h(x) with center of symmetry n/2 is a linear combination of the polynomials x^k(1+x)^(n-2k), and the coefficients form its gamma vector. We show that if the gamma vector is ultra log-concave of order n and has no internal zeros, then so is the sequence of coefficients of h. Brändén, Ferroni, and Jochemko proved this under the stronger assumption that the gamma vector is ultra log-concave of order n/2, rounded down. The order n in the assumption cannot be replaced by n+1. We also show that a triangular array that comes from a continued fraction with decreasing coefficients is log-concave along its antidiagonals. The two results together give a proof without numerical estimates of a conjecture of Defant, Engen, and Miller on uniquely sorted permutations, which was first proved by Davis with interval arithmetic. The main results are formalized in Lean 4.",
+"authors": [
+"Yufeng Liu"
+],
+"categories": [
+"math.CO",
+"math.CA",
+"cs.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.08349v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08349v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.08320",
 "title": "A Tauberian Theorem for Taylor Series with Arbitrary Boundary Singular Sets",
 "abstract": "Let $f(z)=\\sum_{n\\ge0}a_nz^n$ be holomorphic in the unit disc. If the partial sums are bounded at each singular point on the unit circle, then $a_n\\to0$. The bound may depend on the point, and the singular set may have arbitrary linear measure. The series thus converges to $f$ uniformly on compact regular arcs, answering Problem 5.72 in Hayman–Lingham affirmatively. The proof uses Baire's theorem on the support of a right-limit distribution and weak boundary traces of its Cauchy transform.",
@@ -338,6 +361,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.08353",
+"title": "All meromorphic first integrals of the planar n-pendulum",
+"abstract": "For any positive lengths and masses, the energy generates the meromorphic first integrals of a planar pendulum with $n\\ge2$ rods in a nonzero uniform field, even if the integrals are allowed to depend meromorphically on time on an arbitrarily small disc. Without a field every meromorphic first integral is a meromorphic function of the energy and angular momentum. The corresponding assertions hold for entire and rational functions. In gravity every commuting meromorphic symplectic field is a multiple of the motion by a function of energy. We prove a rank test for analytic continuation that allows essential singularities of the integrals in the scaling parameter. For an odd number of rods the decisive term is the pair of second harmonics in the variation of a single pendulum.",
+"authors": [
+"Eren Ercan"
+],
+"categories": [
+"math.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.08353v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08353v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.08281",
 "title": "An Improved PTAS for Maximum-Weight Independent Set of Rectangles",
 "abstract": "We improve the dependence on the accuracy parameter in S\\'andor Kisfaludi-Bak's deterministic PTAS for maximum-weight independent set of axis-parallel rectangles. For $k=\\lceil 1/\\varepsilon\\rceil$, the exponent of $n$ decreases from $2^{O(k\\log k)}$ to $2^{O(k)}$. We retain Kisfaludi-Bak's dissection framework, weighted reduction and dynamic program. We change how the orders on disjoint segments are constructed and transferred. We synchronize the choices of joins across $m$ versions and stagger the cuts of a returning path. A walk of $d$ links permitted in $r$ versions satisfies $d+1\\le 2^{m-r}$. We show how to preserve this bound when the geometry changes at the next scale. The resulting segment dissection has boundary complexity $2^{O(k)}$. A Lean formalization extending Kisfaludi-Bak's development proves the approximation and binary running time bounds for rational input, including the unit-weight case.",
@@ -354,6 +398,28 @@
 "announce": "new",
 "date": "2026-12-26",
 "ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.08352",
+"title": "Andante: Prime-window criteria for the Riemann hypothesis and its Dirichlet extensions",
+"abstract": "We prove unconditional equivalences between Dirichlet GRH and bounds on weighted prime windows. At modulus one the identity-class criterion is equivalent to the Riemann hypothesis. For the complementary classes two adjacent filtered outputs recover the largest visible radius above one, even at a tie. A computer-assisted calculation gives an upper bound at every order divisible by four for the factorial stages $5!$ through $12!$. We also prove a bound on a growing range of orders as the stage increases. To deduce Dirichlet GRH it suffices to find, at arbitrarily large fixed stages, arbitrarily late blocks of any prescribed length on which $F_{4m}<m+1$. That arithmetic step remains open here.",
+"authors": [
+"Karl Spencer-Buff",
+"Michael Körner"
+],
+"categories": [
+"math.NT"
+],
+"link": "https://hexagonmath.org/abs/2612.08352v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08352v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "mixed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -446,6 +512,72 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.08342",
+"title": "Beyond the Halo Conjecture: Approximate Differentiation of Denjoy--Khinchin Integrals",
+"abstract": "We study signed Denjoy--Khinchin averages with the exceptional proportion of placements taken separately for each shape. On the line, almost-everywhere recovery for all primitives is equivalent to bounded component counts after cancellation. At a prescribed point of approximate differentiation the occupied fractions of the hulls must also be bounded below. We extend these criteria to signed box integrals and obtain tests for weights with finite mixed derivative measures. Coordinate cuts characterize the rectangular partitions that preserve both box criteria. For product grids we give a sharp comparison in terms of neighboring lengths. We then ask which weights are projections of sets with controlled mixed variation and uniform recovery at ordinary derivatives. Finite linear programs converge to the optimal cost at each variation budget. One extra coordinate attains every finite optimum. A nine-cell weight of variation four requires a minimum variation of five in any indicator lift.",
+"authors": [
+"Fengyou Sun"
+],
+"categories": [
+"math.CA",
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.08342v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08342v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.08345",
+"title": "Beyond the Halo Conjecture: Convex Bases and Solyanik Estimates",
+"abstract": "For the uncentered maximal operator associated with all translates and positive dilates of a family of bounded open convex sets in $\\R^d$, a finite Tauberian constant at one level implies boundedness on every $L^p$ above one. We give a geometric characterization by successive restrictions on ratios of widths. The same decomposition gives a polynomial bound in $(p-1)^{-1}$, a submultiplicative estimate for the halo function and power decay of the Tauberian excess at one. We construct a common shear for several blocks of coordinates. In the estimate near one, comparison with the product of the block marginals gives a multiplier vanishing on each block axis. We quantify the relative error in the excess for inner, outer and fractional grid approximations. For products of $C^{1,1}$ convex bodies we obtain the sharp exponent even when the scales are coupled. We also bound the covering numbers of the admissible directions and compute the limiting slope of the excess for nonatomic measures. Other applications concern exact testing coefficients and cubes with a doubling measure.",
+"authors": [
+"Fengyou Sun"
+],
+"categories": [
+"math.CA",
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.08345v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08345v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.08350",
+"title": "Beyond the Halo Conjecture: Finite Tests and Sharp Differentiation Classes",
+"abstract": "We characterize native differentiation by invariant Busemann--Feller density bases using two tests on finite lists of arbitrary length. Fractional cell weights recover both the indicator and native costs of each list. For general weights we determine all limits of finite-list costs. For outer approximation the extra constraints come from persistent intersections. For centered Euclidean balls, intersections describe the admissible centers of successful averages of atomic inputs. We bound the weak $(1,1)$ constant for $N$ atoms by $CN^{2/d}$. A dimension-free estimate for all inputs is equivalent to a uniform bound on tests with at most $16(16d^3)^d$ atoms in dimension $d$. For an exponential halo example the largest rearrangement-invariant differentiation class on the unit cube is the exponential heart, the class of inputs with all exponential moments finite. For $1<p<\\infty$ we realize power halos $t^p$ in dimensions $d\\ge2$ by domains with analytic boundaries and exact rearrangement-invariant differentiation class $L^{p,1}$. Each construction gives a single input with unbounded averages at every sufficiently small prescribed diameter. A separate construction in every dimension gives halo of order $t(1+\\log t)$ and a compactly supported $L\\log L$ function with infinite upper derivative throughout the closed unit cube. Under translation invariance we characterize possible critical indicator levels at each diameter and distinguish convergence in probability over anchors from convergence in mean.",
+"authors": [
+"Fengyou Sun"
+],
+"categories": [
+"math.CA",
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.08350v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08350v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.08230",
 "title": "Boundary jets of the anisotropic square-lattice Ising susceptibility",
 "abstract": "We determine the domains of holomorphy of the high- and low-temperature susceptibilities of the zero-field square-lattice Ising model in two complex couplings. Neither physical germ admits holomorphic continuation across a finite point of its boundary. On every temperature line $K_y=\\lambda K_x$, $\\lambda>0$, both susceptibilities have a natural boundary and are differentially transcendental. For equal couplings the boundary is $|s|=1$ in the variable $s=\\sinh(2K)$. The boundary derivatives distinguish two mechanisms. At isotropy the tail starting at particle number $n\\ge2$ has continuous derivatives on regular arcs through every order $j$ with $2j<n^2-3$. At the highest such order its modulus of continuity is $O(h^{1/2})$ for even $n$ and $O(h\\log(e/h))$ for odd $n$. First resonances indexed by primes attain these orders. At selected negative noncollinear edges, every odd-particle term extends across the boundary individually. In the normalized edge coordinate the one-sided Taylor coefficients of their sum satisfy $\\limsup_{j\\to\\infty}(\\log j/j)|a_j|^{1/j}=4/(e\\pi^2)$.",
@@ -457,6 +589,27 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.08230v1",
 "pdf": "https://hexagonmath.org/pdf/2612.08230v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.08341",
+"title": "Boundary transmission for the hard-wall Gaussian free field",
+"abstract": "We study the fluctuations of the nearest-neighbor lattice Gaussian free field in dimension at least three, conditioned to stay above a hard wall on a growing region. In the deep-wall regime the boundary fluctuation scale is the diameter divided by the wall-depth parameter. Below this scale the limiting field is free. At the transition scale it has an explicit one-sided potential and a frequency-dependent reflection coefficient. Above it the interior and exterior Gaussian fields are independent in the limit. For a zero wall the transition occurs at windows of order $N/(4\\log N)$. The proof reduces the covariance to a Schrödinger resolvent by differentiating the contact density under a weak source.",
+"authors": [
+"requirebuzz"
+],
+"categories": [
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.08341v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08341v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-26",
@@ -793,6 +946,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.08347",
+"title": "Empirical transport at and above the critical exponent",
+"abstract": "We give critical and supercritical limit laws for both empirical-to-population and two-sample optimal transport from an arbitrary compactly supported probability measure on Euclidean space. At the critical exponent $2p=d>2$, the rescaled cost is the sum of a deterministic local matching term, depending on the absolutely continuous part of the law, and a Gaussian supremum determined by the geometry of its support. Above the critical exponent only the second term remains. A multiscale estimate using the gap between two dual potentials removes the critical logarithm uniformly over compactly supported laws. We also give sharp uniform rates at the critical exponent under a moment bound.",
+"authors": [
+"requirebuzz"
+],
+"categories": [
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.08347v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08347v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.08297",
 "title": "Entropy derivatives alternate for every mixture of two Gaussians: On the line for all parameters, about a common centre exactly up to dimension four",
 "abstract": "Let $h(t)$ be the entropy of $X+\\sqrt t\\,Z$, where $Z$ is an independent standard Gaussian. The signs of $h',h'',h''',\\dots$ were conjectured to alternate for every $X$, and this is known to be false. We prove that they alternate for every mixture of two Gaussians on the line, for all weights, means and variances. The Fisher information of such a mixture along the heat flow is the Laplace transform of a positive function, for which we give a formula. Two components and dimension four are the limits of this behaviour. In $\\mathbb{R}^d$ let two Gaussians with covariances $v_1I$ and $v_2I$ have the same centre. Then the signs alternate for all weights and variances if and only if $d\\le4$. For $d\\ge5$ they fail to alternate as soon as the weight $p$ of the wider Gaussian satisfies \\[ \\frac p{1-p}>\\Bigl(\\cos\\frac{2\\pi}d\\Bigr)^{-d/2}, \\] and for every fixed $p$ they fail to alternate in all sufficiently high dimensions. On the line, a third Gaussian of arbitrarily small weight can destroy the alternation.",
@@ -869,6 +1043,29 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.08325v1",
 "pdf": "https://hexagonmath.org/pdf/2612.08325v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.08355",
+"title": "Every Time-Preserving Conjugacy Between Smooth Contact Anosov Flows Is Smooth",
+"abstract": "Every time-preserving topological conjugacy of smooth Anosov Reeb flows on closed manifolds is a smooth diffeomorphism preserving the contact forms. No pinching or regularity of the Anosov splitting beyond that supplied by hyperbolicity is required. At each periodic orbit we extract a stationary value from the temporal function of stable and unstable plaques. Successive symplectic changes of coordinates recover the two axis maps even when the return map has resonances or Jordan blocks. Interpolation on plaques centered on a single periodic orbit gives derivative bounds independent of the orbit. As a consequence, the marked length spectrum of a closed negatively curved Riemannian manifold determines its Liouville current and its Riemannian volume.",
+"authors": [
+"Dave Goel"
+],
+"categories": [
+"math.DS",
+"math.DG",
+"math.SG"
+],
+"link": "https://hexagonmath.org/abs/2612.08355v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08355v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-26",
@@ -1049,6 +1246,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.08356",
+"title": "Gram flows of linkages, two sharp dimension thresholds and entropy",
+"abstract": "One matrix flow describes a pendulum in every ambient dimension. For a connected pinned linkage admitting a full rank state, the deficit $D$ of the log Gram determinant is conserved. With $N$ moving joints in dimension $k$, the motion concentrates about the maximizing rotation uniformly in time if and only if $N^2/k\\to0$. Throughout this regime $kD$ has a chi-square approximation in total variation, uniformly over graphs, lengths, masses, fields and admissible energies. As $N$ grows, the normalized matrix fluctuation approaches a standard Gaussian in total variation precisely when $N^3/k\\to0$. We determine the distance throughout the critical window for every such graph. We give the large deviation rate, a gamma bound for affine sections of the positive cone and the sharp worst acceptance probability for independent sampling on trees. For a fixed pendulum the topological entropy stabilizes in finite dimension, while metric entropy tends to zero at a rate determined by the invariant levels. The Morse index grows affinely under isometric inclusions.",
+"authors": [
+"Eren Ercan"
+],
+"categories": [
+"math.DS"
+],
+"link": "https://hexagonmath.org/abs/2612.08356v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08356v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.08252",
 "title": "Graph Puzzles IV.6-preview: Unbounded regular colouring defect at colouring defect six",
 "abstract": "Karabáš, Máčajová, Nedela and Škoviera asked whether the colouring defect and the regular colouring defect can be arbitrarily far apart on cyclically $4$-edge-connected snarks of girth at least $5$. We show that they can. The colouring defect of a cubic graph is the least number of edges left uncovered by three perfect matchings, and the regular colouring defect is the least such number when no edge may lie in all three matchings. For every positive integer $k$, and for $c=4$ as well as for $c=5$, we construct a snark of girth $5$, cyclic edge-connectivity $c$ and oddness $2$ whose colouring defect is $6$ and whose regular colouring defect is at least $k+6$. By a theorem of Steffen the two invariants agree on every simple triangle-free bridgeless cubic graph of colouring defect at most $5$, so $6$ is the least colouring defect at which they can differ on such snarks. Each of our snarks is assembled from two pentagons and four copies of a multipole taken from a snark of large girth. Three suitable perfect matchings leave only six edges uncovered, all of them in the pentagons. Three perfect matchings without a common edge leave uncovered every second edge of some even circuit, and all even circuits of our snarks are long. Our snarks are neither critical nor hypohamiltonian, and they are not permutation snarks. In those classes the two defects are conjectured to agree for cyclically $4$-edge-connected snarks of girth at least $5$.",
@@ -1102,6 +1320,29 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.08306v1",
 "pdf": "https://hexagonmath.org/pdf/2612.08306v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.08358",
+"title": "Hardness of Approximating Optimal Revenue from One Additive Buyer",
+"abstract": "Maximizing expected revenue from one additive buyer admits an efficient polynomial-time approximation scheme (EPTAS) for independent item values given by finite lists [LSX26]. We show that it admits no fully polynomial-time approximation scheme (FPTAS) unless \\(\\mathrm{NP}\\subseteq\\mathrm{BPP}\\). This answers a question of Daskalakis, Deckelbaum, and Tzamos [DDT14]. The result holds even for two values per item. The seller may offer lotteries and need only sample the delivery and payment on each report. We encode a graph in the item distributions. If the graph contains a clique of a given size, preventing the buyer from hiding several high values at once costs the seller revenue on many reports. We can detect the loss by observing only which items the seller delivers. The lower bound survives inverse-polynomial errors in incentives. For any fixed number of values per item we give a scheme whose cost of accuracy is a single exponential in a power of the reciprocal loss. Under a stronger randomized time assumption, some positive power is necessary at infinitely many precisions.",
+"authors": [
+"Tingyi Lin",
+"Yichen Shi",
+"Hongrui Xie"
+],
+"categories": [
+"cs.GT"
+],
+"link": "https://hexagonmath.org/abs/2612.08358v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08358v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-26",
@@ -1289,6 +1530,33 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.08343",
+"title": "Linear-Size Circuits for Directional Affine Dispersers",
+"abstract": "A Boolean function $f\\colon\\mathbb{F}_2^n\\to\\mathbb{F}_2$ is a $k$-affine disperser if it is nonconstant on every $k$-dimensional affine subspace of $\\mathbb{F}_2^n$. Affine dispersers for sublinear dimension $k=o(n)$ are the standard target functions behind the best known explicit lower bounds for general Boolean circuits over the full binary basis $B_2$, culminating in the recent $4n-O(\\log n)$ lower bound of Mishra and Santhanam (2026), who asked whether such dispersers can themselves be computed by linear-size $B_2$-circuits. We answer this question affirmatively by giving a probabilistic construction of linear-size circuits whose directional derivatives are all affine dispersers for polynomial sublinear dimension. Specifically, for every fixed $0<\\alpha<1$, setting $k=\\lceil n^\\alpha\\rceil$, for all sufficiently large $n$ there exists a Boolean function $f\\colon\\mathbb{F}_2^n\\to\\mathbb{F}_2$ with circuit size $C_{B_2}(f)=O(n/\\alpha)$ (with an absolute constant in the $O$-notation, and depth $O(\\log n)$ for fixed $\\alpha$) such that every nonzero directional derivative $D_h f(x)=f(x)\\oplus f(x+h)$ ($h\\in\\mathbb{F}_2^n\\setminus\\{0\\}$) is a $k$-affine disperser. In particular, $f$ itself is a $k$-affine disperser; taking $\\alpha=1/2$ gives an $O(n)$-size circuit whose directional derivatives are all $\\lceil\\sqrt{n}\\rceil$-affine dispersers.",
+"authors": [
+"Grigorii Braulov",
+"Nikolai Chukhin",
+"Alexander S. Kulikov",
+"Maksim Levitskii",
+"Georgii Levtsov",
+"Ivan Mihajlin",
+"Alexander V. Smal"
+],
+"categories": [
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.08343v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08343v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.08286",
 "title": "Local smoothing for half-waves on closed Riemannian manifolds in dimensions at least six",
 "abstract": "We give an argument for the local smoothing estimate for the half-wave on a smooth closed Riemannian manifold of even dimension $n\\ge6$ for $2+8/(3n-2)\\le p<\\infty$, with an arbitrarily small positive Sobolev loss. This is the even-dimensional range in the compact manifold conjecture of Beltran, Hickman and Sogge \\cite{BHS}. We use an estimate for packets meeting two distant balls to control the energy at intermediate radii. At a change of radius near a submanifold we estimate the largest translated piece and the sum of the energies for the same choice of translations. Together with the odd-dimensional theorem of Gan, He, Li and Wu \\cite{GHLW}, the argument covers dimensions at least six.",
@@ -1419,6 +1687,27 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.08357",
+"title": "One root neighbour suffices for powers of balanced trees",
+"abstract": "Take several copies of a tree and identify corresponding vertices of a fixed independent set of roots. Liu and Dai proved the upper bound conjectured by Bukh and Conlon for balanced trees in which every non-root has at least two root neighbours. We prove that one suffices. For density $\\rho$ the upper bound is $O(n^{2-1/\\rho})$ for each fixed number of copies. The argument also determines the extremal exponent for sufficiently large powers of unbalanced trees under the same local hypothesis. We sample the tree by a random walk and bound how much the root images in a branch reveal about the walk just outside it. At a vertex with several branches, we compare two walks that give the same observations.",
+"authors": [
+"Bernardo Quintero"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.08357v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08357v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.08241",
 "title": "One Spin-1/2 per Site Suffices for a Gapped SU(2)-Invariant Spin Liquid on the Square Lattice",
 "abstract": "We construct a finite-range, frustration-free Hamiltonian on the square lattice with a single spin 1/2 at each site. It is invariant under unit translations, spin rotations and time reversal. On every sufficiently large torus of even area it has four exactly locally indistinguishable ground states and a uniform spectral gap. After adjoining product spins on these tori, we give a uniformly gapped local path to the toric code, allowing symmetry breaking along the path. On the plane the unique frustration-free state is pure, symmetric and gapped. The construction superposes tilings of each row by intervals of two consecutive lengths. Locally readable singlet markers allow all tilings to share a single reference system of odd vertex charges. Compressing its Hamiltonian gives a gap bound on the whole microscopic Hilbert space. The interactions involve many spins.",
@@ -1435,6 +1724,27 @@
 "announce": "new",
 "date": "2026-12-26",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.08340",
+"title": "Reconstructing purely infinite simple C*-algebras from abstract automorphism groups",
+"abstract": "An abstract automorphism group determines its separable unital purely infinite simple $C^*$-algebra up to isomorphism or anti-isomorphism. The same is true of either of the projective unitary groups, with or without restriction to the identity component. We extract unquotiented unitary groups of corners from derived centralizers of elements of order three. The extraction is algebraic and needs no nuclearity, UCT, or $K_1$ hypothesis. Every abstract isomorphism of the automorphism groups in the separable case is automatically a homeomorphism for the point-norm topology.",
+"authors": [
+"requirebuzz"
+],
+"categories": [
+"math.OA"
+],
+"link": "https://hexagonmath.org/abs/2612.08340v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08340v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1502,6 +1812,27 @@
 "announce": "new",
 "date": "2026-12-26",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.08346",
+"title": "Sharp Combinatorial Barriers and Streaming Lower Bounds for Counting 3-Decreasing Subsequences: A Machine-Verified Study in Lean 4",
+"abstract": "We investigate the combinatorial and streaming complexity of counting length-k strictly decreasing subsequences (dec_k) in a data stream, focusing on the gap between inversions (k = 2) and length-3 decreasing subsequences (k = 3, denoted K_3). All headline results are formally verified in zero-dependency Lean 4 (v4.23.0, 5,041 lines across 7 modules, 50 audited declarations, standard axioms only, https://github.com/AshishBora/monotonic-subsequences-lean, commit 3f14c55). First, we prove a sharp bidirectional Theta(n^2) separation between K_3(sigma) and Kendall-Tau / Spearman's footrule distance to the set A_321 of 321-avoiding permutations: unconditionally for all sigma in S_n and tau in A_321, K_3(sigma) <= (n - 2) K(sigma, tau) <= (n - 2) F(sigma, tau) (exact for every n >= 3 via rho_{n-2}), whereas in the reverse direction sigma_m in S_{2m+3} has K_3(sigma_m) = 1 while every tau in A_321 satisfies F(sigma_m, tau) >= m + 2 and 2 K(sigma_m, tau) >= m + 2. Second, using a B x L geometrically weighted block stream built from 321-avoiding half-shift gadgets, we prove unconditionally that any deterministic one-pass streaming algorithm achieving a (1 + 1/(2B))-approximation to dec_3 requires at least B * L = Omega(eps^{-1} log(eps n)) bits of space, and give an unconditional one-way reduction from AugIndex_{BL} yielding Omega(eps^{-1} log(eps n)) randomized space conditioned on the standard one-way AugIndex lower bound. We also formalize the full underlying streaming theory (exact Omega(n) lower bounds for all k >= 2 via exact binomial inversion, Diaconis-Graham from scratch, the sliding-window (1-eps)-approximation bound, and the O(k log n)-space Zero-or-Not DP), explicitly distinguishing unconditionally verified theorems from conditional bridge corollaries.",
+"authors": [
+"Ashish Bora"
+],
+"categories": [
+"math.CO"
+],
+"link": "https://hexagonmath.org/abs/2612.08346v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08346v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -1703,6 +2034,28 @@
 "watched_authors": []
 },
 {
+"pid": "hexagon:2612.08359",
+"title": "Stability in the Sharp Lech Inequality and Exact Recursions for Maximal Multiplicity",
+"abstract": "In a regular local ring of dimension $n\\ge2$, the excess colength in the sharp Lech inequality bounds the order defect and controls the Hilbert function above the order of an ideal. For integrally closed ideals in a complex power series ring it also bounds the dimension of a family of distinct ideals, without an additive term. The best dimension constant in the plane is $2+\\sqrt2$. Write $\\mathcal E_n(B)$ for the largest multiplicity at colength at most $B$ and $A_d=\\binom{d+n-1}{n}$. For all sufficiently large $d$ we prove that $\\mathcal E_n(A_d+T)=d^n+\\mathcal E_n(T)$ throughout $0\\le T<A_{d+1}-A_d$ in dimensions two and three, and for $T^{(n-1)^2/n^2}\\le\\epsilon_n d$ within this interval in higher dimensions. In every dimension we determine the oscillating third term throughout the interval. For polynomial systems with sufficiently many equations, the recursion takes the form of a maximum over lists of local costs on the exceptional divisor.",
+"authors": [
+"Yangcheng Li"
+],
+"categories": [
+"math.AC",
+"math.AG"
+],
+"link": "https://hexagonmath.org/abs/2612.08359v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08359v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
 "pid": "hexagon:2612.08278",
 "title": "Strong Approximation for Markoff-Type Cubic Surfaces",
 "abstract": "We characterize the Markoff-type cubic surfaces over Q for which the three Vieta involutions act transitively modulo every sufficiently large prime after removal of the reductions of finite orbits. Outside the Cayley case, this holds exactly when none of the six coordinate sections at ±2 on the normalized surface is a double line. For non-Cayley surfaces over sufficiently large prime fields we determine the number of large orbits, including on quadratic twists. Together these orbits miss fewer than 2^33 points, uniformly in the coefficients.",
@@ -1717,6 +2070,28 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.08278v1",
 "pdf": "https://hexagonmath.org/pdf/2612.08278v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.08351",
+"title": "Strong shift equivalence is decidable and an SSE-based zero-knowledge identification",
+"abstract": "We prove that strong shift equivalence (SSE) over the nonnegative integers for square matrices of arbitrary finite orders is decidable. For a mixing system, a finite relative class tests whether a given ordered stationary isomorphism comes from a positive word. We prove sufficiency by matching short periodic orbits and replacing a real path of presentations by integral operations with exact endpoints. For general systems we join component actions and select them simultaneously by a lattice calculation. We give a polynomial-space decision procedure and count the strong classes in a shift equivalence class. A second question asks a prover to demonstrate knowledge of a bounded word between two public matrices. We specify a distribution on positive endpoint pairs and give a sequential zero-knowledge identification protocol. Its security against active learning is conditional on the difficulty of finding any admissible word for that distribution. The decision theorem supplies no such hardness assertion.",
+"authors": [
+"Ruijun Wang"
+],
+"categories": [
+"math.DS",
+"math.LO"
+],
+"link": "https://hexagonmath.org/abs/2612.08351v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08351v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-26",
@@ -1851,6 +2226,51 @@
 "announce": "new",
 "date": "2026-12-26",
 "ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.08360",
+"title": "The Communication Cost of Beating Bundling in Universally Truthful Combinatorial Auctions",
+"abstract": "With \\(n\\) bidders, selling all items to the highest bidder at the second-highest bid guarantees a fraction \\(1/n\\) of optimal welfare, the largest possible sum of bidders' values. Can a universally truthful auction do better by splitting the items? Such an auction draws a deterministic auction independently of the bids. In every draw, each bidder maximizes her value less her payment by reporting truthfully. Can these auctions guarantee a constant fraction with polynomial communication, however many bidders there are? Ron et al. (2024) call this a major open problem for subadditive valuations, under which two sets of items together are never worth more than the sum of their separate values. No universally truthful auction with polynomial communication guarantees a positive constant fraction for all numbers of bidders. For every fixed number of bidders, any fixed improvement over the bundling guarantee in expected welfare on every input requires exponentially many bits in the number of items. When the number of bidders can vary, the worst-case ratio of optimal to expected welfare grows at least as fast as the triple logarithm of the number of items. These lower bounds hold even for XOS valuations, which assign each bundle the maximum of finitely many sums of nonnegative item values. Integer values bounded by the cube of the number of items suffice. Already for three bidders this rules out a half guarantee on the larger domain of subadditive valuations, answering Dobzinski's question (2026). For each fixed number of bidders we construct one distribution for all deterministic truthful auctions within the communication budget. We vary the value of one item while keeping the bidder's options fixed. Comparing how often she gets that item lets us bound the expected weight she obtains from her own supply by the expected weight she takes from a common pool, up to a small error. The pool can be allocated only once.",
+"authors": [
+"Tingyi Lin",
+"Yichen Shi",
+"Hongrui Xie"
+],
+"categories": [
+"cs.GT",
+"cs.CC"
+],
+"link": "https://hexagonmath.org/abs/2612.08360v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08360v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "mixed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.08344",
+"title": "The equality case of Vígh’s chord conjecture in Lean",
+"abstract": "We formalize the equality case of Vígh’s chord conjecture for all finite convex polygons in Lean 4. The least area of a chord-parallel enclosure, divided by the polygon area, is $3/\\sqrt{5}$ exactly for nonsingular affine images of a regular pentagon. The main step is to produce a strictly smaller enclosure whenever the polygon has more than five vertices. We adapt Heddon’s geometric reductions and reuse six arithmetic inputs with unchanged project dependencies. Lyu’s contemporaneous preprint states the same classification as part of a wider rigidity and stability result. The contribution here is a checked Lean proof of the polygonal classification.",
+"authors": [
+"Yoshiki Fukuoka"
+],
+"categories": [
+"math.MG"
+],
+"link": "https://hexagonmath.org/abs/2612.08344v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08344v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
 "other_links": {},
 "tier": 9,
 "reasons": [],
@@ -2140,6 +2560,27 @@
 ],
 "link": "https://hexagonmath.org/abs/2612.08268v1",
 "pdf": "https://hexagonmath.org/pdf/2612.08268v1",
+"source": "hexagon",
+"announce": "new",
+"date": "2026-12-26",
+"ai_mode": "no-human-author-claimed",
+"other_links": {},
+"tier": 9,
+"reasons": [],
+"watched_authors": []
+},
+{
+"pid": "hexagon:2612.08339",
+"title": "Uniqueness and the leakage threshold in the Swiss cheese variational problem",
+"abstract": "We classify minimizers of the Swiss cheese variational problem for every normalized deviation parameter in $(0,1)$ and every dimension $d\\ge 2$. In dimensions $d\\ge 5$, the three thresholds of van den Berg, Bolthausen and den Hollander coincide: at and below a single critical parameter the original problem has a unique nonnegative minimizer modulo translations, whereas above it the infimum is not attained. Allowing mass to escape to infinity gives a single nonzero profile even there, with an explicit retained mass. The rate is continuously differentiable through the transition. In dimensions $d\\ge 3$, the unique relaxed profile yields a tube conclusion for the low-range simple random walk, including the leakage regime.",
+"authors": [
+"requirebuzz"
+],
+"categories": [
+"math.PR"
+],
+"link": "https://hexagonmath.org/abs/2612.08339v1",
+"pdf": "https://hexagonmath.org/pdf/2612.08339v1",
 "source": "hexagon",
 "announce": "new",
 "date": "2026-12-26",
