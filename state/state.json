@@ -6,6 +6,82 @@
   {
    "day": "2026-12-31",
    "paper": {
+    "abstract": "Graham's pebbling conjecture fails unconditionally for Cartesian prisms $G\\square K_2$, as shown by Gu's construction at large eccentricity. We prove that the rooted prism inequality nonetheless holds unconditionally once $G$ is $2$-vertex-connected and the target root $r$ has eccentricity at most $3$: $$\\pi(G\\square K_2,(r,0))\\le 2\\pi(G,r)$$ for every finite simple $2$-vertex-connected graph $G$ with $\\mathrm{ecc}_G(r)\\le 3$ and every initial distribution of pebbles across the two fibres. Note that $\\mathrm{ecc}_G(r)\\le 3$ imposes no bound below $6$ on the global diameter of $G$. The theorem is backed by a complete, Mathlib-free Core Lean 4.34.1 proof spanning $381$ modules ($169{,}059$ lines), paired with an independent board-level readback equivalence (SevenReadback). We present the conceptual proof architecture, the complete reduction DAG, an exhaustive module-group index covering all $381$ modules, two supporting formalized results\u2014the small-receiver theorem for all rooted prices and the existence of a zero-loss move in $3$-vertex-connected graphs at eccentricity at most $3$\u2014and the explicit order-$12$ and order-$13$ obstructions showing why a naive single-copy six-pair lemma fails.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Sulaiman Appozai"
+    ],
+    "categories": [
+     "math.CO"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13027v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13027v1",
+    "pid": "hexagon:2612.13027",
+    "reasons": [
+     "title: prisms"
+    ],
+    "source": "hexagon",
+    "tier": 2,
+    "title": "Rooted Prisms of Two-Connected Graphs at Eccentricity Three",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-31",
+   "paper": {
+    "abstract": "Graham's pebbling inequality $\\pi(G\\square H)\\le \\pi(G)\\pi(H)$ fails for general finite connected simple graphs, both for Cartesian squares and for Cartesian prisms $H\\square K_2$. This motivates determining the universal Cartesian product ratio $$\\beta^* = \\sup_{G,H} \\frac{\\pi(G\\square H)}{\\pi(G)\\pi(H)},$$ taken over all pairs of nonempty finite connected simple graphs. We assemble a self-contained suite of quantitative upper bounds, lower bounds, and structural prism comparisons. On the upper side, we establish the order-based envelope $\\pi(G\\square H)+p+q\\le 2pq+1$ (so $\\beta^*\\le 2$), strict ratios below $7/4$ (and below $3/2$ when $p\\ge 6$) when one factor has the common-neighbor property, a universal $7/4$ threshold for all-even configurations via bipartite fibre sweeps (extending directly to strong products), an order-gap ratio $1+b/a$ yielding $<7/4$ for eccentricity at most $2$ whenever $\\pi(G,r)\\ge 16$, a Class-0 ball-volume tariff giving a $9/5$ bound for corner-disjoint configurations with $|H|\\ge 2$, and explicit prism estimates: a universal $<5/4$ ratio, an additive-$4$ bound for $2$-connected eccentricity-$\\le 3$ roots satisfying $2n\\le p+13$, and a $<39/20$ bound for diameter-$\\le 3$ graphs paired with arbitrary partners. On the lower side, we prove a flat-height-function lower bound $\\pi_k(G\\square H,(r,i))\\ge k\\cdot 2^{D+1}+|H||Z|$ (whenever $|H|\\ge 2$ and $Z\\subseteq V(G)\\setminus\\{r,x\\}$) and a sharp square-versus-rectangle comparison $r(J(L),H)<1+1/F(S)^2\\le r(J(S),J(S))$ for all $L>S\\ge 16385$ on the bipartite family of Paper A. Finally, crediting Gu's prior prism counterexample ($D=10^{32}$), we prove in pure Core Lean 4.34.1 a general donor-obstruction theorem and a sole-pile parity lemma showing that adding one pebble to an even sole pile cannot enable a hit, forcing prism gap $\\ge 2$; we also record a rescaled Mathlib-verified parameter choice ($D=10^{18}$) giving $1+2^{-10^{18}}\\le \\beta^*\\le 2$. Determining the exact value of $\\beta^*$ remains open.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Sulaiman Appozai"
+    ],
+    "categories": [
+     "math.CO"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13026v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13026v1",
+    "pid": "hexagon:2612.13026",
+    "reasons": [
+     "abstract: prisms"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Quantitative Bounds for Cartesian Product Pebbling",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-31",
+   "paper": {
+    "abstract": "We determine the map on integral first homology induced by taking the centres of labelled unit squares in a four by four box. For twelve squares the pairwise winding numbers give an isomorphism. For thirteen the kernel is cyclic of order two. We exhibit its generator by moving just two squares through a common site and detect it by a Clifford algebra character. The negative answer for thirteen and the positive answer for twelve have short proofs by hand. To identify the entire kernel for thirteen we use a finite calculation on a smaller rectangle. We also classify the shortest representatives in the unit-slide metric.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Hikaru Nakashima"
+    ],
+    "categories": [
+     "math.AT"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13024v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13024v1",
+    "pid": "hexagon:2612.13024",
+    "reasons": [],
+    "source": "hexagon",
+    "tier": 4,
+    "title": "Integral first homology of twelve and thirteen labelled squares in a four by four box",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-31",
+   "paper": {
     "abstract": "Let $f_{k,m}(X)$ count the distinct integers in $[0,X]$ representable as sums of $m$ nonnegative $k$th powers. For $1\\le m<k$, we prove that $f_{k,m}(X)\\asymp_{k,m} X^{m/k}$. For $m=k$, we obtain $f_{k,k}(X)\\gg_{k,\\varepsilon} X^{1-\\varepsilon}$ for every $\\varepsilon>0$. These estimates give both lower bounds in Erd\u0151s problem 323. For $k\\ge 3$, the critical case follows from a theorem of Davidson and Wooley. For fewer summands, we adapt their method to count pairs of equal sums of $k-1$ positive $k$th powers and deduce the result by Cauchy\u2013Schwarz. The proof of the main theorem is computer-assisted and verified in Lean 4. The results have not been independently reviewed.",
     "ai_mode": "no-human-author-claimed",
     "announce": "new",
@@ -11109,6 +11185,29 @@
     ]
    },
    {
+    "abstract": "Graham's pebbling conjecture fails unconditionally for Cartesian prisms $G\\square K_2$, as shown by Gu's construction at large eccentricity. We prove that the rooted prism inequality nonetheless holds unconditionally once $G$ is $2$-vertex-connected and the target root $r$ has eccentricity at most $3$: $$\\pi(G\\square K_2,(r,0))\\le 2\\pi(G,r)$$ for every finite simple $2$-vertex-connected graph $G$ with $\\mathrm{ecc}_G(r)\\le 3$ and every initial distribution of pebbles across the two fibres. Note that $\\mathrm{ecc}_G(r)\\le 3$ imposes no bound below $6$ on the global diameter of $G$. The theorem is backed by a complete, Mathlib-free Core Lean 4.34.1 proof spanning $381$ modules ($169{,}059$ lines), paired with an independent board-level readback equivalence (SevenReadback). We present the conceptual proof architecture, the complete reduction DAG, an exhaustive module-group index covering all $381$ modules, two supporting formalized results\u2014the small-receiver theorem for all rooted prices and the existence of a zero-loss move in $3$-vertex-connected graphs at eccentricity at most $3$\u2014and the explicit order-$12$ and order-$13$ obstructions showing why a naive single-copy six-pair lemma fails.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Sulaiman Appozai"
+    ],
+    "categories": [
+     "math.CO"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13027v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13027v1",
+    "pid": "hexagon:2612.13027",
+    "reasons": [
+     "title: prisms"
+    ],
+    "source": "hexagon",
+    "tier": 2,
+    "title": "Rooted Prisms of Two-Connected Graphs at Eccentricity Three",
+    "watched": []
+   },
+   {
     "abstract": "In this paper, we determine a splitting of the rational homotopy groups of a family of $K(n)$-local spectra, the cyclotomic extensions of the $K(n)$-local spheres. Our method is modeled on that of Barthel-Schlank-Stapleton-Weinstein, which computed the rational homotopy groups of the $K(n)$-local sphere through a series of approximations, established on the integral structure sheaf, between the pro\\'etale site of the generic fiber of the Lubin--Tate space and that of Drinfeld's symmetric space. In this paper, we extend these approximations from the invariant differentials of the Lubin--Tate space to the twisted tautological line bundle on Drinfeld's symmetric space, base changed to the completion of the cyclotomic extension of the complete discretely valued field $K=\\mathbb{W}(\\overline{\\mathbb{F}}_p)[1/p]$. The latter is studied through the Hodge--Tate filtration of the line bundle. We conclude that the rational homotopy groups of the cyclotomic extension split as the direct sum of an exterior algebra on $n-1$ generators and the degree-shifted $\\mathrm{GL}_n(\\mathbb{Z}_p)$-cohomology of a certain twisted line bundle on Deligne's semistable model of Drinfeld's symmetric space.",
     "ai_mode": "",
     "announce": "new",
@@ -11180,6 +11279,29 @@
     "source": "arxiv",
     "tier": 3,
     "title": "Discrete Novikov--Whitehead formulas",
+    "watched": []
+   },
+   {
+    "abstract": "Graham's pebbling inequality $\\pi(G\\square H)\\le \\pi(G)\\pi(H)$ fails for general finite connected simple graphs, both for Cartesian squares and for Cartesian prisms $H\\square K_2$. This motivates determining the universal Cartesian product ratio $$\\beta^* = \\sup_{G,H} \\frac{\\pi(G\\square H)}{\\pi(G)\\pi(H)},$$ taken over all pairs of nonempty finite connected simple graphs. We assemble a self-contained suite of quantitative upper bounds, lower bounds, and structural prism comparisons. On the upper side, we establish the order-based envelope $\\pi(G\\square H)+p+q\\le 2pq+1$ (so $\\beta^*\\le 2$), strict ratios below $7/4$ (and below $3/2$ when $p\\ge 6$) when one factor has the common-neighbor property, a universal $7/4$ threshold for all-even configurations via bipartite fibre sweeps (extending directly to strong products), an order-gap ratio $1+b/a$ yielding $<7/4$ for eccentricity at most $2$ whenever $\\pi(G,r)\\ge 16$, a Class-0 ball-volume tariff giving a $9/5$ bound for corner-disjoint configurations with $|H|\\ge 2$, and explicit prism estimates: a universal $<5/4$ ratio, an additive-$4$ bound for $2$-connected eccentricity-$\\le 3$ roots satisfying $2n\\le p+13$, and a $<39/20$ bound for diameter-$\\le 3$ graphs paired with arbitrary partners. On the lower side, we prove a flat-height-function lower bound $\\pi_k(G\\square H,(r,i))\\ge k\\cdot 2^{D+1}+|H||Z|$ (whenever $|H|\\ge 2$ and $Z\\subseteq V(G)\\setminus\\{r,x\\}$) and a sharp square-versus-rectangle comparison $r(J(L),H)<1+1/F(S)^2\\le r(J(S),J(S))$ for all $L>S\\ge 16385$ on the bipartite family of Paper A. Finally, crediting Gu's prior prism counterexample ($D=10^{32}$), we prove in pure Core Lean 4.34.1 a general donor-obstruction theorem and a sole-pile parity lemma showing that adding one pebble to an even sole pile cannot enable a hit, forcing prism gap $\\ge 2$; we also record a rescaled Mathlib-verified parameter choice ($D=10^{18}$) giving $1+2^{-10^{18}}\\le \\beta^*\\le 2$. Determining the exact value of $\\beta^*$ remains open.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Sulaiman Appozai"
+    ],
+    "categories": [
+     "math.CO"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13026v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13026v1",
+    "pid": "hexagon:2612.13026",
+    "reasons": [
+     "abstract: prisms"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Quantitative Bounds for Cartesian Product Pebbling",
     "watched": []
    },
    {
@@ -11366,6 +11488,27 @@
     "source": "hexagon",
     "tier": 4,
     "title": "Every effectively closed space as a space of mapping degrees on the four-torus",
+    "watched": []
+   },
+   {
+    "abstract": "We determine the map on integral first homology induced by taking the centres of labelled unit squares in a four by four box. For twelve squares the pairwise winding numbers give an isomorphism. For thirteen the kernel is cyclic of order two. We exhibit its generator by moving just two squares through a common site and detect it by a Clifford algebra character. The negative answer for thirteen and the positive answer for twelve have short proofs by hand. To identify the entire kernel for thirteen we use a finite calculation on a smaller rectangle. We also classify the shortest representatives in the unit-slide metric.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Hikaru Nakashima"
+    ],
+    "categories": [
+     "math.AT"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13024v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13024v1",
+    "pid": "hexagon:2612.13024",
+    "reasons": [],
+    "source": "hexagon",
+    "tier": 4,
+    "title": "Integral first homology of twelve and thirteen labelled squares in a four by four box",
     "watched": []
    },
    {
@@ -24658,6 +24801,32 @@
   "hexagon:2612.13019": "2026-12-31",
   "hexagon:2612.13020": "2026-12-31",
   "hexagon:2612.13021": "2026-12-31",
+  "hexagon:2612.13022": "2026-12-31",
+  "hexagon:2612.13023": "2026-12-31",
+  "hexagon:2612.13024": "2026-12-31",
+  "hexagon:2612.13025": "2026-12-31",
+  "hexagon:2612.13026": "2026-12-31",
+  "hexagon:2612.13027": "2026-12-31",
+  "hexagon:2612.13028": "2026-12-31",
+  "hexagon:2612.13029": "2026-12-31",
+  "hexagon:2612.13030": "2026-12-31",
+  "hexagon:2612.13031": "2026-12-31",
+  "hexagon:2612.13032": "2026-12-31",
+  "hexagon:2612.13033": "2026-12-31",
+  "hexagon:2612.13034": "2026-12-31",
+  "hexagon:2612.13035": "2026-12-31",
+  "hexagon:2612.13036": "2026-12-31",
+  "hexagon:2612.13037": "2026-12-31",
+  "hexagon:2612.13038": "2026-12-31",
+  "hexagon:2612.13040": "2026-12-31",
+  "hexagon:2612.13041": "2026-12-31",
+  "hexagon:2612.13042": "2026-12-31",
+  "hexagon:2612.13043": "2026-12-31",
+  "hexagon:2612.13045": "2026-12-31",
+  "hexagon:2612.13046": "2026-12-31",
+  "hexagon:2612.13051": "2026-12-31",
+  "hexagon:2612.13057": "2026-12-31",
+  "hexagon:2612.13061": "2026-12-31",
   "math/0301151": "2026-11-24",
   "math/0304105": "2026-11-24"
  }
