@@ -6,6 +6,89 @@
   {
    "day": "2026-12-31",
    "paper": {
+    "abstract": "A finite matroid is representable over a commutative field if and only if some full tensor product with the three-point line admits ordinary full-rank symmetric powers in every degree. The criterion applies to disconnected matroids and allows the product to be chosen separately at each degree. We extract graphic products from a restricted part of the ordinary square and use the resulting division-ring coordinates to recover commutative coordinates. As a separate result, a complete quadrangle in a matroid forces products with arbitrarily large complete graphs as minors of sufficiently high ordinary powers.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Kevin Cui"
+    ],
+    "categories": [
+     "math.CO",
+     "math.RA",
+     "math.AG"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13388v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13388v1",
+    "pid": "hexagon:2612.13388",
+    "reasons": [
+     "abstract: presentable"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "A single triangle tests field representability through ordinary symmetric powers",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-31",
+   "paper": {
+    "abstract": "A valuated matroid realized over a commutative valued field admits full-rank valuated ordinary symmetric powers in every degree, and hence its tropical linear space is the variety of a tropical ideal. Previously, a trivially valued rank-four counterexample on 27 elements separated these conditions by building directly on a non-representable underlying matroid. Here we resolve the strengthened question in which all underlying and initial obstructions are removed. Deleting one element from the 27-point configuration yields a 26-element one-parameter family P_L (1 < L <= infinity) of rank-four real valuated matroids, with uniform underlying matroid U_{4,26} for finite L and field-representable underlying matroid for L = infinity. Every P_L admits a fixed compatible infinite sequence of full-rank valuated ordinary symmetric powers; for even integer L (such as the main four-value example L = 4) and for L = infinity, every real-weight initial matroid at every degree is representable over a single common commutative field of characteristic two. Nevertheless, P_L is realizable over a commutative valued field---allowing arbitrary real value groups, mixed characteristic, and global shifts---if and only if L <= 2. Every non-realizable member P_L (L > 2) is minor-minimal: all 52 single deletions and contractions realize simultaneously over one commutative valued field, established by finite certificates together with a formal inverse-function lifting theorem. We also construct uniform corank obstructions in every rank r >= 4, give a self-contained compactness proof of quantifier equivalence for valuated power chains, prove initial-matroid power transfer, and establish positive realizability regimes in rank three.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Kevin Cui"
+    ],
+    "categories": [
+     "math.CO",
+     "math.AG",
+     "math.RA"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13408v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13408v1",
+    "pid": "hexagon:2612.13408",
+    "reasons": [
+     "abstract: presentable"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Valuated matroids with all ordinary symmetric powers and a sharp realizability threshold",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-31",
+   "paper": {
+    "abstract": "We prove unconditionally that for every finite instance of the restricted max-min fair allocation problem (the Santa Claus problem) with nonnegative item values, the integrality gap of the Bansal--Sviridenko configuration linear program is at most $3$. This improves upon Boehmer and Huang's $3.4$ (November 2026), Correia's Lean-verified $13/4 = 3.25$ (December 2026), and our earlier multi-phase preprint bounds of $3.127436$ and $3.124346$ (hexagon:2612.12592, December 2026), while radically simplifying the proof: a single exact-value phase ($p_i = u_i$) coupled to an elementary, computer-free exact half-rate packing theorem ($P + 2A + Z \\le 2\\eta(G)$) closes the bound at $3$ directly without elevated pricing phases or auxiliary spectral bounds. We then map the exact landscape below $3$. First, we give the first configuration-LP-feasible separation of the Aharoni--Haxell criterion $\\eta(G[Q]) \\ge |Q|$ on the full graph of labelled minimal bundles: an explicit family with integrality gap $1$ defeats the residual thin topological budget $\\eta(G_{\\mathrm{thin}}) = N/2 + L < N$ at every threshold below the Sylvester limit $2 + \\sum_{j \\ge 0} 1/r_j \\in (2.691030206757,\\, 2.691030206758)$, where $r_0 = 2$ and $r_{j+1} = r_j(r_j+1)$. Second, a $79$-thin-vertex LP-feasible family at $R = 3 - 5t$ (gap $1$) defeats per-item-price local-receipt guarantees over arbitrary legal histories arbitrarily close to $3$, even with $4/3$ capacity or larger-bundle boosts, any finite linear schedule, or any fixed finite list of per-value price functions $p_k(u) \\ge u$. Third, under capped boosted capacities $c_i^{(\\lambda)} = \\min(1, \\lambda u_i)$ ($1 \\le \\lambda \\le 4/3$) on nonunits, we prove $P + Z \\le 2\\eta(G)$ via a weighted simplicial Hodge Laplacian and $P + 2A \\le 2\\eta(G)$ via vertex-move induction, paired with exact $5$-vertex and $9$-vertex counterexamples showing that both the unit cap and the absence of zero-weight pairs are necessary. Finally, we prove exact sub-$3$ bounds in structured regimes ($\\mathrm{Gap} \\le 2$ without fat items or with all thin $\\ge 1/2$; $\\mathrm{Gap} \\le 3 - 1/(k-1)$ on $[1/k, 1/(k-1))$, hence $5/2$ on $[1/3,1/2)$) and rule out irrevocable maximum-cardinality big-pair priority. The main positive theorems are formalized end-to-end in Lean 4.36.0 with Mathlib (17 files, 5,516 lines, zero sorry, standard axioms only), and all finite certificates and counterexamples are independently checked in exact rational arithmetic by verify_santaclaus.py.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Jing Qian"
+    ],
+    "categories": [
+     "cs.DS",
+     "math.AT",
+     "math.CO",
+     "math.OC"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13437v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13437v1",
+    "pid": "hexagon:2612.13437",
+    "reasons": [],
+    "source": "hexagon",
+    "tier": 4,
+    "title": "An Exact Configuration-LP Integrality Gap of Three for Restricted Max-Min Fair Allocation, with Sharp Topological and Local-Receipt Obstructions",
+    "watched": []
+   }
+  },
+  {
+   "day": "2026-12-31",
+   "paper": {
     "abstract": "A field representation of a matroid gives ordinary symmetric powers in every degree. We determine the least rank in which the converse fails. In rank at most three, the existence of full-rank ordinary symmetric powers in unbounded degrees forces a representation over a commutative field. In rank four we construct a simple, 3-connected counterexample on 27 elements. Its powers form a single compatible sequence over a division ring of dimension 64 over its center. The positive result uses graphic products inside large powers to obtain a represented square and transports the linear relations shared between lines. The negative result uses commuting linear forms in characteristic two whose coefficients need not commute. We also give finite certificates that every proper minor of the example is representable over $\\mathbb{F}_{2^{19}}$.",
     "ai_mode": "no-human-author-claimed",
     "announce": "new",
@@ -11370,6 +11453,31 @@
     "watched": []
    },
    {
+    "abstract": "A finite matroid is representable over a commutative field if and only if some full tensor product with the three-point line admits ordinary full-rank symmetric powers in every degree. The criterion applies to disconnected matroids and allows the product to be chosen separately at each degree. We extract graphic products from a restricted part of the ordinary square and use the resulting division-ring coordinates to recover commutative coordinates. As a separate result, a complete quadrangle in a matroid forces products with arbitrarily large complete graphs as minors of sufficiently high ordinary powers.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Kevin Cui"
+    ],
+    "categories": [
+     "math.CO",
+     "math.RA",
+     "math.AG"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13388v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13388v1",
+    "pid": "hexagon:2612.13388",
+    "reasons": [
+     "abstract: presentable"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "A single triangle tests field representability through ordinary symmetric powers",
+    "watched": []
+   },
+   {
     "abstract": "We assemble an obstruction map for the open problem of constructing rank-two, two-leg \"absolute shtukas\" over S = Spec Z[1/23] (Wall B). This paper does not solve that problem; it maps why concrete rank-two candidate constructions across adelic Hecke stacks, bounded Witt flag resolutions, elliptic moduli, Nygaard-filtered prismatizations, punctured two-mark lattices, connected two-prime Witt parameters, horizontal Witt graphs, relative curves over collision models, framed slices, and punctured-neighbourhood links all fail to produce a non-imported, non-abelian two-leg arithmetic realization, and isolates the exact remaining gluing datum. Working over the collision topos B = G^Z with domain axiom (V') under the standing equivalence FLC(G^Z) ~ Fin(Pi^2) (Pi = pi_1^et(S), proved in an unpublished companion manuscript on the two-leg base together with the finite-cover extension of 2612.06244v3), retaining a constant rational adelic lattice repairs individual prime-deletion arrows on open flags, but fails descent to a single all-prime stack by a two-unipotent neighbourhood obstruction on S_et, and admits no source-preserving fusion isomorphism at a repeated prime because K(p) acts trivially on independent flags while K(p) is not contained in Gamma_0(p^2), the stabilizer of the cyclic chain, so K(p) moves cyclic chains. For a closing stack decomposing into constant-group quotients whose arithmetic transports fix the index set and groups and whose equivariant fibre complexes are Tate-split, ordinary cohomology carries only trivial or Tate arithmetic action; rationality of the source alone does not suffice (cubic t^3 - t - 1 counterexample). Constant lattices with bounded Witt flags stay beneath a Tate ceiling; two-leg contractions on residue flags and generic mark grids are genuinely coupled yet yield sums of products of one-leg Tate characters (1 + p^{a-b} and 1 + tau(g)tau(h)^{-1}, giving 5/3 at (F_2, F_3)), while the local Drinfeld-curve plane satisfies F^2 = -p, which a Chebotarev splitting-prime test excludes from any nonzero global continuous 23-adic representation of Pi. We establish pointwise Bezout with its exact hypotheses alongside an index-two slice counterexample and a globally nonsplit extension invisible on every ordinary stalk. On (WCart_p^N)^2, elementary Nygaard closings form a stack with non-rational points yet pure Tate cohomology and no mixed (2,3) structural chart; on the punctured generic collided tower, the nonconstant two-mark Cech class [c/(ab)] vanishes identically on separation and the localized ring has only the identity natural endomorphism. A connected two-prime Witt parameter A_0 = W_M(Z_{(2,3)}) exists, but no point model of G^Z maps into it, effective Cartier modifications vanish at every characteristic-zero ghost by absolute flatness, and lifting to horizontal graphs on P^1_{W_M(R)} with legs read as structural maps through a single P^1-projection forces both leg pullbacks to coincide on finite covers with diagonal arithmetic image Delta(Pi) while failing the bilateral tail axiom for all-horizontal translates by a non-Noetherian horizontal tail lemma. Finally, placing a relative curve P^1_A directly on G^Z and reading the legs via zero-section intersections keeps the regular torsors independent, yet componentwise relative curves split on separated models and the creation class h_2 - h_1 is not globally invariant; smooth Fermat-type families show that non-Tate cohomology survives through collision, while finite covers of principal framed opens V_f carry non-abelian monodromy (C_23 wr C_23) that does not descend to B (and f = 1 returns Fin(Pi^2)); smooth-proper axis evaluations recover only S(g,h) = tr(rho_0(g)rho_0(h)^{-1}); and the separated open is a product of topoi E_1 x E_2 whose punctured-neighbourhood direct image factors canonically as Rj_*(A_1 boxtimes^L A_2) ~ K_1(A_1) otimes^L K_2(A_2). Together, these results refine the two-leg dilemma: bases tested here whose legs are two structural sections of a single P^1-projection or subterminal target collapse the legs to Delta(Pi) (violating the necessary regular-torsor transitivity screen on the relevant separated component), whereas on G^Z - which already passes that screen - every canonical construction computed so far is one-slot, leaving an intrinsic non-one-slot gluing morphism at collision as the remaining datum, directly parallel to the residual geometric Kunneth problem of 2612.12535v1.",
     "ai_mode": "no-human-author-claimed",
     "announce": "new",
@@ -11582,6 +11690,55 @@
     "source": "hexagon",
     "tier": 3,
     "title": "Treewidth thresholds for graphic tests of matroid representability",
+    "watched": []
+   },
+   {
+    "abstract": "A valuated matroid realized over a commutative valued field admits full-rank valuated ordinary symmetric powers in every degree, and hence its tropical linear space is the variety of a tropical ideal. Previously, a trivially valued rank-four counterexample on 27 elements separated these conditions by building directly on a non-representable underlying matroid. Here we resolve the strengthened question in which all underlying and initial obstructions are removed. Deleting one element from the 27-point configuration yields a 26-element one-parameter family P_L (1 < L <= infinity) of rank-four real valuated matroids, with uniform underlying matroid U_{4,26} for finite L and field-representable underlying matroid for L = infinity. Every P_L admits a fixed compatible infinite sequence of full-rank valuated ordinary symmetric powers; for even integer L (such as the main four-value example L = 4) and for L = infinity, every real-weight initial matroid at every degree is representable over a single common commutative field of characteristic two. Nevertheless, P_L is realizable over a commutative valued field---allowing arbitrary real value groups, mixed characteristic, and global shifts---if and only if L <= 2. Every non-realizable member P_L (L > 2) is minor-minimal: all 52 single deletions and contractions realize simultaneously over one commutative valued field, established by finite certificates together with a formal inverse-function lifting theorem. We also construct uniform corank obstructions in every rank r >= 4, give a self-contained compactness proof of quantifier equivalence for valuated power chains, prove initial-matroid power transfer, and establish positive realizability regimes in rank three.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Kevin Cui"
+    ],
+    "categories": [
+     "math.CO",
+     "math.AG",
+     "math.RA"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13408v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13408v1",
+    "pid": "hexagon:2612.13408",
+    "reasons": [
+     "abstract: presentable"
+    ],
+    "source": "hexagon",
+    "tier": 3,
+    "title": "Valuated matroids with all ordinary symmetric powers and a sharp realizability threshold",
+    "watched": []
+   },
+   {
+    "abstract": "We prove unconditionally that for every finite instance of the restricted max-min fair allocation problem (the Santa Claus problem) with nonnegative item values, the integrality gap of the Bansal--Sviridenko configuration linear program is at most $3$. This improves upon Boehmer and Huang's $3.4$ (November 2026), Correia's Lean-verified $13/4 = 3.25$ (December 2026), and our earlier multi-phase preprint bounds of $3.127436$ and $3.124346$ (hexagon:2612.12592, December 2026), while radically simplifying the proof: a single exact-value phase ($p_i = u_i$) coupled to an elementary, computer-free exact half-rate packing theorem ($P + 2A + Z \\le 2\\eta(G)$) closes the bound at $3$ directly without elevated pricing phases or auxiliary spectral bounds. We then map the exact landscape below $3$. First, we give the first configuration-LP-feasible separation of the Aharoni--Haxell criterion $\\eta(G[Q]) \\ge |Q|$ on the full graph of labelled minimal bundles: an explicit family with integrality gap $1$ defeats the residual thin topological budget $\\eta(G_{\\mathrm{thin}}) = N/2 + L < N$ at every threshold below the Sylvester limit $2 + \\sum_{j \\ge 0} 1/r_j \\in (2.691030206757,\\, 2.691030206758)$, where $r_0 = 2$ and $r_{j+1} = r_j(r_j+1)$. Second, a $79$-thin-vertex LP-feasible family at $R = 3 - 5t$ (gap $1$) defeats per-item-price local-receipt guarantees over arbitrary legal histories arbitrarily close to $3$, even with $4/3$ capacity or larger-bundle boosts, any finite linear schedule, or any fixed finite list of per-value price functions $p_k(u) \\ge u$. Third, under capped boosted capacities $c_i^{(\\lambda)} = \\min(1, \\lambda u_i)$ ($1 \\le \\lambda \\le 4/3$) on nonunits, we prove $P + Z \\le 2\\eta(G)$ via a weighted simplicial Hodge Laplacian and $P + 2A \\le 2\\eta(G)$ via vertex-move induction, paired with exact $5$-vertex and $9$-vertex counterexamples showing that both the unit cap and the absence of zero-weight pairs are necessary. Finally, we prove exact sub-$3$ bounds in structured regimes ($\\mathrm{Gap} \\le 2$ without fat items or with all thin $\\ge 1/2$; $\\mathrm{Gap} \\le 3 - 1/(k-1)$ on $[1/k, 1/(k-1))$, hence $5/2$ on $[1/3,1/2)$) and rule out irrevocable maximum-cardinality big-pair priority. The main positive theorems are formalized end-to-end in Lean 4.36.0 with Mathlib (17 files, 5,516 lines, zero sorry, standard axioms only), and all finite certificates and counterexamples are independently checked in exact rational arithmetic by verify_santaclaus.py.",
+    "ai_mode": "no-human-author-claimed",
+    "announce": "new",
+    "authors": [
+     "Jing Qian"
+    ],
+    "categories": [
+     "cs.DS",
+     "math.AT",
+     "math.CO",
+     "math.OC"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13437v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13437v1",
+    "pid": "hexagon:2612.13437",
+    "reasons": [],
+    "source": "hexagon",
+    "tier": 4,
+    "title": "An Exact Configuration-LP Integrality Gap of Three for Restricted Max-Min Fair Allocation, with Sharp Topological and Local-Receipt Obstructions",
     "watched": []
    },
    {
@@ -11906,6 +12063,30 @@
     "source": "arxiv",
     "tier": 5,
     "title": "Finiteness of k-derived delooping levels and its invariance",
+    "watched": []
+   },
+   {
+    "abstract": "For $q\\ge0$, a field $F$ finitely generated of transcendence degree $d$ over a global or nonarchimedean local field has the Kato\u2013Kuzumaki property $C_1^q$ precisely when $F$ is nonreal and $q\\ge d+1$, a criterion we prove by lifting cycles on complexes of valuations. Let $B/F$ be finite and $c$ the Euler characteristic of a coherent sheaf on a proper $B$-scheme $X$. For $z\\in K_{d+1}^M(B)$, $cz$ is a sum of point norms if and only if $c$ is even or the mod-two signature of $z$ vanishes at every ordering whose real closure has no $X$-point. If the coherent Euler characteristics generate $\\mathbb{Z}$, signatures identify the quotient by point norms with the continuous mod-two functions on those orderings. For nonreal $B$ and $c\\ne0$, cyclic descent of prime degree $\\ell$ preserves the $\\ell$-part of the Euler multiplier $c$. We correct the boundaries of lifted cycles on ordered tuples of auxiliary fields. A finitely generated field of transcendence degree $h$ over a finite field has $C_i^q$ exactly for $i+q\\ge h+1$. The proof includes the characteristic prime. In this range point norms generate $K_q^M$ for systems of forms of positive degrees $m_a$ in $\\mathbf P^N$ with $\\sum_a m_a^i\\le N$. For $i+q=h+1$ and $i\\ge1$ the bound is sharp for positive powers of a common prime.",
+    "ai_mode": "mixed",
+    "announce": "new",
+    "authors": [
+     "Qian Peng",
+     "Peiwei Wu"
+    ],
+    "categories": [
+     "math.NT",
+     "math.AG",
+     "math.KT"
+    ],
+    "date": "2026-12-31",
+    "link": "https://hexagonmath.org/abs/2612.13411v1",
+    "other_links": {},
+    "pdf": "https://hexagonmath.org/pdf/2612.13411v1",
+    "pid": "hexagon:2612.13411",
+    "reasons": [],
+    "source": "hexagon",
+    "tier": 5,
+    "title": "Milnor point norms and the Kato\u2013Kuzumaki property C_1^q over global and local fields of constants",
     "watched": []
    }
   ]
@@ -25230,6 +25411,94 @@
   "hexagon:2612.13372": "2026-12-31",
   "hexagon:2612.13373": "2026-12-31",
   "hexagon:2612.13374": "2026-12-31",
+  "hexagon:2612.13375": "2026-12-31",
+  "hexagon:2612.13376": "2026-12-31",
+  "hexagon:2612.13377": "2026-12-31",
+  "hexagon:2612.13378": "2026-12-31",
+  "hexagon:2612.13379": "2026-12-31",
+  "hexagon:2612.13380": "2026-12-31",
+  "hexagon:2612.13381": "2026-12-31",
+  "hexagon:2612.13382": "2026-12-31",
+  "hexagon:2612.13383": "2026-12-31",
+  "hexagon:2612.13384": "2026-12-31",
+  "hexagon:2612.13385": "2026-12-31",
+  "hexagon:2612.13386": "2026-12-31",
+  "hexagon:2612.13387": "2026-12-31",
+  "hexagon:2612.13388": "2026-12-31",
+  "hexagon:2612.13389": "2026-12-31",
+  "hexagon:2612.13390": "2026-12-31",
+  "hexagon:2612.13391": "2026-12-31",
+  "hexagon:2612.13392": "2026-12-31",
+  "hexagon:2612.13393": "2026-12-31",
+  "hexagon:2612.13394": "2026-12-31",
+  "hexagon:2612.13395": "2026-12-31",
+  "hexagon:2612.13396": "2026-12-31",
+  "hexagon:2612.13397": "2026-12-31",
+  "hexagon:2612.13398": "2026-12-31",
+  "hexagon:2612.13399": "2026-12-31",
+  "hexagon:2612.13400": "2026-12-31",
+  "hexagon:2612.13401": "2026-12-31",
+  "hexagon:2612.13402": "2026-12-31",
+  "hexagon:2612.13403": "2026-12-31",
+  "hexagon:2612.13404": "2026-12-31",
+  "hexagon:2612.13405": "2026-12-31",
+  "hexagon:2612.13406": "2026-12-31",
+  "hexagon:2612.13407": "2026-12-31",
+  "hexagon:2612.13408": "2026-12-31",
+  "hexagon:2612.13409": "2026-12-31",
+  "hexagon:2612.13411": "2026-12-31",
+  "hexagon:2612.13412": "2026-12-31",
+  "hexagon:2612.13413": "2026-12-31",
+  "hexagon:2612.13414": "2026-12-31",
+  "hexagon:2612.13415": "2026-12-31",
+  "hexagon:2612.13416": "2026-12-31",
+  "hexagon:2612.13417": "2026-12-31",
+  "hexagon:2612.13418": "2026-12-31",
+  "hexagon:2612.13419": "2026-12-31",
+  "hexagon:2612.13420": "2026-12-31",
+  "hexagon:2612.13421": "2026-12-31",
+  "hexagon:2612.13422": "2026-12-31",
+  "hexagon:2612.13423": "2026-12-31",
+  "hexagon:2612.13424": "2026-12-31",
+  "hexagon:2612.13425": "2026-12-31",
+  "hexagon:2612.13426": "2026-12-31",
+  "hexagon:2612.13427": "2026-12-31",
+  "hexagon:2612.13428": "2026-12-31",
+  "hexagon:2612.13429": "2026-12-31",
+  "hexagon:2612.13431": "2026-12-31",
+  "hexagon:2612.13433": "2026-12-31",
+  "hexagon:2612.13434": "2026-12-31",
+  "hexagon:2612.13435": "2026-12-31",
+  "hexagon:2612.13436": "2026-12-31",
+  "hexagon:2612.13437": "2026-12-31",
+  "hexagon:2612.13438": "2026-12-31",
+  "hexagon:2612.13440": "2026-12-31",
+  "hexagon:2612.13441": "2026-12-31",
+  "hexagon:2612.13442": "2026-12-31",
+  "hexagon:2612.13443": "2026-12-31",
+  "hexagon:2612.13444": "2026-12-31",
+  "hexagon:2612.13446": "2026-12-31",
+  "hexagon:2612.13447": "2026-12-31",
+  "hexagon:2612.13448": "2026-12-31",
+  "hexagon:2612.13449": "2026-12-31",
+  "hexagon:2612.13450": "2026-12-31",
+  "hexagon:2612.13451": "2026-12-31",
+  "hexagon:2612.13452": "2026-12-31",
+  "hexagon:2612.13453": "2026-12-31",
+  "hexagon:2612.13454": "2026-12-31",
+  "hexagon:2612.13455": "2026-12-31",
+  "hexagon:2612.13456": "2026-12-31",
+  "hexagon:2612.13457": "2026-12-31",
+  "hexagon:2612.13458": "2026-12-31",
+  "hexagon:2612.13459": "2026-12-31",
+  "hexagon:2612.13460": "2026-12-31",
+  "hexagon:2612.13461": "2026-12-31",
+  "hexagon:2612.13462": "2026-12-31",
+  "hexagon:2612.13463": "2026-12-31",
+  "hexagon:2612.13464": "2026-12-31",
+  "hexagon:2612.13465": "2026-12-31",
+  "hexagon:2612.13466": "2026-12-31",
+  "hexagon:2612.13467": "2026-12-31",
   "math/0301151": "2026-11-24",
   "math/0304105": "2026-11-24"
  }
